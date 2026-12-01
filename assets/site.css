@@ -133,8 +133,10 @@ nav#primary-nav a{color:#333941;border-color:#e5e1d9}
 .gallery-arrow{border:1px solid #ccc7be;border-radius:4px;background:#fffefa;color:#30343a;padding:10px 15px;font-size:13px;font-weight:800}
 .gallery-arrow:hover{border-color:#a84e32;color:#a84e32}
 .gallery-dots{display:flex;align-items:center;justify-content:center;gap:7px}
-.gallery-dot{width:9px;height:9px;padding:0;border-radius:99px;border:0;background:#c5c0b7}
-.gallery-dot.is-active{width:25px;background:#a84e32}
+.gallery-dot{width:44px;height:44px;padding:0;border-radius:99px;border:0;background:transparent;display:grid;place-items:center}
+.gallery-dot:before{content:"";display:block;width:9px;height:9px;border-radius:99px;background:#c5c0b7}
+.gallery-dot.is-active{width:44px;background:transparent}
+.gallery-dot.is-active:before{width:25px;background:#a84e32}
 .gallery-counter{color:#6c7177;font-size:12px;font-variant-numeric:tabular-nums;min-width:48px;text-align:center}
 @keyframes galleryFade{from{opacity:.72}to{opacity:1}}
 @media(max-width:1000px){nav{gap:11px}.outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -236,8 +238,8 @@ nav#primary-nav a{color:#333941;border-color:#e5e1d9}
 .home-redesign .gallery-controls button{border-radius:2px}
 .home-redesign .gallery-arrow{background:#fff;color:#050505;border-color:#fff}
 .home-redesign .gallery-arrow:hover{background:#ddd;color:#050505;border-color:#ddd}
-.home-redesign .gallery-dot.is-active{background:#fff}
-.home-redesign .gallery-dot{background:#555}
+.home-redesign .gallery-dot:before{background:#555}
+.home-redesign .gallery-dot.is-active:before{background:#fff}
 .home-redesign .gallery-counter{color:#ddd}
 .home-redesign .pricing-list,.home-redesign .price-row{border-color:#333}
 .home-redesign .faq-list details{border-color:#333;border-radius:2px}
@@ -442,7 +444,9 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign .blog-card-tag{color:#aaa}
 .home-redesign .price-row .price{color:#fff}
 .home-redesign .contact-panel{background:#0c0c0c;border:1px solid #444;border-radius:0}
-.home-redesign footer{background:#050505;border-color:#292929}
+.home-redesign footer{background:#050505;border-color:#292929;color:#a8a8a8}
+.home-redesign footer .footer-links a{color:#bdbdbd}
+.home-redesign footer .footer-links a:hover{color:#fff}
 .home-redesign .faq-list details{border:1px solid #303030;border-radius:0;background:#0c0c0c}
 .home-redesign a:focus-visible,.home-redesign button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 @media(max-width:900px){
