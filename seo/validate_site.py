@@ -312,9 +312,23 @@ def main():
         errors.append("Missing project request form event script: assets/lead-form.js")
     else:
         lead_form_content = LEAD_FORM_JS.read_text(encoding="utf-8")
-        for event_name in ("form_start", "form_submit", "generate_lead", "messenger_handoff_click"):
+        for event_name in ("form_start", "form_submit", "lead_handoff_started", "messenger_handoff_click"):
             if not re.search(r'gtag\(\s*["\']event["\']\s*,\s*["\']' + event_name + r'["\']', lead_form_content):
                 errors.append("Missing GA4 lead-form event " + event_name + ": assets/lead-form.js")
+        if "generate_lead" in lead_form_content:
+            errors.append("Do not report a completed lead before the user actually sends the messenger message: assets/lead-form.js")
+        if "var isText = selected &&" not in lead_form_content or "Number(qty.value) > Number(qty.max)" not in lead_form_content:
+            errors.append("Lead form is missing text-quantity labeling or quantity-limit clamping: assets/lead-form.js")
+
+    # The root homepage is a canonical language URL, not a browser-language redirect.
+    # Auto-routing causes Googlebot to see / as a redirect and consolidate it into
+    # another locale, so language selection must remain explicit.
+    for homepage in ("index.html", "index-en.html", "de/index.html", "fr/index.html", "ru/index.html"):
+        homepage_path = ROOT / homepage
+        if homepage_path.is_file():
+            homepage_content = homepage_path.read_text(encoding="utf-8")
+            if "assets/language-routing.js" in homepage_content:
+                errors.append("Automatic locale routing must not be loaded on homepage: " + homepage)
 
     # Check internal links and local assets across every HTML document.
     broken = set()
