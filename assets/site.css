@@ -445,8 +445,8 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign .price-row .price{color:#fff}
 .home-redesign .contact-panel{background:#0c0c0c;border:1px solid #444;border-radius:0}
 .home-redesign footer{background:#050505;border-color:#292929;color:#a8a8a8}
-.home-redesign footer .footer-links a{color:#bdbdbd}
-.home-redesign footer .footer-links a:hover{color:#fff}
+.home-redesign footer a{color:#bdbdbd}
+.home-redesign footer a:hover{color:#fff}
 .home-redesign .faq-list details{border:1px solid #303030;border-radius:0;background:#0c0c0c}
 .home-redesign a:focus-visible,.home-redesign button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 @media(max-width:900px){
