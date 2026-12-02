@@ -15,18 +15,102 @@
   <main class="section">
     <div class="wrap" style="max-width:820px">
       <p class="eyebrow">R MUSIC RECORDS</p>
-      <h1>Cookie information</h1>
-      <p>This website uses optional analytics provided by Google Analytics 4 to understand how visitors use the site and to improve its pages.</p>
-      <h2>What happens before you choose</h2>
-      <p>Google Analytics is not loaded before you make a choice. If you reject optional analytics, the analytics tag remains disabled. No advertising or advertising-personalisation tags are configured on this website.</p>
-      <h2>When you allow analytics</h2>
-      <p>Google Analytics 4 loads and may use analytics cookies and similar technologies to measure visits and interactions. The measurement ID used by this site is G-BRN5N11G4Y. Google processes data under its own terms and privacy documentation.</p>
-      <h2>Changing your choice</h2>
-      <p>Use the Cookie settings control at the bottom of the page to reopen the choice. You can allow or reject optional analytics. A choice is stored in this browser so it is remembered on later visits.</p>
-      <p><button class="btn" type="button" onclick="window.RMRConsent && window.RMRConsent.open()">Open cookie settings</button></p>
-      <p><a href="/">Return to R Music Records</a></p>
+      <h1 id="cookie-title">Cookie information</h1>
+      <p id="cookie-intro">This website uses optional analytics provided by Google Analytics 4 to understand how visitors use the site and to improve its pages.</p>
+      <h2 id="cookie-before-heading">Before you choose</h2>
+      <p id="cookie-before">Google Analytics is not loaded before you make a choice. If you reject optional analytics, the analytics tag is not loaded.</p>
+      <h2 id="cookie-allow-heading">When you allow analytics</h2>
+      <p id="cookie-allow">Google Analytics 4 loads only after you accept. It may use analytics cookies and similar technologies to measure visits and interactions. The measurement ID used by this site is G-BRN5N11G4Y.</p>
+      <h2 id="cookie-revoke-heading">Changing or withdrawing your choice</h2>
+      <p id="cookie-revoke">Use the Cookie settings control at the bottom of the page to reopen the choice. You can allow or reject optional analytics. If you withdraw consent, site-generated analytics events stop and analytics cookies are removed where possible.</p>
+      <p><button class="btn" id="cookie-open-settings" type="button">Open cookie settings</button></p>
+      <p><a id="cookie-home-link" href="/">Return to R Music Records</a></p>
     </div>
   </main>
+  <script>
+  (function () {
+    var params = new URLSearchParams(window.location.search);
+    var lang = params.get("lang") || "en";
+    var copy = {
+      uk: {
+        title: "Інформація про cookies",
+        intro: "Сайт використовує необов’язкову аналітику Google Analytics 4, щоб розуміти, як відвідувачі користуються сторінками, і покращувати сайт.",
+        beforeHeading: "До вашого вибору",
+        before: "Google Analytics не завантажується до вашого вибору. Якщо ви відхиляєте аналітику, тег аналітики не завантажується.",
+        allowHeading: "Після дозволу аналітики",
+        allow: "Google Analytics 4 завантажується лише після вашої згоди. Сервіс може використовувати аналітичні cookies та подібні технології для вимірювання відвідувань і взаємодій. Ідентифікатор вимірювання сайту: G-BRN5N11G4Y.",
+        revokeHeading: "Зміна або відкликання згоди",
+        revoke: "Відкрийте «Налаштування cookies» внизу сторінки, щоб змінити вибір. Якщо відкликати згоду, події аналітики, які надсилає сайт, припиняються, а аналітичні cookies видаляються, де це можливо.",
+        open: "Відкрити налаштування cookies",
+        home: "Повернутися до R Music Records"
+      },
+      ru: {
+        title: "Информация о cookies",
+        intro: "Сайт использует необязательную аналитику Google Analytics 4, чтобы понимать, как посетители пользуются страницами, и улучшать сайт.",
+        beforeHeading: "До вашего выбора",
+        before: "Google Analytics не загружается до вашего выбора. Если вы отклоняете аналитику, тег аналитики не загружается.",
+        allowHeading: "После разрешения аналитики",
+        allow: "Google Analytics 4 загружается только после вашего согласия. Сервис может использовать аналитические cookies и похожие технологии для измерения посещений и взаимодействий. Идентификатор измерения сайта: G-BRN5N11G4Y.",
+        revokeHeading: "Изменение или отзыв согласия",
+        revoke: "Откройте «Настройки cookies» внизу страницы, чтобы изменить выбор. После отзыва согласия события аналитики, отправляемые сайтом, прекращаются, а аналитические cookies удаляются, где это возможно.",
+        open: "Открыть настройки cookies",
+        home: "Вернуться на R Music Records"
+      },
+      en: {
+        title: "Cookie information",
+        intro: "This website uses optional analytics provided by Google Analytics 4 to understand how visitors use the site and improve its pages.",
+        beforeHeading: "Before you choose",
+        before: "Google Analytics is not loaded before you make a choice. If you reject optional analytics, the analytics tag is not loaded.",
+        allowHeading: "When you allow analytics",
+        allow: "Google Analytics 4 loads only after you accept. It may use analytics cookies and similar technologies to measure visits and interactions. The measurement ID used by this site is G-BRN5N11G4Y.",
+        revokeHeading: "Changing or withdrawing your choice",
+        revoke: "Use Cookie settings at the bottom of the page to reopen the choice. If you withdraw consent, site-generated analytics events stop and analytics cookies are removed where possible.",
+        open: "Open cookie settings",
+        home: "Return to R Music Records"
+      },
+      de: {
+        title: "Cookie-Informationen",
+        intro: "Diese Website verwendet optionale Google-Analytics-4-Statistiken, um die Nutzung der Website zu verstehen und ihre Seiten zu verbessern.",
+        beforeHeading: "Vor Ihrer Auswahl",
+        before: "Google Analytics wird vor Ihrer Auswahl nicht geladen. Wenn Sie optionale Analyse ablehnen, wird das Analyse-Tag nicht geladen.",
+        allowHeading: "Wenn Sie der Analyse zustimmen",
+        allow: "Google Analytics 4 wird erst nach Ihrer Zustimmung geladen. Der Dienst kann Analyse-Cookies und ähnliche Technologien zur Messung von Besuchen und Interaktionen verwenden. Die Mess-ID dieser Website lautet G-BRN5N11G4Y.",
+        revokeHeading: "Auswahl ändern oder widerrufen",
+        revoke: "Öffnen Sie die Cookie-Einstellungen unten auf der Seite, um Ihre Auswahl zu ändern. Wenn Sie Ihre Zustimmung widerrufen, werden von der Website gesendete Analyseereignisse gestoppt und Analyse-Cookies soweit möglich entfernt.",
+        open: "Cookie-Einstellungen öffnen",
+        home: "Zurück zu R Music Records"
+      },
+      fr: {
+        title: "Informations sur les cookies",
+        intro: "Ce site utilise les statistiques facultatives de Google Analytics 4 pour comprendre l’utilisation du site et améliorer ses pages.",
+        beforeHeading: "Avant votre choix",
+        before: "Google Analytics n’est pas chargé avant votre choix. Si vous refusez les statistiques facultatives, la balise d’analyse n’est pas chargée.",
+        allowHeading: "Lorsque vous autorisez les statistiques",
+        allow: "Google Analytics 4 n’est chargé qu’après votre accord. Le service peut utiliser des cookies analytiques et des technologies similaires pour mesurer les visites et les interactions. L’identifiant de mesure du site est G-BRN5N11G4Y.",
+        revokeHeading: "Modifier ou retirer votre choix",
+        revoke: "Utilisez les paramètres des cookies en bas de page pour modifier votre choix. Si vous retirez votre consentement, les événements analytiques envoyés par le site cessent et les cookies analytiques sont supprimés dans la mesure du possible.",
+        open: "Ouvrir les paramètres des cookies",
+        home: "Retour à R Music Records"
+      }
+    };
+    if (!copy[lang]) lang = "en";
+    var c = copy[lang];
+    document.documentElement.lang = lang;
+    document.title = c.title + " | R Music Records";
+    [
+      ["cookie-title","title"],["cookie-intro","intro"],["cookie-before-heading","beforeHeading"],
+      ["cookie-before","before"],["cookie-allow-heading","allowHeading"],["cookie-allow","allow"],
+      ["cookie-revoke-heading","revokeHeading"],["cookie-revoke","revoke"],
+      ["cookie-open-settings","open"],["cookie-home-link","home"]
+    ].forEach(function (pair) {
+      var node = document.getElementById(pair[0]);
+      if (node) node.textContent = c[pair[1]];
+    });
+    document.getElementById("cookie-open-settings").addEventListener("click", function () {
+      if (window.RMRConsent) window.RMRConsent.open();
+    });
+  })();
+  </script>
   <script src="/assets/engagement.js" defer></script>
 </body>
 </html>
