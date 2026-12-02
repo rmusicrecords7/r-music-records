@@ -306,6 +306,8 @@ def main():
         errors.append("Missing GA4 engagement event script: assets/engagement.js")
     else:
         engagement_content = ENGAGEMENT_JS.read_text(encoding="utf-8")
+        if "window.RMRConsent && window.RMRConsent.getChoice() === true" not in engagement_content:
+            errors.append("Engagement events must be gated by explicit analytics consent: assets/engagement.js")
         for event_name in ("contact_click", "cta_click", "faq_open", "section_view", "scroll_75"):
             if not re.search(r'track\(\s*["\']' + event_name + r'["\']', engagement_content):
                 errors.append("Missing GA4 engagement event " + event_name + ": assets/engagement.js")
@@ -319,6 +321,8 @@ def main():
         errors.append("Missing project request form event script: assets/lead-form.js")
     else:
         lead_form_content = LEAD_FORM_JS.read_text(encoding="utf-8")
+        if "function canTrack()" not in lead_form_content or "window.RMRConsent.getChoice() === true" not in lead_form_content:
+            errors.append("Lead-form events must be gated by explicit analytics consent: assets/lead-form.js")
         for event_name in ("form_start", "form_submit", "lead_handoff_started", "messenger_handoff_click"):
             if not re.search(r'gtag\(\s*["\']event["\']\s*,\s*["\']' + event_name + r'["\']', lead_form_content):
                 errors.append("Missing GA4 lead-form event " + event_name + ": assets/lead-form.js")

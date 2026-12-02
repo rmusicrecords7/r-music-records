@@ -160,7 +160,7 @@
       var heading = element("h2", "rmr-cookie-title", strings.title);
       var message = element("p", "rmr-cookie-text", strings.body);
       var details = element("a", "rmr-cookie-details", strings.details);
-      details.href = "/cookie-notice.html";
+      details.href = "/cookie-notice.html?lang=" + encodeURIComponent(language());
 
       var actions = element("div", "rmr-cookie-actions");
       var reject = element("button", "rmr-cookie-button rmr-cookie-reject", strings.reject);

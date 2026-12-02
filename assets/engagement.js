@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   function track(name, params) {
-    if (typeof window.gtag === "function") {
+    if (window.RMRConsent && window.RMRConsent.getChoice() === true && typeof window.gtag === "function") {
       window.gtag("event", name, Object.assign({
         page_path: window.location.pathname,
         page_title: document.title
