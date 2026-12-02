@@ -14,6 +14,10 @@
     de: {eyebrow:"PROJEKTANFRAGE",title:"Kosten einschätzen und Anfrage senden",intro:"Wähle eine Leistung, gib die Menge an und füge einen Demo-Link hinzu. WhatsApp öffnet sich mit einer vorbereiteten Nachricht, die du prüfen und selbst senden kannst.",name:"Dein Name",service:"Leistung",qty:"Menge",hours:"Aufnahmestunden",songs:"Anzahl der Tracks",texts:"Anzahl der Texte",link:"Demo- oder Datei-Link",details:"Was soll gemacht werden?",estimate:"Unverbindlicher Richtpreis",submit:"Weiter zu WhatsApp ↗",note:"Dies ist eine Schätzung. Bei Preisen „ab“ wird der Endpreis nach Prüfung des Materials vereinbart. Deine Angaben werden nicht auf dieser Website gespeichert.",priceOnRequest:"Preis auf Anfrage",required:"Bitte Namen eingeben und eine Leistung auswählen.",msg:"Neue Projektanfrage über R Music Records",services:[["mix","Multitrack-Mixing mit Vocals",100,"song"],["vocalmix","Vocal-Mixing auf fertigem Instrumental",78,"song"],["master","Mastering",25,"song"],["arrange","Arrangement-Erstellung",180,"from"],["sunorebuild","Suno-Arrangement neu aufbauen",180,"from"],["sunoedit","Suno-Arrangement bearbeiten",100,"from"],["record","Gesangsaufnahme im Studio",0,"hourquote"]]},
     fr: {eyebrow:"DEMANDE DE PROJET",title:"Estimez le coût et envoyez une demande",intro:"Choisissez un service, indiquez la quantité et ajoutez un lien vers votre démo. WhatsApp s’ouvrira avec un message préparé que vous pourrez vérifier et envoyer.",name:"Votre nom",service:"Service",qty:"Quantité",hours:"Heures d’enregistrement",songs:"Nombre de morceaux",texts:"Nombre de textes",link:"Lien vers la démo ou les fichiers",details:"Que souhaitez-vous réaliser ?",estimate:"Estimation de départ",submit:"Continuer sur WhatsApp ↗",note:"Cette estimation est indicative. Pour les services « à partir de », le prix final est convenu après examen des fichiers. Vos informations ne sont pas enregistrées sur ce site.",priceOnRequest:"Prix sur demande",required:"Veuillez saisir votre nom et choisir un service.",msg:"Nouvelle demande via R Music Records",services:[["mix","Mixage multipiste avec voix",100,"song"],["vocalmix","Mixage de voix sur instrumental",78,"song"],["master","Mastering",25,"song"],["arrange","Création d’arrangement",180,"from"],["sunorebuild","Reconstruction d’un arrangement Suno",180,"from"],["sunoedit","Modification d’un arrangement Suno",100,"from"],["record","Session d’enregistrement vocal",0,"hourquote"]]}
   }[lang];
+  function canTrack() {
+    return !!(window.RMRConsent && window.RMRConsent.getChoice() === true && typeof window.gtag === "function");
+  }
+
   var form = root.querySelector("form");
   var service = form.querySelector("[name=service]");
   var qty = form.querySelector("[name=quantity]");
@@ -55,7 +59,7 @@
   service.addEventListener("change", update);
   qty.addEventListener("input", update);
   qty.addEventListener("change", update);
-  form.addEventListener("focusin", function(){ if(!form.dataset.started){form.dataset.started="1"; if(window.gtag)window.gtag("event","form_start",{form_name:"project_request"});} });
+  form.addEventListener("focusin", function(){ if(!form.dataset.started){form.dataset.started="1"; if (canTrack())window.gtag("event","form_start",{form_name:"project_request"});} });
   form.addEventListener("submit", function(event) {
     event.preventDefault();
     if (!nameInput.value.trim() || !selected) { alert(t.required); return; }
@@ -69,9 +73,9 @@
     if (detailsInput.value.trim()) lines.push(t.details + ": " + detailsInput.value.trim());
     var message = lines.join("\n");
     var url = channel === "telegram" ? "https://t.me/r_music_records?text=" + encodeURIComponent(message) : "https://wa.me/380937201536?text=" + encodeURIComponent(message);
-    if (window.gtag) window.gtag("event","form_submit",{form_name:"project_request",service:service.value,quantity:count,estimated_value:total===null?undefined:total,currency:isUA?"UAH":"USD"});
-    if (window.gtag) window.gtag("event","lead_handoff_started",{currency:isUA?"UAH":"USD",value:total===null?undefined:total,service:service.value,form_name:"project_request",messenger:channel});
-    if (window.gtag) window.gtag("event","messenger_handoff_click",{messenger:channel,service:service.value});
+    if (canTrack()) window.gtag("event","form_submit",{form_name:"project_request",service:service.value,quantity:count,estimated_value:total===null?undefined:total,currency:isUA?"UAH":"USD"});
+    if (canTrack()) window.gtag("event","lead_handoff_started",{currency:isUA?"UAH":"USD",value:total===null?undefined:total,service:service.value,form_name:"project_request",messenger:channel});
+    if (canTrack()) window.gtag("event","messenger_handoff_click",{messenger:channel,service:service.value});
     var opened = window.open(url,"_blank");
     if (opened) opened.opener = null; else window.location.href = url;
   });
