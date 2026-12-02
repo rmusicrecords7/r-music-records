@@ -28,7 +28,7 @@ LEAD_FORM_SCRIPT_RE = re.compile(
     re.IGNORECASE,
 )
 CONSENT_SCRIPT_RE = re.compile(
-    r'<script\\b[^>]*src=["\\'][^"\\']*assets/consent\\.js["\\'][^>]*>',
+    r'<script\b[^>]*src=["\'][^"\']*assets/consent\.js["\'][^>]*>',
     re.IGNORECASE,
 )
 CONSENT_JS = ROOT / "assets" / "consent.js"
