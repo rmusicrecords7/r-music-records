@@ -27,6 +27,11 @@ LEAD_FORM_SCRIPT_RE = re.compile(
     r'<script\b[^>]*src=["\'][^"\']*assets/lead-form\.js["\'][^>]*>',
     re.IGNORECASE,
 )
+CONSENT_SCRIPT_RE = re.compile(
+    r'<script\\b[^>]*src=["\\'][^"\\']*assets/consent\\.js["\\'][^>]*>',
+    re.IGNORECASE,
+)
+CONSENT_JS = ROOT / "assets" / "consent.js"
 ENGAGEMENT_JS = ROOT / "assets" / "engagement.js"
 LEAD_FORM_JS = ROOT / "assets" / "lead-form.js"
 SITEMAP = ROOT / "sitemap.xml"
