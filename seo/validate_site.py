@@ -259,47 +259,30 @@ def main():
         "https://rmusicrecords.com/online-music-production-worldwide.html",
     }
 
-    # Validate Sitemap hreflang across every listed URL. HTML hreflang is
-    # compared when present. Sitemap-only language clusters are also valid:
-    # verify targets, self-reference, and reciprocity instead of requiring
-    # duplicate annotations in each HTML file.
+    # Every translated Sitemap cluster must also be present in the HTML head.
+    # This prevents regressions where Sitemap alternates exist but Googlebot
+    # receives no corresponding HTML hreflang annotations. Regional pages
+    # without a translated cluster remain explicitly excluded above.
     for url in urls:
         if url in SITEMAP_HREFLANG_EXCLUDED_URLS:
             continue
         actual = sitemap_alternates.get(url, set())
         page = canonical_to_page.get(url)
         if page is None:
-            if actual:
-                errors.append(f"Missing HTML/canonical for sitemap hreflang URL: {url}")
+            errors.append(f"Missing HTML/canonical for sitemap hreflang URL: {url}")
             continue
         expected = set(page_data[page].alternates)
-        if expected:
-            if not actual:
-                errors.append(f"Missing Sitemap hreflang for HTML alternate cluster: {url}")
-            elif expected != actual:
-                missing = expected - actual
-                extra = actual - expected
-                errors.append(
-                    f"Sitemap hreflang mismatch: {url} "
-                    f"(missing {len(missing)}, extra {len(extra)})"
-                )
-            continue
         if not actual:
-            continue  # URLs without a language cluster are valid.
-        if not any(target_url == url for _, target_url in actual):
-            errors.append(f"Sitemap hreflang missing self-reference: {url}")
-        for language, target_url in actual:
-            target_page = canonical_to_page.get(target_url)
-            if target_page is None:
-                errors.append(
-                    f"Sitemap hreflang target missing HTML/canonical: {url} -> {language} {target_url}"
-                )
-                continue
-            reciprocal = sitemap_alternates.get(target_url, set())
-            if not any(href == url for _, href in reciprocal):
-                errors.append(
-                    f"Non-reciprocal Sitemap hreflang: {url} -> {language} {target_url}"
-                )
+            errors.append(f"Missing Sitemap hreflang for HTML alternate cluster: {url}")
+        if not expected:
+            errors.append(f"Missing HTML hreflang for Sitemap alternate cluster: {url}")
+        if actual and expected and expected != actual:
+            missing = expected - actual
+            extra = actual - expected
+            errors.append(
+                f"Sitemap/HTML hreflang mismatch: {url} "
+                f"(missing {len(missing)}, extra {len(extra)})"
+            )
 
     # Verify GA4 event scripts and expected custom events are present.
     if not ENGAGEMENT_JS.is_file():
