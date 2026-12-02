@@ -201,10 +201,12 @@ def main():
             errors.append(f"Cannot read HTML for hreflang check: {page.relative_to(ROOT)}: {exc}")
             continue
         source = page.relative_to(ROOT).as_posix()
-        if len(GA4_SCRIPT_RE.findall(html_content)) != 1:
-            errors.append("Expected exactly one GA4 loader for G-BRN5N11G4Y: " + source)
-        if len(GA4_CONFIG_RE.findall(html_content)) != 1:
-            errors.append("Expected exactly one GA4 config for G-BRN5N11G4Y: " + source)
+        if GA4_SCRIPT_RE.search(html_content):
+            errors.append("Google Analytics must not load before the visitor opts in: " + source)
+        if GA4_CONFIG_RE.search(html_content):
+            errors.append("Google Analytics config must be initialized by the opt-in consent manager: " + source)
+        if len(CONSENT_SCRIPT_RE.findall(html_content)) != 1:
+            errors.append("Expected exactly one opt-in consent manager script: " + source)
         if len(ENGAGEMENT_SCRIPT_RE.findall(html_content)) != 1:
             errors.append("Expected exactly one GA4 engagement event script: " + source)
         if "data-lead-form" in html_content and len(LEAD_FORM_SCRIPT_RE.findall(html_content)) != 1:
@@ -320,6 +322,15 @@ def main():
         if "var isText = selected &&" not in lead_form_content or "Number(qty.value) > Number(qty.max)" not in lead_form_content:
             errors.append("Lead form is missing text-quantity labeling or quantity-limit clamping: assets/lead-form.js")
 
+    # Analytics must remain disabled until a visitor explicitly opts in.
+    if not CONSENT_JS.is_file():
+        errors.append("Missing opt-in consent manager: assets/consent.js")
+    else:
+        consent_content = CONSENT_JS.read_text(encoding="utf-8")
+        for marker in ("googletagmanager.com/gtag/js?id=", "localStorage", "analytics_storage", "saveChoice", "Allow analytics"):
+            if marker not in consent_content:
+                errors.append("Consent manager is missing required opt-in behavior: " + marker)
+
     # The root homepage is a canonical language URL, not a browser-language redirect.
     # Auto-routing causes Googlebot to see / as a redirect and consolidate it into
     # another locale, so language selection must remain explicit.
@@ -356,7 +367,7 @@ def main():
         for error in errors:
             print(f" - {error}")
         return 1
-    print("PASS: sitemap URLs/lastmod, canonical/indexability, metadata, Open Graph, JSON-LD, hreflang, local links and assets.")
+    print("PASS: sitemap URLs/lastmod, canonical/indexability, metadata, Open Graph, JSON-LD, hreflang, consent gating, local links and assets.")
     return 0
 
 if __name__ == "__main__":
