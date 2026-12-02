@@ -272,10 +272,17 @@ def main():
             errors.append(f"Missing HTML/canonical for sitemap hreflang URL: {url}")
             continue
         expected = set(page_data[page].alternates)
-        if not actual:
-            errors.append(f"Missing Sitemap hreflang for HTML alternate cluster: {url}")
-        if not expected:
-            errors.append(f"Missing HTML hreflang for Sitemap alternate cluster: {url}")
+        required_languages = {"uk", "en", "ru", "de", "fr", "x-default"}
+        actual_languages = {language for language, _ in actual}
+        expected_languages = {language for language, _ in expected}
+        if actual_languages != required_languages:
+            errors.append(f"Sitemap hreflang language set mismatch: {url}")
+        if expected_languages != required_languages:
+            errors.append(f"HTML hreflang language set mismatch: {url}")
+        if not any(target_url == url for _, target_url in actual):
+            errors.append(f"Sitemap hreflang missing self-reference: {url}")
+        if not any(target_url == url for _, target_url in expected):
+            errors.append(f"HTML hreflang missing self-reference: {url}")
         if actual and expected and expected != actual:
             missing = expected - actual
             extra = actual - expected
