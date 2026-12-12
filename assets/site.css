@@ -673,3 +673,4 @@ main .faq-list details p{color:var(--muted)}
 .ab-hint{margin:14px 0 0;color:#8a8a8a;font-size:13px}
 .ab-cta{margin:22px 0 0}
 @media (max-width:600px){.ab-player{padding:20px 18px 16px}.ab-tabs{width:100%}.ab-tab{flex:1}}
+.home-redesign img[src*="vitaliy-studio"]{filter:none;opacity:1;object-position:50% 42%}
