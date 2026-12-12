@@ -599,3 +599,11 @@ main .faq-list details p{color:var(--muted)}
 .reviews-more a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:899px){.review-card{flex-basis:calc((100% - 20px)/2)}}
 @media (max-width:600px){.review-card{flex-basis:86%;padding:24px 20px 20px}}
+
+/* Article meta + lead */
+.home-redesign .article-meta{margin-top:18px;color:#9a9a9a;font-size:.92rem}
+.home-redesign .article-body .article-lead{font-size:1.25rem;line-height:1.55;color:#fff;margin-bottom:8px}
+.home-redesign .article-body .faq-list{margin-top:8px}
+.home-redesign .article-body ul{padding-left:20px}
+.home-redesign .article-body ul li{margin:8px 0}
+.home-redesign .article-body .contact-panel{margin-top:48px}
