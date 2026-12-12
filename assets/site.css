@@ -579,3 +579,23 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign .faq-list summary:after,.home-redesign details summary::after{color:#fff}
 .home-redesign .social-video-section{background:#050505;border-color:#262626}
 .home-redesign .related-card>a,.home-redesign .blog-read,.home-redesign .blog-listing .card .read,.home-redesign .card-link{display:inline-block;padding:6px 0;min-height:24px}
+
+/* Reviews carousel */
+.reviews-section{background:#050505}
+.reviews-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:#555 transparent;-webkit-overflow-scrolling:touch}
+.reviews-track:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.reviews-track::-webkit-scrollbar{height:6px}
+.reviews-track::-webkit-scrollbar-thumb{background:#555;border-radius:3px}
+.review-card{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:28px 26px 24px;border:1px solid #333;background:#0b0b0b;color:#eee}
+.review-card blockquote{margin:0;position:relative;padding-top:34px}
+.review-card blockquote:before{content:"\201C";position:absolute;top:-14px;left:-2px;font-size:64px;line-height:1;color:#fff;font-weight:800}
+.review-card blockquote p{margin:0;font-size:1.08rem;line-height:1.6;color:#f2f2f2}
+.review-card figcaption{display:flex;flex-direction:column;gap:6px;border-top:1px solid #262626;padding-top:16px;font-size:.88rem}
+.review-who{color:#fff;font-weight:600}
+.review-note{color:#9a9a9a;font-style:italic}
+.review-shot{color:#cfcfcf;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0;min-height:24px;align-self:flex-start}
+.review-shot:hover{color:#fff}
+.reviews-more{margin:18px 0 0}
+.reviews-more a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:899px){.review-card{flex-basis:calc((100% - 20px)/2)}}
+@media (max-width:600px){.review-card{flex-basis:86%;padding:24px 20px 20px}}
