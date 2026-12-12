@@ -560,3 +560,15 @@ main .faq-list details p{color:var(--muted)}
 
 /* Real studio photo stays in colour: the orange R Music neon is the only accent on the monochrome site */
 .home-redesign img[src*="studio-hero"]{filter:none;opacity:1}
+
+/* Process and outcome cards: monochrome numbers, readable text */
+.home-redesign .process-card:before{color:#fff}
+.home-redesign .process-card p,.home-redesign .outcome-card p,.home-redesign .service-card p{color:#bdbdbd}
+/* Order form on the dark shell */
+.home-redesign .lead-section .lead-panel{background:#0d0d0d;border:1px solid #343434;border-radius:0}
+.home-redesign .lead-form input,.home-redesign .lead-form select,.home-redesign .lead-form textarea{background:#050505;border:1px solid #3a3a3a;border-radius:0;color:#fff}
+.home-redesign .lead-form input:focus,.home-redesign .lead-form select:focus,.home-redesign .lead-form textarea:focus{border-color:#fff;outline:none}
+.home-redesign .lead-form label,.home-redesign .lead-note{color:#bdbdbd}
+.home-redesign .lead-estimate strong{color:#fff}
+.home-redesign .faq-list summary:after,.home-redesign details summary::after{color:#fff}
+.home-redesign .social-video-section{background:#050505;border-color:#262626}
