@@ -619,3 +619,31 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign .related-articles .related-card p{font-size:14px;line-height:1.55;color:#b5b5b5;margin:0;flex:1}
 .home-redesign .related-articles .related-card>a{color:#fff;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;display:inline-block;padding:6px 0;min-height:24px}
 @media (max-width:760px){.home-redesign .related-articles-grid{grid-template-columns:1fr}}
+
+/* ===== Unified magazine-style article layout ===== */
+.home-redesign main .article-body{max-width:720px;margin:0 auto;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.home-redesign:has(.article-body) .article-hero .wrap{max-width:720px}
+.home-redesign:has(.article-body) .article-hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08}
+.home-redesign main .article-body p,.home-redesign main .article-body li{font-size:18px;line-height:1.75;color:#d6d6d6}
+.home-redesign main .article-body h2{font-size:clamp(26px,3vw,34px);line-height:1.15;letter-spacing:-.035em;color:#fff;margin:56px 0 16px;scroll-margin-top:96px}
+.home-redesign main .article-body h3{font-size:22px;line-height:1.25;color:#fff;margin:36px 0 12px}
+.home-redesign main .article-body strong{color:#fff}
+.home-redesign main .article-body .article-lead{font-size:21px;line-height:1.6;color:#fff}
+.home-redesign main .article-body blockquote{margin:44px 0;padding:6px 0 6px 28px;border-left:3px solid #fff;background:none;font-size:clamp(22px,2.6vw,28px);line-height:1.35;font-weight:700;letter-spacing:-.02em;color:#fff}
+.home-redesign main .article-body blockquote p{font-size:inherit;line-height:inherit;color:inherit;margin:0}
+.home-redesign .article-cover{margin:0 0 40px}
+.home-redesign .article-cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.home-redesign .article-toc{margin:0 0 44px;padding:22px 26px;border:1px solid #2a2a2a;background:#0b0b0b}
+.home-redesign main .article-body .article-toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a9a9a}
+.home-redesign .article-toc ol{margin:0;padding-left:22px}
+.home-redesign main .article-body .article-toc li{margin:6px 0;font-size:16px;line-height:1.5}
+.home-redesign main .article-body .article-toc a{color:#e6e6e6;text-decoration:none}
+.home-redesign main .article-body .article-toc a:hover{color:#fff;text-decoration:underline}
+.home-redesign main .article-body .contact-panel{grid-template-columns:1fr;gap:20px}
+.home-redesign main .article-body .related-articles-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.home-redesign main .article-body .related-card p{font-size:14px;line-height:1.55;color:#b5b5b5}
+@media (max-width:600px){.home-redesign main .article-body p,.home-redesign main .article-body li{font-size:17px}.home-redesign .article-toc{padding:18px}}
+.home-redesign main nav.article-toc{display:block;position:static;width:auto;height:auto;background:#0b0b0b;text-transform:none;letter-spacing:normal;font-size:16px;gap:0}
+.home-redesign main nav.article-toc ol{display:block}
+.home-redesign main nav.article-toc li{display:list-item;color:#8a8a8a}
+.home-redesign main nav.article-toc a{display:inline;padding:0;text-transform:none;letter-spacing:normal;font-size:16px;font-weight:400;line-height:1.5;border:0;background:none}
