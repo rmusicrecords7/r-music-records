@@ -674,3 +674,22 @@ main .faq-list details p{color:var(--muted)}
 .ab-cta{margin:22px 0 0}
 @media (max-width:600px){.ab-player{padding:20px 18px 16px}.ab-tabs{width:100%}.ab-tab{flex:1}}
 .home-redesign img[src*="vitaliy-studio"]{filter:none;opacity:1;object-position:50% 42%}
+
+/* Homepage About block refresh */
+.home-redesign #about .about-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.home-redesign #about .about-photo{position:relative;margin:0;aspect-ratio:4/5;max-height:620px;border:0;border-radius:0;background:#111;overflow:hidden}
+.home-redesign #about .about-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.home-redesign #about .about-caption{position:absolute;left:0;right:0;bottom:0;padding:56px 24px 20px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;flex-direction:column;gap:2px}
+.home-redesign #about .about-caption strong{color:#fff;font-size:20px;letter-spacing:-.02em}
+.home-redesign #about .about-caption span{color:#cfcfcf;font-size:13px}
+.home-redesign #about .about-copy h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1}
+.home-redesign #about .about-copy p{font-size:17px;line-height:1.7;color:#cfcfcf}
+.home-redesign #about .about-stats{list-style:none;margin:28px 0 32px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2c2c2c;border-bottom:1px solid #2c2c2c}
+.home-redesign #about .about-stats li{padding:18px 16px 16px 0;display:flex;flex-direction:column;gap:4px}
+.home-redesign #about .about-stats li+li{padding-left:18px;border-left:1px solid #2c2c2c}
+.home-redesign #about .about-stats strong{color:#fff;font-size:clamp(22px,2.4vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.home-redesign #about .about-stats span{color:#9a9a9a;font-size:13px;line-height:1.35}
+.home-redesign #about .about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.home-redesign #about .about-more{margin:0;color:#fff;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:899px){.home-redesign #about .about-grid{grid-template-columns:1fr}.home-redesign #about .about-photo{aspect-ratio:4/4.2;max-height:none}}
+@media (max-width:480px){.home-redesign #about .about-stats li{padding-right:8px}.home-redesign #about .about-stats li+li{padding-left:10px}.home-redesign #about .about-stats span{font-size:12px}}
