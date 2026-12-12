@@ -693,3 +693,72 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign #about .about-more{margin:0;color:#fff;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:899px){.home-redesign #about .about-grid{grid-template-columns:1fr}.home-redesign #about .about-photo{aspect-ratio:4/4.2;max-height:none}}
 @media (max-width:480px){.home-redesign #about .about-stats li{padding-right:8px}.home-redesign #about .about-stats li+li{padding-left:10px}.home-redesign #about .about-stats span{font-size:12px}}
+
+/* ===================== Design polish v2 ===================== */
+:root{--rm-accent:#ff8a3d;--rm-accent-soft:rgba(255,138,61,.14)}
+/* 1. Brand accent */
+.home-redesign .eyebrow:before{background:var(--rm-accent)}
+.home-redesign .btn:hover{background:var(--rm-accent);border-color:var(--rm-accent);color:#050505}
+.home-redesign .btn-ghost:hover,.home-redesign .btn.btn-ghost:hover{background:transparent;color:var(--rm-accent);border-color:var(--rm-accent)}
+.home-redesign main a:not(.btn):hover{color:var(--rm-accent)}
+.home-redesign :focus-visible{outline:2px solid var(--rm-accent);outline-offset:3px}
+.home-redesign .process-card:before{color:var(--rm-accent)}
+.home-redesign .review-card blockquote:before{color:var(--rm-accent)}
+.home-redesign .faq-list summary:after,.home-redesign details summary:after{color:var(--rm-accent)}
+.home-redesign .ab-play:hover{background:var(--rm-accent)}
+.home-redesign .ab-player[data-state="after"] .ab-tab.is-active{background:var(--rm-accent);color:#050505}
+.home-redesign #about .about-stats strong{color:#fff}
+.home-redesign #about .about-stats li:first-child strong{color:var(--rm-accent)}
+.home-redesign .article-body blockquote{border-left-color:var(--rm-accent)}
+.home-redesign .article-toc-title{color:var(--rm-accent)}
+.home-redesign .related-articles .related-card>a:hover{color:var(--rm-accent)}
+/* signature waveform */
+.home-redesign .hero{position:relative}
+.home-redesign .hero:after{content:"";display:block;height:48px;margin-top:clamp(28px,5vw,56px);background:url(/assets/waveform.svg) repeat-x left center/auto 48px;opacity:.55;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.home-redesign footer{position:relative}
+.home-redesign footer:before{content:"";position:absolute;left:0;right:0;top:-1px;height:18px;transform:translateY(-100%);background:url(/assets/waveform.svg) repeat-x center bottom/auto 18px;opacity:.35}
+/* 2. Rhythm: alternating section backgrounds */
+.home-redesign main>section.section:nth-of-type(odd){background:#060606}
+.home-redesign main>section.section:nth-of-type(even){background:#0e0e0e}
+.home-redesign main>section.quote-band{background:#060606}
+/* quote band */
+.home-redesign .quote-band{padding:clamp(64px,9vw,120px) 0;border-top:1px solid #1e1e1e;border-bottom:1px solid #1e1e1e}
+.home-redesign .quote-band figure{margin:0 auto;max-width:980px;text-align:center}
+.home-redesign .quote-band blockquote{margin:0;position:relative}
+.home-redesign .quote-band blockquote:before{content:"\201C";display:block;font-size:110px;line-height:.6;height:52px;color:var(--rm-accent);font-weight:800}
+.home-redesign .quote-band blockquote p{margin:0;color:#fff;font-size:clamp(26px,3.4vw,44px);line-height:1.2;letter-spacing:-.02em;font-weight:700}
+.home-redesign .quote-band figcaption{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;color:#9a9a9a;font-size:14px}
+.home-redesign .quote-band figcaption a{color:#cfcfcf;text-decoration:underline;text-underline-offset:3px}
+.home-redesign .quote-band-note{font-style:italic}
+/* 3. Typography: calmer hierarchy, no cramped Cyrillic */
+.home-redesign .hero h1{font-size:clamp(42px,5.4vw,72px);line-height:1.02;letter-spacing:-.035em}
+.home-redesign .section-head h2,.home-redesign main h2{letter-spacing:-.028em}
+.home-redesign .section-head h2{font-size:clamp(30px,3.5vw,46px);line-height:1.08}
+.home-redesign .service-hero h1,.home-redesign .article-hero h1{letter-spacing:-.035em}
+@media (max-width:720px){.home-redesign .hero h1{font-size:clamp(36px,10vw,52px)}}
+/* hero proof strip */
+.home-redesign .hero-proof{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.home-redesign .hero-proof-item{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid #2e2e2e;background:#0c0c0c;color:#e6e6e6;font-size:13px;font-weight:600;text-decoration:none;min-height:24px}
+.home-redesign .hero-proof-item strong,.home-redesign .hero-proof-icon{color:var(--rm-accent);font-weight:800}
+.home-redesign a.hero-proof-item:hover{border-color:var(--rm-accent);color:#fff}
+/* 4. Empty space: before/after side by side */
+@media (min-width:1000px){
+ .home-redesign .before-after-section .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);column-gap:64px;align-items:center}
+ .home-redesign .before-after-section .section-head{grid-column:1;grid-row:1;margin-bottom:0}
+ .home-redesign .before-after-section .ab-cta{grid-column:1;grid-row:2;align-self:start}
+ .home-redesign .before-after-section .ab-player{grid-column:2;grid-row:1/span 2;max-width:none}
+}
+.home-redesign #studio-setup .services-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:899px){.home-redesign #studio-setup .services-grid{grid-template-columns:1fr}}
+/* 5. One component language: square corners, unified controls */
+.home-redesign main *:not(.ab-play):not(.gallery-dot):not(input[type=radio]){border-radius:0!important}
+.home-redesign .social-video-card,.home-redesign .service-photo,.home-redesign .service-photo img{border-radius:0!important}
+.home-redesign .gallery-arrow{background:transparent!important;color:#fff!important;border:1px solid #3a3a3a!important;padding:10px 18px;font-weight:700;font-size:13px;letter-spacing:.04em}
+.home-redesign .gallery-arrow:hover{border-color:var(--rm-accent)!important;color:var(--rm-accent)!important}
+.home-redesign .gallery-dot{width:28px!important;height:3px!important;min-width:0;border:0!important;border-radius:0!important;background:#3a3a3a!important;padding:0;position:relative}
+.home-redesign .gallery-dot:before{content:"";position:absolute;inset:-12px -2px}
+.home-redesign .gallery-dot.is-active{background:var(--rm-accent)!important}
+.home-redesign .gallery-dots{gap:8px;align-items:center}
+.home-redesign .about-tags span,.home-redesign .service-tags span,.home-redesign .hero-tags span{border-radius:0}
+.home-redesign #studio-setup .service-card{margin-right:0!important}
+.home-redesign #studio-setup .services-grid{column-gap:28px}
