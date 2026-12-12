@@ -647,3 +647,29 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign main nav.article-toc ol{display:block}
 .home-redesign main nav.article-toc li{display:list-item;color:#8a8a8a}
 .home-redesign main nav.article-toc a{display:inline;padding:0;text-transform:none;letter-spacing:normal;font-size:16px;font-weight:400;line-height:1.5;border:0;background:none}
+
+/* Before / After player */
+.before-after-section{background:#050505}
+.ab-player{max-width:880px;border:1px solid #333;background:#0b0b0b;padding:26px 28px 20px}
+.ab-top{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.ab-play{flex:0 0 64px;width:64px;height:64px;border-radius:50%;border:0;background:#fff;color:#000;cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.ab-play:hover{transform:scale(1.05)}
+.ab-play:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.ab-icon{width:0;height:0;border-left:18px solid #000;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.ab-player.is-playing .ab-icon{width:16px;height:20px;border:0;margin:0;background:linear-gradient(90deg,#000 0 5px,transparent 5px 11px,#000 11px 16px)}
+.ab-meta{display:flex;flex-direction:column;gap:4px;flex:1;min-width:140px}
+.ab-genre{color:#fff;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.ab-work{color:#9a9a9a;font-size:14px}
+.ab-tabs{display:inline-flex;border:1px solid #444}
+.ab-tab{min-width:96px;padding:12px 18px;border:0;background:transparent;color:#bdbdbd;font:inherit;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.ab-tab.is-active{background:#fff;color:#000}
+.ab-tab:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ab-progress{display:flex;align-items:center;gap:14px;margin-top:22px}
+.ab-time{color:#9a9a9a;font-size:13px;font-variant-numeric:tabular-nums;min-width:36px}
+.ab-bar{flex:1;height:6px;background:#2a2a2a;cursor:pointer;position:relative}
+.ab-bar:before{content:"";position:absolute;inset:-10px 0}
+.ab-fill{height:100%;width:0;background:#fff}
+.ab-player[data-state="after"] .ab-fill{background:#ff8a3d}
+.ab-hint{margin:14px 0 0;color:#8a8a8a;font-size:13px}
+.ab-cta{margin:22px 0 0}
+@media (max-width:600px){.ab-player{padding:20px 18px 16px}.ab-tabs{width:100%}.ab-tab{flex:1}}
