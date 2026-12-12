@@ -557,3 +557,6 @@ main .faq-list details p{color:var(--muted)}
 .home-redesign .article-body{margin:0}
 .home-redesign .article-body>*:first-child,.home-redesign .article-body>section:first-child>h2:first-child{margin-top:0}
 @media(max-width:720px){.site-header nav:not(#primary-nav){order:4;width:100%;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px}}
+
+/* Real studio photo stays in colour: the orange R Music neon is the only accent on the monochrome site */
+.home-redesign img[src*="studio-hero"]{filter:none;opacity:1}
