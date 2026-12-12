@@ -101,7 +101,7 @@
   </url>
   <url>
 <loc>https://rmusicrecords.com/blog-en.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/blog.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/blog-en.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/blog.html" />
@@ -111,7 +111,7 @@
   </url>
   <url>
 <loc>https://rmusicrecords.com/blog.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/blog.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/blog-en.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/blog.html" />
@@ -213,7 +213,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/autotune-vocal-correction.html" />
   </url>
   <url>
-<loc>https://rmusicrecords.com/de/blog.html</loc><lastmod>2026-12-02</lastmod>
+<loc>https://rmusicrecords.com/de/blog.html</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/blog.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/blog-en.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/blog.html" />
@@ -664,7 +664,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/autotune-vocal-correction.html" />
   </url>
   <url>
-<loc>https://rmusicrecords.com/fr/blog.html</loc><lastmod>2026-12-02</lastmod>
+<loc>https://rmusicrecords.com/fr/blog.html</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/blog.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/blog-en.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/blog.html" />
@@ -1372,7 +1372,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/autotune-vocal-correction.html" />
   </url>
   <url>
-<loc>https://rmusicrecords.com/ru/blog.html</loc><lastmod>2026-12-02</lastmod>
+<loc>https://rmusicrecords.com/ru/blog.html</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/blog.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/blog-en.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/blog.html" />
@@ -2086,5 +2086,45 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://rmusicrecords.com/fr/about.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/about.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/about-en.html" />
+  </url>
+  <url><loc>https://rmusicrecords.com/suno-rearrangement-cost-ua.html</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/suno-rearrangement-cost-ua.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rmusicrecords.com/de/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rmusicrecords.com/fr/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+  </url>
+  <url><loc>https://rmusicrecords.com/suno-rearrangement-cost.html</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/suno-rearrangement-cost-ua.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rmusicrecords.com/de/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rmusicrecords.com/fr/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+  </url>
+  <url><loc>https://rmusicrecords.com/de/suno-rearrangement-cost.html</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/suno-rearrangement-cost-ua.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rmusicrecords.com/de/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rmusicrecords.com/fr/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+  </url>
+  <url><loc>https://rmusicrecords.com/fr/suno-rearrangement-cost.html</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/suno-rearrangement-cost-ua.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rmusicrecords.com/de/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rmusicrecords.com/fr/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+  </url>
+  <url><loc>https://rmusicrecords.com/ru/suno-rearrangement-cost.html</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rmusicrecords.com/suno-rearrangement-cost-ua.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rmusicrecords.com/ru/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rmusicrecords.com/de/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rmusicrecords.com/fr/suno-rearrangement-cost.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rmusicrecords.com/suno-rearrangement-cost.html" />
   </url>
 </urlset>
