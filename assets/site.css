@@ -910,3 +910,5 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .header-ig{width:44px;padding:0;justify-content:center}
 .header-ig svg{width:22px;height:22px}
 @media(max-width:1000px){.header-ig{width:40px;height:40px}}
+
+.site-header nav a{white-space:nowrap}
