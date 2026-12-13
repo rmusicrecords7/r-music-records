@@ -891,3 +891,7 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .home-redesign main .article-body .article-cta-actions .btn{text-decoration:none}
 .home-redesign main .article-body .article-lead{font-size:19px;line-height:1.6;color:#eee}
 .home-redesign main .article-body p.article-cta-title{color:#fff}
+
+/* Before/after: drag-to-seek on touch and mouse */
+.ab-bar{touch-action:none;-webkit-user-select:none;user-select:none;cursor:pointer}
+.ab-bar:focus-visible{outline:2px solid #ff8a3d;outline-offset:4px}
