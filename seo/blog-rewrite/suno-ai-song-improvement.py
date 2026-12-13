@@ -109,7 +109,7 @@ Suno генерирует сразу весь трек — вокал, инст�
 ## Уровень 2: замена отдельных партий
 Часто весь «пластиковый» звук дают 2–3 партии: барабаны, бас, синтезатор или гитара. Их можно перезаписать или перепрограммировать с нормальными сэмплами и виртуальными инструментами, а остальное оставить из генерации.
 
-Что даёт: крепкий низ, живые барабаны, чёткость — с сохранением узнаваемого звучания. В R Music Records это услуга **доработки аранжировок из Suno** — от 100 $.
+Что даёт: крепкий низ, живые барабаны, чёткость — с сохранением узнаваемого звучания. В R Music Records это услуга **доработки аранжировок из Suno** — 100 $.
 
 ## Уровень 3: полная пересборка аранжировки
 Генерация становится референсом: мелодия, структура, гармония и настроение берутся из неё, а все инструменты записываются и программируются заново. Вокал — либо новая живая запись, либо максимально почищенная версия из генерации.
@@ -139,7 +139,7 @@ FAQ:
 ? Что лучше прислать — MP3 или стемы?
 Стемы в WAV, если они есть. Если нет — WAV-версию трека. MP3 — в крайнем случае.
 ? Сколько стоит доработка трека из Suno?
-Замена отдельных партий — от 100 $, полная пересборка аранжировки — от 180 $. Точную стоимость согласуем после прослушивания.
+Замена отдельных партий — 100 $, полная пересборка аранжировки — от 180 $. Точную стоимость согласуем после прослушивания.
 ? Можно ли убрать AI-голос и оставить музыку?
 Да, вокал можно отделить и заменить живой записью. Качество зависит от исходного файла; со стемами результат лучший.
 '''
@@ -181,7 +181,7 @@ Good for social media, demos or “for friends to hear”.
 ## Level 2: replacing individual parts
 Often the whole “plastic” sound comes from 2–3 parts: drums, bass, a synth or a guitar. These can be re-recorded or reprogrammed with proper samples and virtual instruments, while the rest stays from the generation.
 
-What you get: solid low end, real-sounding drums and clarity, while keeping the recognisable sound. At R Music Records this is **Suno arrangement editing**, from $100.
+What you get: solid low end, real-sounding drums and clarity, while keeping the recognisable sound. At R Music Records this is **Suno arrangement editing**, $100.
 
 ## Level 3: a full arrangement rebuild
 The generation becomes a reference: melody, structure, harmony and mood come from it, and every instrument is recorded and programmed again. The vocal is either a new live recording or a heavily cleaned version of the generated one.
@@ -211,7 +211,7 @@ Mastering slightly improves loudness and tone, but it won’t remove artifacts o
 ? What should I send, an MP3 or stems?
 WAV stems if you have them. If not, the WAV version of the track. MP3 only as a last resort.
 ? How much does Suno track production cost?
-Replacing individual parts from $100, a full arrangement rebuild from $180. The exact price is agreed after I listen.
+Replacing individual parts $100, a full arrangement rebuild from $180. The exact price is agreed after I listen.
 ? Can the AI voice be removed and the music kept?
 Yes, the vocal can be separated and replaced with a live recording. Quality depends on the source file; with stems the result is best.
 '''
@@ -253,7 +253,7 @@ Passt für Social Media, Demos oder „für Freunde“.
 ## Stufe 2: einzelne Parts ersetzen
 Oft kommt der ganze „Plastik“-Sound von 2–3 Parts: Drums, Bass, ein Synth oder eine Gitarre. Diese lassen sich neu einspielen oder mit guten Samples und virtuellen Instrumenten neu programmieren, der Rest bleibt aus der Generierung.
 
-Das bringt es: festen Bass, lebendige Drums und Klarheit bei vertrautem Sound. Bei R Music Records heißt das **Suno-Arrangements bearbeiten**, ab 100 $.
+Das bringt es: festen Bass, lebendige Drums und Klarheit bei vertrautem Sound. Bei R Music Records heißt das **Suno-Arrangements bearbeiten**, 100 $.
 
 ## Stufe 3: das Arrangement komplett neu aufbauen
 Die Generierung wird zur Referenz: Melodie, Struktur, Harmonik und Stimmung werden übernommen, alle Instrumente neu eingespielt und programmiert. Der Gesang wird neu aufgenommen oder maximal gesäubert.
@@ -283,7 +283,7 @@ Mastering verbessert Lautheit und Klang etwas, entfernt aber keine Artefakte und
 ? Was soll ich schicken, MP3 oder Stems?
 Stems als WAV, wenn vorhanden. Sonst die WAV-Version des Tracks. MP3 nur im Notfall.
 ? Was kostet die Bearbeitung eines Suno-Tracks?
-Einzelne Parts ersetzen ab 100 $, kompletter Neuaufbau ab 180 $. Den genauen Preis vereinbaren wir nach dem Reinhören.
+Einzelne Parts ersetzen 100 $, kompletter Neuaufbau ab 180 $. Den genauen Preis vereinbaren wir nach dem Reinhören.
 ? Kann man die KI-Stimme entfernen und die Musik behalten?
 Ja, der Gesang lässt sich trennen und durch eine echte Aufnahme ersetzen. Die Qualität hängt von der Quelldatei ab; mit Stems ist das Ergebnis am besten.
 '''
@@ -325,7 +325,7 @@ Idéal pour les réseaux sociaux, une démo ou « pour les amis ».
 ## Niveau 2 : remplacer certaines parties
 Souvent, tout le son « plastique » vient de 2 ou 3 parties : batterie, basse, un synthé ou une guitare. On peut les réenregistrer ou les reprogrammer avec de bons samples et des instruments virtuels, et garder le reste de la génération.
 
-Ce que ça apporte : des graves solides, une batterie vivante et de la clarté, tout en gardant le son reconnaissable. Chez R Music Records, c’est la **modification d’arrangements Suno**, à partir de 100 $.
+Ce que ça apporte : des graves solides, une batterie vivante et de la clarté, tout en gardant le son reconnaissable. Chez R Music Records, c’est la **modification d’arrangements Suno**, 100 $.
 
 ## Niveau 3 : reconstruire tout l’arrangement
 La génération devient une référence : mélodie, structure, harmonie et ambiance en sont tirées, puis tous les instruments sont réenregistrés et reprogrammés. La voix est soit réenregistrée, soit nettoyée au maximum.
@@ -355,7 +355,7 @@ Il améliore un peu le volume et le timbre, mais n’enlève ni les artefacts ni
 ? Que dois-je envoyer, un MP3 ou des stems ?
 Des stems en WAV si vous en avez. Sinon la version WAV du titre. Le MP3 en dernier recours.
 ? Combien coûte la production d’un morceau Suno ?
-Remplacer certaines parties à partir de 100 $, reconstruire l’arrangement à partir de 180 $. Le prix exact est fixé après écoute.
+Remplacer certaines parties 100 $, reconstruire l’arrangement à partir de 180 $. Le prix exact est fixé après écoute.
 ? Peut-on enlever la voix IA et garder la musique ?
 Oui, la voix peut être séparée et remplacée par un vrai enregistrement. La qualité dépend du fichier source ; avec les stems, le résultat est meilleur.
 '''

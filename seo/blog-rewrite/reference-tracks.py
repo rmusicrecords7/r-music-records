@@ -46,7 +46,7 @@ SVC: mixing
 Референс задає напрям, а не гарантує копію. Якщо бракує аранжування — див. [від демо до аранжування](/demo-to-arrangement-ua.html).
 
 ## Як допоможе R Music Records
-Перед зведенням я слухаю ваші референси, уточнюю, що саме в них важливо, і зводжу трек у цьому напрямі, зберігаючи його індивідуальність. Зведення вокалу під мінус — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Перед зведенням я слухаю ваші референси, уточнюю, що саме в них важливо, і зводжу трек у цьому напрямі, зберігаючи його індивідуальність. Зведення (вокал під мінус або мультитрек до 40 доріжок) з мастерингом у подарунок — 4 500 ₴, окремо мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Скільки референсів надсилати?
@@ -105,7 +105,7 @@ SVC: mixing
 Референс задаёт направление, а не гарантирует копию. Если не хватает аранжировки — см. [от демо к аранжировке](/ru/demo-to-arrangement.html).
 
 ## Как поможет R Music Records
-Перед сведением я слушаю ваши референсы, уточняю, что именно в них важно, и свожу трек в этом направлении, сохраняя его индивидуальность. Сведение вокала под минус — $78, мультитрек — $100, мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
+Перед сведением я слушаю ваши референсы, уточняю, что именно в них важно, и свожу трек в этом направлении, сохраняя его индивидуальность. Сведение (вокал под минус или мультитрек до 40 дорожек) с мастерингом в подарок — $100, отдельно мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Сколько референсов присылать?
@@ -164,7 +164,7 @@ More on loudness in [streaming loudness and LUFS](/streaming-loudness-lufs.html)
 A reference sets the direction; it doesn’t guarantee a copy. If the arrangement is missing, see [from demo to arrangement](/demo-to-arrangement.html).
 
 ## How R Music Records can help
-Before mixing I listen to your references, clarify what matters in each, and mix the track in that direction while keeping its own character. Vocal mix over a beat — $78, multitrack mix — $100, mastering — $25. More on the [mixing](/mixing.html) page.
+Before mixing I listen to your references, clarify what matters in each, and mix the track in that direction while keeping its own character. Mixing (vocals over a beat or a multitrack up to 40 tracks) with free mastering — $100, mastering alone — $25. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? How many references should I send?
@@ -223,7 +223,7 @@ Mehr zur Lautheit in [Streaming-Lautheit und LUFS](/de/streaming-loudness-lufs.h
 Die Referenz gibt die Richtung vor, keine Kopie. Fehlt das Arrangement, siehe [vom Demo zum Arrangement](/de/demo-to-arrangement.html).
 
 ## Wie R Music Records hilft
-Vor dem Mix höre ich deine Referenzen, kläre, worauf es ankommt, und mische den Track in diese Richtung, ohne seinen Charakter zu verlieren. Vocal-Mix auf Beat – $78, Multitrack-Mix – $100, Mastering – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
+Vor dem Mix höre ich deine Referenzen, kläre, worauf es ankommt, und mische den Track in diese Richtung, ohne seinen Charakter zu verlieren. Mixing (Vocals auf Beat oder Multitrack bis 40 Spuren) inkl. Mastering – $100, Mastering einzeln – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Wie viele Referenzen soll ich schicken?
@@ -282,7 +282,7 @@ Plus de détails dans [volume pour le streaming et LUFS](/fr/streaming-loudness-
 La référence donne la direction, pas une copie garantie. S’il manque l’arrangement, voir [de la démo à l’arrangement](/fr/demo-to-arrangement.html).
 
 ## Comment R Music Records peut aider
-Avant le mixage, j’écoute vos références, je précise ce qui compte dans chacune et je mixe dans cette direction en gardant le caractère du morceau. Mix voix sur instrumental — 78 $, mix multipiste — 100 $, mastering — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Avant le mixage, j’écoute vos références, je précise ce qui compte dans chacune et je mixe dans cette direction en gardant le caractère du morceau. Mixage (voix sur instrumental ou multipiste jusqu’à 40 pistes) avec mastering offert — 100 $, mastering seul — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Combien de références envoyer ?

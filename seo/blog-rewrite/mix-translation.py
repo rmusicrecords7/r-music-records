@@ -41,7 +41,7 @@ SVC: mixing
 Мастеринг допомагає вирівняти загальний баланс і гучність, але не виправить мікс, у якому вокал тоне чи бас конфліктує з бочкою. Тому перевіряти треба ще до мастерингу. Що робить кожен етап — у статті [зведення vs мастеринг](/mixing-vs-mastering-ua.html).
 
 ## Як допоможе R Music Records
-Я перевіряю кожен мікс на студійних моніторах, навушниках, телефоні й у моно, а потім — разом із вашими референсами. Зведення вокалу під мінус — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Я перевіряю кожен мікс на студійних моніторах, навушниках, телефоні й у моно, а потім — разом із вашими референсами. Зведення (вокал під мінус або мультитрек до 40 доріжок) з мастерингом у подарунок — 4 500 ₴, окремо мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? На скількох системах потрібно перевіряти?
@@ -95,7 +95,7 @@ SVC: mixing
 Мастеринг помогает выровнять общий баланс и громкость, но не исправит микс, в котором вокал тонет или бас конфликтует с бочкой. Поэтому проверять нужно ещё до мастеринга. Что делает каждый этап — в статье [сведение vs мастеринг](/ru/mixing-vs-mastering.html).
 
 ## Как поможет R Music Records
-Я проверяю каждый микс на студийных мониторах, наушниках, телефоне и в моно, а затем — вместе с вашими референсами. Сведение вокала под минус — $78, мультитрек — $100, мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
+Я проверяю каждый микс на студийных мониторах, наушниках, телефоне и в моно, а затем — вместе с вашими референсами. Сведение (вокал под минус или мультитрек до 40 дорожек) с мастерингом в подарок — $100, отдельно мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? На скольких системах нужно проверять?
@@ -149,7 +149,7 @@ The goal isn’t a perfect sound everywhere, but a vocal, rhythm and main idea y
 Mastering helps even out the overall balance and loudness, but it can’t fix a mix where the vocal is buried or the bass fights the kick. That’s why checking happens before mastering. What each stage does: [mixing vs mastering](/mixing-vs-mastering.html).
 
 ## How R Music Records can help
-I check every mix on studio monitors, headphones, a phone and in mono, then against your references. Vocal mix over a beat — $78, multitrack mix — $100, mastering — $25. More on the [mixing](/mixing.html) page.
+I check every mix on studio monitors, headphones, a phone and in mono, then against your references. Mixing (vocals over a beat or a multitrack up to 40 tracks) with free mastering — $100, mastering alone — $25. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? How many systems should I check on?
@@ -203,7 +203,7 @@ Ziel ist nicht überall perfekter Klang, sondern dass Stimme, Rhythmus und Kerni
 Mastering gleicht Gesamtbalance und Lautheit aus, rettet aber keinen Mix, in dem die Stimme untergeht oder Bass und Kick kämpfen. Darum wird vor dem Mastering geprüft. Was jede Stufe macht: [Mixing vs. Mastering](/de/mixing-vs-mastering.html).
 
 ## Wie R Music Records hilft
-Ich prüfe jeden Mix auf Studiomonitoren, Kopfhörern, Handy und in mono, danach im Vergleich mit deinen Referenzen. Vocal-Mix auf Beat – $78, Multitrack-Mix – $100, Mastering – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
+Ich prüfe jeden Mix auf Studiomonitoren, Kopfhörern, Handy und in mono, danach im Vergleich mit deinen Referenzen. Mixing (Vocals auf Beat oder Multitrack bis 40 Spuren) inkl. Mastering – $100, Mastering einzeln – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Auf wie vielen Systemen sollte ich prüfen?
@@ -257,7 +257,7 @@ Le but n’est pas un son parfait partout, mais une voix, un rythme et une idée
 Le mastering harmonise l’équilibre global et le volume, mais ne corrige pas un mix où la voix est noyée ou la basse se bat avec la grosse caisse. C’est pourquoi on vérifie avant le mastering. Le rôle de chaque étape : [mixage vs mastering](/fr/mixing-vs-mastering.html).
 
 ## Comment R Music Records peut aider
-Je vérifie chaque mix sur enceintes de studio, casque, téléphone et en mono, puis en comparaison avec vos références. Mix voix sur instrumental — 78 $, mix multipiste — 100 $, mastering — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Je vérifie chaque mix sur enceintes de studio, casque, téléphone et en mono, puis en comparaison avec vos références. Mixage (voix sur instrumental ou multipiste jusqu’à 40 pistes) avec mastering offert — 100 $, mastering seul — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Sur combien de systèmes faut-il vérifier ?

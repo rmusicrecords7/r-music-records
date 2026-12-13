@@ -58,7 +58,7 @@ FAQ:
 ? Що вказати в кредитах, якщо трек зі Suno, а вокал живий?
 Вкажіть роль AI в музиці відповідно до полів дистриб’ютора, а себе — як автора тексту й виконавця вокалу.
 ? Скільки коштує заміна AI-вокалу живим?
-Залежить від запису й обсягу; доопрацювання треку Suno — від 4 000 ₴. Точну ціну погоджуємо після прослуховування.
+Залежить від запису й обсягу; доопрацювання треку Suno — 4 000 ₴. Точну ціну погоджуємо після прослуховування.
 '''
 L['ru']='''
 TITLE: Маркировка AI в кредитах и запрет клонов голоса: что нужно знать артисту
@@ -107,7 +107,7 @@ SVC: vocal
 О борьбе платформ со спамом — в статье [Spotify, музыка с ИИ и спам](/ru/spotify-ai-music-spam.html).
 
 ## Чем поможет R Music Records
-Я помогаю заменить AI-вокал живым: запись, тюнинг, обработка и сведение с музыкой. Также дорабатываю и пересобираю треки из Suno: доработка — от 100 $, полная пересборка — от 180 $. Подробнее — на странице [записи вокала](/ru/vocal-recording.html).
+Я помогаю заменить AI-вокал живым: запись, тюнинг, обработка и сведение с музыкой. Также дорабатываю и пересобираю треки из Suno: доработка — 100 $, полная пересборка — от 180 $. Подробнее — на странице [записи вокала](/ru/vocal-recording.html).
 
 FAQ:
 ? Обязательно ли указывать использование AI?
@@ -119,7 +119,7 @@ FAQ:
 ? Что указать в кредитах, если трек из Suno, а вокал живой?
 Укажите роль AI в музыке согласно полям дистрибьютора, а себя — как автора текста и исполнителя вокала.
 ? Сколько стоит замена AI-вокала живым?
-Зависит от записи и объёма; доработка трека Suno — от 100 $. Точную цену согласуем после прослушивания.
+Зависит от записи и объёма; доработка трека Suno — 100 $. Точную цену согласуем после прослушивания.
 '''
 L['en']='''
 TITLE: AI Music Credits and Voice Cloning: What Artists Need to Know
@@ -168,7 +168,7 @@ A live voice removes most legal questions, sounds more natural and builds the ar
 On platforms’ fight against spam: [Spotify filters 50 million AI spam tracks](/spotify-ai-music-spam.html).
 
 ## How R Music Records helps
-I help replace an AI vocal with a live one: recording, tuning, processing and mixing it with the music. I also develop and rebuild Suno tracks: editing from $100, a full rebuild from $180. More on the [vocal recording page](/vocal-recording.html).
+I help replace an AI vocal with a live one: recording, tuning, processing and mixing it with the music. I also develop and rebuild Suno tracks: editing $100, a full rebuild from $180. More on the [vocal recording page](/vocal-recording.html).
 
 FAQ:
 ? Do I have to disclose AI use?
@@ -180,7 +180,7 @@ Yes, if the service allows it. For a release a live recording is still better.
 ? What should the credits say if the track is from Suno but the vocal is live?
 Disclose AI’s role in the music according to your distributor’s fields, and credit yourself as lyricist and vocalist.
 ? How much does replacing an AI vocal with a live one cost?
-It depends on the recording and scope; Suno track editing is from $100. The exact price is agreed after listening.
+It depends on the recording and scope; Suno track editing is $100. The exact price is agreed after listening.
 '''
 L['de']='''
 TITLE: KI-Musik: Credits und Voice Cloning – was Artists wissen müssen
@@ -229,7 +229,7 @@ Eine echte Stimme klärt die meisten rechtlichen Fragen, klingt natürlicher und
 Zum Kampf der Plattformen gegen Spam: [Spotify, KI-Musik und Spam](/de/spotify-ai-music-spam.html).
 
 ## Wie R Music Records hilft
-Ich helfe, KI-Gesang durch echten zu ersetzen: Aufnahme, Tuning, Bearbeitung und Mix mit der Musik. Außerdem bearbeite und baue ich Suno-Tracks neu auf: Bearbeitung ab 100 $, kompletter Neuaufbau ab 180 $. Mehr auf der Seite [Gesangsaufnahme](/de/vocal-recording.html).
+Ich helfe, KI-Gesang durch echten zu ersetzen: Aufnahme, Tuning, Bearbeitung und Mix mit der Musik. Außerdem bearbeite und baue ich Suno-Tracks neu auf: Bearbeitung 100 $, kompletter Neuaufbau ab 180 $. Mehr auf der Seite [Gesangsaufnahme](/de/vocal-recording.html).
 
 FAQ:
 ? Muss ich die KI-Nutzung angeben?
@@ -290,7 +290,7 @@ Une vraie voix lève la plupart des questions juridiques, sonne plus naturelle e
 Sur la lutte des plateformes contre le spam : [Spotify, musique IA et spam](/fr/spotify-ai-music-spam.html).
 
 ## Comment R Music Records vous aide
-Je vous aide à remplacer une voix IA par une vraie : enregistrement, tuning, traitement et mixage avec la musique. Je retravaille et reconstruis aussi les titres Suno : modification à partir de 100 $, reconstruction complète à partir de 180 $. Plus d’infos sur la page [enregistrement vocal](/fr/vocal-recording.html).
+Je vous aide à remplacer une voix IA par une vraie : enregistrement, tuning, traitement et mixage avec la musique. Je retravaille et reconstruis aussi les titres Suno : modification 100 $, reconstruction complète à partir de 180 $. Plus d’infos sur la page [enregistrement vocal](/fr/vocal-recording.html).
 
 FAQ:
 ? Faut-il obligatoirement mentionner l’IA ?

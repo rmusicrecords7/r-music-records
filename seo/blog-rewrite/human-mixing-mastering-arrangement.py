@@ -42,7 +42,7 @@ SVC: mixing
 Умови різняться між компаніями й змінюються. Не завантажуйте чужі записи без дозволу.
 
 ## Як допоможе R Music Records
-Якщо ви готуєте реліз і хочете виразний вокал, контрольований низ, цілісне звучання чи індивідуальне аранжування — надішліть демо й референс. Обговоримо кроки й вартість до початку роботи. Зведення вокалу під мінус — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴, аранжування — від 8 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Якщо ви готуєте реліз і хочете виразний вокал, контрольований низ, цілісне звучання чи індивідуальне аранжування — надішліть демо й референс. Обговоримо кроки й вартість до початку роботи. Зведення (вокал під мінус або мультитрек до 40 доріжок) з мастерингом у подарунок — 4 500 ₴, окремо мастеринг — 1 000 ₴, аранжування — від 8 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Чи можна випустити трек після AI-мастерингу?
@@ -97,7 +97,7 @@ SVC: mixing
 Условия различаются между компаниями и меняются. Не загружайте чужие записи без разрешения.
 
 ## Как поможет R Music Records
-Если вы готовите релиз и хотите выразительный вокал, контролируемый низ, целостное звучание или индивидуальную аранжировку — пришлите демо и референс. Обсудим шаги и стоимость до начала работы. Сведение вокала под минус — $78, мультитрек — $100, мастеринг — $25, аранжировка — от $180. Подробнее — на странице [сведение](/ru/mixing.html).
+Если вы готовите релиз и хотите выразительный вокал, контролируемый низ, целостное звучание или индивидуальную аранжировку — пришлите демо и референс. Обсудим шаги и стоимость до начала работы. Сведение (вокал под минус или мультитрек до 40 дорожек) с мастерингом в подарок — $100, отдельно мастеринг — $25, аранжировка — от $180. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Можно ли выпустить трек после AI-мастеринга?
@@ -152,7 +152,7 @@ Before uploading an unreleased vocal, stems or a demo to an online service, read
 Terms differ between companies and change over time. Don’t upload other people’s recordings without permission.
 
 ## How R Music Records can help
-If you’re preparing a release and want an expressive vocal, a controlled low end, a cohesive sound or an individual arrangement, send me your demo and a reference. We’ll discuss the steps and price before any work starts. Vocal mix over a beat — $78, multitrack mix — $100, mastering — $25, arrangement — from $180. More on the [mixing](/mixing.html) page.
+If you’re preparing a release and want an expressive vocal, a controlled low end, a cohesive sound or an individual arrangement, send me your demo and a reference. We’ll discuss the steps and price before any work starts. Mixing (vocals over a beat or a multitrack up to 40 tracks) with free mastering — $100, mastering alone — $25, arrangement — from $180. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? Can I release a track after AI mastering?
@@ -207,7 +207,7 @@ Bevor du unveröffentlichten Gesang, Stems oder Demos in einen Onlinedienst läd
 Die Bedingungen unterscheiden sich und ändern sich. Lade keine fremden Aufnahmen ohne Erlaubnis hoch.
 
 ## Wie R Music Records hilft
-Wenn du einen Release vorbereitest und ausdrucksstarken Gesang, kontrollierten Bass, einen geschlossenen Sound oder ein individuelles Arrangement willst, schick mir Demo und Referenz. Schritte und Preis klären wir vor Arbeitsbeginn. Vocal-Mix auf Beat – $78, Multitrack-Mix – $100, Mastering – $25, Arrangement – ab $180. Mehr auf der Seite [Mixing](/de/mixing.html).
+Wenn du einen Release vorbereitest und ausdrucksstarken Gesang, kontrollierten Bass, einen geschlossenen Sound oder ein individuelles Arrangement willst, schick mir Demo und Referenz. Schritte und Preis klären wir vor Arbeitsbeginn. Mixing (Vocals auf Beat oder Multitrack bis 40 Spuren) inkl. Mastering – $100, Mastering einzeln – $25, Arrangement – ab $180. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Kann ich einen Track nach KI-Mastering veröffentlichen?
@@ -262,7 +262,7 @@ Avant d’envoyer une voix inédite, des stems ou une démo à un service en lig
 Les conditions varient selon les entreprises et évoluent. N’envoyez pas d’enregistrements d’autrui sans autorisation.
 
 ## Comment R Music Records peut aider
-Si vous préparez une sortie et voulez une voix expressive, des graves maîtrisés, un son cohérent ou un arrangement personnalisé, envoyez-moi votre démo et une référence. On discutera des étapes et du prix avant de commencer. Mix voix sur instrumental — 78 $, mix multipiste — 100 $, mastering — 25 $, arrangement — à partir de 180 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Si vous préparez une sortie et voulez une voix expressive, des graves maîtrisés, un son cohérent ou un arrangement personnalisé, envoyez-moi votre démo et une référence. On discutera des étapes et du prix avant de commencer. Mixage (voix sur instrumental ou multipiste jusqu’à 40 pistes) avec mastering offert — 100 $, mastering seul — 25 $, arrangement — à partir de 180 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Peut-on sortir un morceau après un mastering IA ?

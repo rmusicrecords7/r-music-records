@@ -107,7 +107,7 @@ SVC: suno
 Пошаговый план релиза — в статье [как довести трек из Suno до релиза](/ru/suno-track-to-release.html).
 
 ## Цены и примеры
-Доработка аранжировок Suno — **от 100 $**, полная пересборка — от 180 $. Послушайте пример перебивки аранжировки «до/после» на странице [доработки Suno](/ru/suno-production.html). Больше о роли человека в процессе — в статье [живое сведение, мастеринг и аранжировка](/ru/human-mixing-mastering-arrangement.html).
+Доработка аранжировок Suno — **100 $**, полная пересборка — от 180 $. Послушайте пример перебивки аранжировки «до/после» на странице [доработки Suno](/ru/suno-production.html). Больше о роли человека в процессе — в статье [живое сведение, мастеринг и аранжировка](/ru/human-mixing-mastering-arrangement.html).
 
 FAQ:
 ? Может ли Suno заменить музыкального продюсера?
@@ -117,7 +117,7 @@ FAQ:
 ? Сохранится ли моя мелодия после пересборки?
 Да, если вы этого хотите. Мелодию, гармонию и настроение обычно берут за основу.
 ? Сколько стоит работа продюсера с треком Suno?
-Доработка — от 100 $, полная пересборка — от 180 $.
+Доработка — 100 $, полная пересборка — от 180 $.
 ? Нужно ли мне разбираться в музыке?
 Нет. Достаточно объяснить, что нравится, а что нет. Технические решения — задача продюсера.
 '''
@@ -168,7 +168,7 @@ Honestly, not every track needs one. If the song is for yourself, a gift or a jo
 Step-by-step release plan: [from Suno generation to release](/suno-track-to-release.html).
 
 ## Prices and examples
-Suno arrangement editing **from $100**, a full rebuild from $180. Hear a before/after arrangement rebuild on the [Suno production page](/suno-production.html). More on the human role in the process: [human mixing, mastering and arrangement](/human-mixing-mastering-arrangement.html).
+Suno arrangement editing **$100**, a full rebuild from $180. Hear a before/after arrangement rebuild on the [Suno production page](/suno-production.html). More on the human role in the process: [human mixing, mastering and arrangement](/human-mixing-mastering-arrangement.html).
 
 FAQ:
 ? Can Suno replace a music producer?
@@ -178,7 +178,7 @@ Checks the structure, replaces or re-records parts, works on the vocal, and mixe
 ? Will my melody be kept after a rebuild?
 Yes, if you want it to be. Melody, harmony and mood are usually used as the base.
 ? How much does a producer cost for a Suno track?
-Editing from $100, a full rebuild from $180.
+Editing $100, a full rebuild from $180.
 ? Do I need to understand music?
 No. It’s enough to explain what you like and what you don’t. The technical decisions are the producer’s job.
 '''
@@ -229,7 +229,7 @@ Ehrlich gesagt braucht nicht jeder Track einen. Ist der Song für dich selbst, e
 Schritt-für-Schritt-Plan zum Release: [Vom Suno-Track zum Release](/de/suno-track-to-release.html).
 
 ## Preise und Beispiele
-Suno-Arrangements bearbeiten **ab 100 $**, kompletter Neuaufbau ab 180 $. Ein Vorher/Nachher-Beispiel findest du auf der Seite [Suno-Produktion](/de/suno-production.html). Mehr zur Rolle des Menschen: [menschliches Mixing, Mastering und Arrangement](/de/human-mixing-mastering-arrangement.html).
+Suno-Arrangements bearbeiten **100 $**, kompletter Neuaufbau ab 180 $. Ein Vorher/Nachher-Beispiel findest du auf der Seite [Suno-Produktion](/de/suno-production.html). Mehr zur Rolle des Menschen: [menschliches Mixing, Mastering und Arrangement](/de/human-mixing-mastering-arrangement.html).
 
 FAQ:
 ? Kann Suno einen Musikproduzenten ersetzen?
@@ -239,7 +239,7 @@ Er prüft die Struktur, ersetzt oder spielt Parts neu ein, arbeitet am Gesang un
 ? Bleibt meine Melodie nach einem Neuaufbau erhalten?
 Ja, wenn du es willst. Melodie, Harmonik und Stimmung dienen meist als Basis.
 ? Was kostet ein Produzent für einen Suno-Track?
-Bearbeitung ab 100 $, kompletter Neuaufbau ab 180 $.
+Bearbeitung 100 $, kompletter Neuaufbau ab 180 $.
 ? Muss ich mich mit Musik auskennen?
 Nein. Es genügt zu erklären, was dir gefällt und was nicht. Die technischen Entscheidungen sind Aufgabe des Produzenten.
 '''
@@ -290,7 +290,7 @@ Honnêtement, tous les titres n’en ont pas besoin. Si la chanson est pour vous
 Le plan de sortie étape par étape : [d’un morceau Suno à la sortie](/fr/suno-track-to-release.html).
 
 ## Tarifs et exemples
-Modification d’arrangements Suno **à partir de 100 $**, reconstruction complète à partir de 180 $. Écoutez un exemple avant/après sur la page [production Suno](/fr/suno-production.html). Plus sur le rôle humain : [mixage, mastering et arrangement humains](/fr/human-mixing-mastering-arrangement.html).
+Modification d’arrangements Suno **100 $**, reconstruction complète à partir de 180 $. Écoutez un exemple avant/après sur la page [production Suno](/fr/suno-production.html). Plus sur le rôle humain : [mixage, mastering et arrangement humains](/fr/human-mixing-mastering-arrangement.html).
 
 FAQ:
 ? Suno peut-il remplacer un producteur ?
@@ -300,7 +300,7 @@ Il vérifie la structure, remplace ou réenregistre des parties, travaille la vo
 ? Ma mélodie sera-t-elle conservée après la reconstruction ?
 Oui, si vous le souhaitez. Mélodie, harmonie et ambiance servent généralement de base.
 ? Combien coûte un producteur pour un titre Suno ?
-Modification à partir de 100 $, reconstruction complète à partir de 180 $.
+Modification 100 $, reconstruction complète à partir de 180 $.
 ? Dois-je m’y connaître en musique ?
 Non. Il suffit d’expliquer ce qui vous plaît ou non. Les décisions techniques reviennent au producteur.
 '''

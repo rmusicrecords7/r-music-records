@@ -3,13 +3,13 @@ L['uk']='''
 TITLE: Скільки коштує зведення й мастеринг у 2026: ціни та від чого вони залежать
 DESC: Реальні ціни на зведення вокалу, мультитреку та мастеринг онлайн. Що впливає на вартість, що входить у ціну, скільки правок і як не переплатити.
 H1: Скільки коштує зведення й мастеринг і від чого залежить ціна
-LEAD: Зведення вокалу під готовий мінус у R Music Records коштує 3 500 ₴, зведення мультитреку з вокалом — 4 500 ₴, мастеринг — 1 000 ₴ за трек. Нижче пояснюю, з чого складається ціна, чому в різних студіях вона відрізняється в рази і як отримати якісний результат без переплат.
+LEAD: У R Music Records будь-яке зведення — вокал під готовий мінус або мультитрек із вокалом до 40 доріжок — коштує 4 500 ₴ з мастерингом у подарунок, окремо мастеринг — 1 000 ₴ за трек. Нижче пояснюю, з чого складається ціна, чому в різних студіях вона відрізняється в рази і як отримати якісний результат без переплат.
 KW: ціна зведення, скільки коштує зведення, вартість мастерингу, зведення вокалу ціна, зведення та мастеринг онлайн, ціна зведення треку
 SVC: mixing
 ## Коротко: актуальні ціни
 Щоб не шукати по всьому сайту, ось базові тарифи. Вони діють для більшості пісень у жанрах поп, реп, хіп-хоп, рок та акустика.
 
-- **Зведення вокалу під готовий мінус** — 3 500 ₴. Ви надсилаєте біт одним файлом і окремі доріжки вокалу.
+- **Зведення вокалу під готовий мінус** — 4 500 ₴. Ви надсилаєте біт одним файлом і окремі доріжки вокалу.
 - **Зведення мультитреку з вокалом** — 4 500 ₴. Кожен інструмент і вокал окремими доріжками (стемами).
 - **Мастеринг** — 1 000 ₴ за трек. Фінальна обробка готового міксу під стрімінги.
 - **Зведення + мастеринг** — сумуються: наприклад, мультитрек + мастеринг = 5 500 ₴.
@@ -73,7 +73,7 @@ SVC: mixing
 
 FAQ:
 ? Скільки коштує зведення вокалу під мінус?
-3 500 ₴ за трек у R Music Records. У ціну входить чистка, обробка вокалу, баланс із мінусом, простір і погоджені правки.
+4 500 ₴ за трек у R Music Records. У ціну входить чистка, обробка вокалу, баланс із мінусом, простір і погоджені правки.
 ? Скільки коштує мастеринг одного треку?
 1 000 ₴ за трек. Для EP чи альбому треки мастеряться разом, щоб звучали як одне ціле.
 ? Чи можна замовити тільки мастеринг?
@@ -87,13 +87,13 @@ L['ru']='''
 TITLE: Сколько стоит сведение и мастеринг в 2026: цены и от чего они зависят
 DESC: Реальные цены на сведение вокала, мультитрека и мастеринг онлайн. Что влияет на стоимость, что входит в цену, сколько правок и как не переплатить.
 H1: Сколько стоит сведение и мастеринг и от чего зависит цена
-LEAD: Сведение вокала под готовый минус в R Music Records стоит 78 $, сведение мультитрека с вокалом — 100 $, мастеринг — 25 $ за трек. Ниже объясняю, из чего складывается цена, почему в разных студиях она отличается в разы и как получить качественный результат без переплат.
+LEAD: В R Music Records любое сведение — вокал под готовый минус или мультитрек с вокалом до 40 дорожек — стоит 100 $ с мастерингом в подарок, отдельно мастеринг — 25 $ за трек. Ниже объясняю, из чего складывается цена, почему в разных студиях она отличается в разы и как получить качественный результат без переплат.
 KW: цена сведения, сколько стоит сведение, стоимость мастеринга, сведение вокала цена, сведение и мастеринг онлайн, цена сведения трека
 SVC: mixing
 ## Коротко: актуальные цены
 Чтобы не искать по всему сайту, вот базовые тарифы. Они действуют для большинства песен в жанрах поп, рэп, хип-хоп, рок и акустика.
 
-- **Сведение вокала под готовый минус** — 78 $. Вы присылаете бит одним файлом и отдельные дорожки вокала.
+- **Сведение вокала под готовый минус** — 100 $. Вы присылаете бит одним файлом и отдельные дорожки вокала.
 - **Сведение мультитрека с вокалом** — 100 $. Каждый инструмент и вокал отдельными дорожками (стемами).
 - **Мастеринг** — 25 $ за трек. Финальная обработка готового микса под стриминги.
 - **Сведение + мастеринг** — суммируются: например, мультитрек + мастеринг = 125 $.
@@ -157,7 +157,7 @@ SVC: mixing
 
 FAQ:
 ? Сколько стоит сведение вокала под минус?
-78 $ за трек в R Music Records. В цену входит чистка, обработка вокала, баланс с минусом, пространство и согласованные правки.
+100 $ за трек в R Music Records. В цену входит чистка, обработка вокала, баланс с минусом, пространство и согласованные правки.
 ? Сколько стоит мастеринг одного трека?
 25 $ за трек. Для EP или альбома треки мастерятся вместе, чтобы звучали как одно целое.
 ? Можно заказать только мастеринг?
@@ -171,13 +171,13 @@ L['en']='''
 TITLE: How Much Do Mixing and Mastering Cost in 2026? Prices Explained
 DESC: Real prices for online vocal mixing, multitrack mixing and mastering. What affects the cost, what is included, how many revisions you get and how not to overpay.
 H1: How much do mixing and mastering cost, and what determines the price?
-LEAD: At R Music Records, mixing vocals over a finished beat costs $78, multitrack mixing with vocals costs $100, and mastering costs $25 per track. Below I explain what the price is made of, why it varies so much between studios, and how to get a great result without overpaying.
+LEAD: At R Music Records, any mix — vocals over a finished beat or a multitrack with vocals up to 40 tracks — costs $100 with mastering included free, and mastering on its own costs $25 per track. Below I explain what the price is made of, why it varies so much between studios, and how to get a great result without overpaying.
 KW: mixing price, how much does mixing cost, mastering cost, vocal mixing price, online mixing and mastering, cost to mix a song
 SVC: mixing
 ## Quick answer: current prices
 So you don’t have to dig through the site, here are the base rates. They cover most songs in pop, rap, hip-hop, rock and acoustic genres.
 
-- **Vocal mixing over a finished beat** — $78. You send the beat as one file plus separate vocal tracks.
+- **Vocal mixing over a finished beat** — $100. You send the beat as one file plus separate vocal tracks.
 - **Multitrack mixing with vocals** — $100. Every instrument and vocal on its own track (stems).
 - **Mastering** — $25 per track. Final processing of a finished mix for streaming.
 - **Mixing + mastering** — the prices add up: multitrack + mastering = $125.
@@ -241,7 +241,7 @@ Listen to the before/after examples on the [home page](/index-en.html#before-aft
 
 FAQ:
 ? How much does it cost to mix vocals over a beat?
-$78 per track at R Music Records. It includes cleanup, vocal processing, balance with the beat, space and the agreed revisions.
+$100 per track at R Music Records. It includes cleanup, vocal processing, balance with the beat, space and the agreed revisions.
 ? How much does mastering one track cost?
 $25 per track. For an EP or album the tracks are mastered together so they sound like one release.
 ? Can I order mastering only?
@@ -255,13 +255,13 @@ L['de']='''
 TITLE: Was kosten Mixing und Mastering 2026? Preise und Einflussfaktoren
 DESC: Echte Preise für Online-Vocal-Mixing, Multitrack-Mixing und Mastering. Was den Preis beeinflusst, was enthalten ist, wie viele Korrekturen es gibt und wie du nicht zu viel zahlst.
 H1: Was kosten Mixing und Mastering – und wovon hängt der Preis ab?
-LEAD: Bei R Music Records kostet Vocal-Mixing auf einem fertigen Beat 78 $, Multitrack-Mixing mit Vocals 100 $ und Mastering 25 $ pro Track. Hier erkläre ich, woraus sich der Preis zusammensetzt, warum er zwischen Studios so stark schwankt und wie du ein starkes Ergebnis bekommst, ohne zu viel zu bezahlen.
+LEAD: Bei R Music Records kostet jeder Mix – Vocals auf einem fertigen Beat oder Multitrack mit Vocals bis 40 Spuren – 100 $ inklusive Mastering, Mastering allein kostet 25 $ pro Track. Hier erkläre ich, woraus sich der Preis zusammensetzt, warum er zwischen Studios so stark schwankt und wie du ein starkes Ergebnis bekommst, ohne zu viel zu bezahlen.
 KW: Mixing Preis, was kostet Mixing, Mastering Kosten, Vocal Mixing Preis, Mixing und Mastering online, Song mischen lassen Kosten
 SVC: mixing
 ## Kurz gesagt: aktuelle Preise
 Damit du nicht die ganze Seite durchsuchen musst, hier die Grundpreise. Sie gelten für die meisten Songs in Pop, Rap, Hip-Hop, Rock und Akustik.
 
-- **Vocal-Mixing auf fertigem Beat** — 78 $. Du schickst den Beat als eine Datei und die Gesangsspuren einzeln.
+- **Vocal-Mixing auf fertigem Beat** — 100 $. Du schickst den Beat als eine Datei und die Gesangsspuren einzeln.
 - **Multitrack-Mixing mit Vocals** — 100 $. Jedes Instrument und jede Stimme auf einer eigenen Spur (Stems).
 - **Mastering** — 25 $ pro Track. Finale Bearbeitung eines fertigen Mixes für Streaming.
 - **Mixing + Mastering** — die Preise addieren sich: Multitrack + Mastering = 125 $.
@@ -325,7 +325,7 @@ Hör dir die Vorher/Nachher-Beispiele auf der [Startseite](/de/index.html#before
 
 FAQ:
 ? Was kostet Vocal-Mixing auf einem Beat?
-78 $ pro Track bei R Music Records. Enthalten sind Säubern, Vocal-Bearbeitung, Balance mit dem Beat, Raum und die vereinbarten Korrekturen.
+100 $ pro Track bei R Music Records. Enthalten sind Säubern, Vocal-Bearbeitung, Balance mit dem Beat, Raum und die vereinbarten Korrekturen.
 ? Was kostet das Mastering eines Tracks?
 25 $ pro Track. Bei EP oder Album werden die Tracks gemeinsam gemastert, damit sie wie ein Release klingen.
 ? Kann ich nur Mastering bestellen?
@@ -339,13 +339,13 @@ L['fr']='''
 TITLE: Combien coûtent le mixage et le mastering en 2026 ? Prix expliqués
 DESC: Les vrais prix du mixage voix, du mixage multipiste et du mastering en ligne. Ce qui influence le tarif, ce qui est inclus, combien de retouches et comment ne pas payer trop cher.
 H1: Combien coûtent le mixage et le mastering, et de quoi dépend le prix ?
-LEAD: Chez R Music Records, le mixage d’une voix sur instrumental coûte 78 $, le mixage multipiste avec voix 100 $ et le mastering 25 $ par morceau. Voici de quoi se compose le prix, pourquoi il varie autant d’un studio à l’autre et comment obtenir un très bon résultat sans payer trop cher.
+LEAD: Chez R Music Records, tout mixage — voix sur instrumental ou multipiste avec voix jusqu’à 40 pistes — coûte 100 $ avec le mastering offert ; le mastering seul coûte 25 $ par morceau. Voici de quoi se compose le prix, pourquoi il varie autant d’un studio à l’autre et comment obtenir un très bon résultat sans payer trop cher.
 KW: prix mixage, combien coûte un mixage, prix mastering, mixage voix prix, mixage et mastering en ligne, tarif mixage morceau
 SVC: mixing
 ## En bref : les prix actuels
 Pour vous éviter de chercher partout sur le site, voici les tarifs de base. Ils couvrent la plupart des morceaux pop, rap, hip-hop, rock et acoustiques.
 
-- **Mixage voix sur instrumental** — 78 $. Vous envoyez l’instru en un fichier et les pistes de voix séparées.
+- **Mixage voix sur instrumental** — 100 $. Vous envoyez l’instru en un fichier et les pistes de voix séparées.
 - **Mixage multipiste avec voix** — 100 $. Chaque instrument et chaque voix sur sa propre piste (stems).
 - **Mastering** — 25 $ par morceau. Traitement final d’un mix terminé pour le streaming.
 - **Mixage + mastering** — les prix s’additionnent : multipiste + mastering = 125 $.
@@ -409,7 +409,7 @@ Le mixage en ligne est généralement moins cher : pas de location de studio ni 
 
 FAQ:
 ? Combien coûte le mixage d’une voix sur instrumental ?
-78 $ par morceau chez R Music Records, nettoyage, traitement de la voix, équilibre avec l’instru, espace et retouches convenues compris.
+100 $ par morceau chez R Music Records, nettoyage, traitement de la voix, équilibre avec l’instru, espace et retouches convenues compris.
 ? Combien coûte le mastering d’un morceau ?
 25 $ par morceau. Pour un EP ou un album, les titres sont masterisés ensemble pour sonner comme une seule sortie.
 ? Puis-je commander uniquement le mastering ?

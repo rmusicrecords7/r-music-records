@@ -81,7 +81,7 @@ SVC: suno
 Если AI участвовал в создании трека, честно укажите это в полях дистрибьютора. Человечность — это не сокрытие AI, а реальный творческий вклад. Подробнее — в статье [AI в музыкальных кредитах](/ru/ai-credits-voice-cloning.html).
 
 ## Как поможет R Music Records
-Я пересобираю треки из Suno и других генераторов: живые и виртуальные инструменты, живой вокал, чистка артефактов, сведение и мастеринг. Доработка трека — от $100, полная пересборка — от $180. Подробнее — на странице [доработка Suno](/ru/suno-production.html).
+Я пересобираю треки из Suno и других генераторов: живые и виртуальные инструменты, живой вокал, чистка артефактов, сведение и мастеринг. Доработка трека — $100, полная пересборка — от $180. Подробнее — на странице [доработка Suno](/ru/suno-production.html).
 
 FAQ:
 ? Можно ли сделать AI-трек полностью «человеческим»?
@@ -128,7 +128,7 @@ Don’t quantize everything to zero and tune every note. Slightly loose timing, 
 If AI was involved in making the track, state it honestly in your distributor’s fields. Sounding human isn’t about hiding AI — it’s about real creative input. More in [AI in music credits](/ai-credits-voice-cloning.html).
 
 ## How R Music Records can help
-I rebuild tracks from Suno and other generators: live and virtual instruments, real vocals, artifact cleanup, mixing and mastering. Track edit — from $100, full rebuild — from $180. More on the [Suno production](/suno-production.html) page.
+I rebuild tracks from Suno and other generators: live and virtual instruments, real vocals, artifact cleanup, mixing and mastering. Track edit — $100, full rebuild — from $180. More on the [Suno production](/suno-production.html) page.
 
 FAQ:
 ? Can an AI track become fully “human”?
@@ -175,7 +175,7 @@ Quantisiere nicht alles auf null und tune nicht jede Note. Leicht lockeres Timin
 Wenn KI an deinem Track beteiligt war, gib das ehrlich in den Feldern deines Vertriebs an. Menschlich klingen heißt nicht, KI zu verstecken, sondern echten kreativen Beitrag zu leisten. Mehr dazu in [KI in Musik-Credits](/de/ai-credits-voice-cloning.html).
 
 ## Wie R Music Records hilft
-Ich baue Tracks aus Suno und anderen Generatoren neu auf: echte und virtuelle Instrumente, echter Gesang, Artefaktbereinigung, Mixing und Mastering. Bearbeitung – ab $100, kompletter Neuaufbau – ab $180. Mehr auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich baue Tracks aus Suno und anderen Generatoren neu auf: echte und virtuelle Instrumente, echter Gesang, Artefaktbereinigung, Mixing und Mastering. Bearbeitung – $100, kompletter Neuaufbau – ab $180. Mehr auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Kann ein KI-Track komplett „menschlich“ werden?
@@ -222,7 +222,7 @@ Ne quantifiez pas tout à zéro et ne tunez pas chaque note. Un timing légèrem
 Si l’IA a participé à la création du morceau, indiquez-le honnêtement dans les champs de votre distributeur. Sonner humain, ce n’est pas cacher l’IA, c’est apporter une vraie contribution créative. Plus de détails dans [l’IA dans les crédits musicaux](/fr/ai-credits-voice-cloning.html).
 
 ## Comment R Music Records peut aider
-Je reconstruis des morceaux issus de Suno et d’autres générateurs : instruments réels et virtuels, vraie voix, nettoyage des artefacts, mixage et mastering. Retouche — à partir de 100 $, reconstruction complète — à partir de 180 $. Plus d’infos sur la page [production Suno](/fr/suno-production.html).
+Je reconstruis des morceaux issus de Suno et d’autres générateurs : instruments réels et virtuels, vraie voix, nettoyage des artefacts, mixage et mastering. Retouche — 100 $, reconstruction complète — à partir de 180 $. Plus d’infos sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Un morceau IA peut-il devenir entièrement « humain » ?

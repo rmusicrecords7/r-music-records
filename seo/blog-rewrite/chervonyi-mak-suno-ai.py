@@ -73,7 +73,7 @@ Suno может помочь воплотить замысел в звучани
 Если планируете выпускать музыку на стримингах, проверяйте актуальные правила конкретного сервиса и дистрибьютора по использованию AI, правам на материалы и требованиям к контенту. Условия различаются и меняются, поэтому не стоит полагаться на предположения. Подробнее — в статьях [права на треки из Suno](/ru/suno-track-rights.html) и [AI в музыкальных кредитах](/ru/ai-credits-voice-cloning.html).
 
 ## Как поможет R Music Records
-Я работаю с музыкой как продюсер и помогаю развивать начальные идеи. Если вы работаете с Suno, но хотите более профессионального звучания и индивидуального подхода, пришлите демо и коротко опишите желаемый результат. Доработка трека — от $100, полная пересборка — от $180. Подробнее — на странице [доработка Suno](/ru/suno-production.html).
+Я работаю с музыкой как продюсер и помогаю развивать начальные идеи. Если вы работаете с Suno, но хотите более профессионального звучания и индивидуального подхода, пришлите демо и коротко опишите желаемый результат. Доработка трека — $100, полная пересборка — от $180. Подробнее — на странице [доработка Suno](/ru/suno-production.html).
 
 FAQ:
 ? Можно ли выпустить трек сразу после генерации в Suno?
@@ -116,7 +116,7 @@ Mastering doesn’t replace reworking the arrangement, and mixing can’t fix ev
 If you plan to release on streaming services, check the current rules of the specific service and distributor on AI use, rights to the material and content requirements. Terms differ and change, so don’t rely on assumptions. More in [Suno track rights](/suno-track-rights.html) and [AI in music credits](/ai-credits-voice-cloning.html).
 
 ## How R Music Records can help
-I work with music as a producer and help develop initial ideas. If you use Suno but want a more professional sound and an individual approach, send me your demo and a short description of the result you want. Track edit — from $100, full rebuild — from $180. More on the [Suno production](/suno-production.html) page.
+I work with music as a producer and help develop initial ideas. If you use Suno but want a more professional sound and an individual approach, send me your demo and a short description of the result you want. Track edit — $100, full rebuild — from $180. More on the [Suno production](/suno-production.html) page.
 
 FAQ:
 ? Can I release a track straight after generating it in Suno?
@@ -159,7 +159,7 @@ Mastering ersetzt keine Überarbeitung des Arrangements, und Mixing behebt nicht
 Wenn du auf Streamingdiensten veröffentlichen willst, prüfe die aktuellen Regeln des jeweiligen Dienstes und Vertriebs zu KI-Nutzung, Rechten am Material und Inhaltsanforderungen. Die Bedingungen unterscheiden sich und ändern sich – verlass dich nicht auf Vermutungen. Mehr dazu in [Rechte an Suno-Tracks](/de/suno-track-rights.html) und [KI in Musik-Credits](/de/ai-credits-voice-cloning.html).
 
 ## Wie R Music Records hilft
-Ich arbeite als Produzent und helfe, erste Ideen weiterzuentwickeln. Wenn du mit Suno arbeitest, aber einen professionelleren Sound und einen individuellen Ansatz willst, schick mir dein Demo und beschreib kurz das gewünschte Ergebnis. Bearbeitung – ab $100, kompletter Neuaufbau – ab $180. Mehr auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich arbeite als Produzent und helfe, erste Ideen weiterzuentwickeln. Wenn du mit Suno arbeitest, aber einen professionelleren Sound und einen individuellen Ansatz willst, schick mir dein Demo und beschreib kurz das gewünschte Ergebnis. Bearbeitung – $100, kompletter Neuaufbau – ab $180. Mehr auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Kann ich einen Track direkt nach der Generierung in Suno veröffentlichen?
@@ -202,7 +202,7 @@ Le mastering ne remplace pas une refonte de l’arrangement, et le mixage ne cor
 Si vous comptez sortir votre musique en streaming, vérifiez les règles actuelles du service et du distributeur concernant l’usage de l’IA, les droits sur le matériel et les exigences de contenu. Les conditions varient et évoluent : ne vous fiez pas aux suppositions. Plus de détails dans [droits sur les morceaux Suno](/fr/suno-track-rights.html) et [l’IA dans les crédits musicaux](/fr/ai-credits-voice-cloning.html).
 
 ## Comment R Music Records peut aider
-Je travaille la musique en tant que producteur et j’aide à développer des idées de départ. Si vous utilisez Suno mais voulez un son plus professionnel et une approche personnalisée, envoyez-moi votre démo avec une courte description du résultat souhaité. Retouche — à partir de 100 $, reconstruction complète — à partir de 180 $. Plus d’infos sur la page [production Suno](/fr/suno-production.html).
+Je travaille la musique en tant que producteur et j’aide à développer des idées de départ. Si vous utilisez Suno mais voulez un son plus professionnel et une approche personnalisée, envoyez-moi votre démo avec une courte description du résultat souhaité. Retouche — 100 $, reconstruction complète — à partir de 180 $. Plus d’infos sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Peut-on sortir un morceau juste après l’avoir généré dans Suno ?

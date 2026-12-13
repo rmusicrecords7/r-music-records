@@ -125,7 +125,7 @@ LUFS (Loudness Units relative to Full Scale) — единица измерени
 4. Слушайте не только громкость, но и удар, ширину и чистоту на одинаковом уровне.
 
 ## Что даёт профессиональный мастеринг
-Мастеринг — это не «сделать громче». Это баланс тембра, контроль динамики, ширина, подготовка к разным системам воспроизведения и правильная громкость для вашего жанра. В R Music Records мастеринг — **от 25 $** за трек, сведение — от 78 $. Я отправляю мастер с проверенным уровнем LUFS и True Peak. Примеры «до/после» — на странице [мастеринга](/ru/mastering.html). Разница между сведением и мастерингом объяснена в статье [сведение или мастеринг](/ru/mixing-vs-mastering.html).
+Мастеринг — это не «сделать громче». Это баланс тембра, контроль динамики, ширина, подготовка к разным системам воспроизведения и правильная громкость для вашего жанра. В R Music Records мастеринг — **25 $** за трек, сведение — 100 $. Я отправляю мастер с проверенным уровнем LUFS и True Peak. Примеры «до/после» — на странице [мастеринга](/ru/mastering.html). Разница между сведением и мастерингом объяснена в статье [сведение или мастеринг](/ru/mixing-vs-mastering.html).
 
 FAQ:
 ? Обязательно ли делать мастер на −14 LUFS для Spotify?
@@ -137,7 +137,7 @@ FAQ:
 ? Почему мой трек тише других на YouTube?
 Возможно, у него меньше плотность или другой баланс частот. YouTube приглушает громкие треки, но тихие обычно не усиливает, поэтому очень тихий мастер может проигрывать.
 ? Сколько стоит мастеринг в R Music Records?
-От 25 $ за трек; сведение — от 78 $.
+От 25 $ за трек; сведение — 100 $.
 '''
 L['en']='''
 TITLE: Streaming Loudness and LUFS: How Loud Should Your Track Be?
@@ -195,7 +195,7 @@ When converted to streaming formats (AAC, Ogg, Opus), peaks can rise. If a maste
 4. Listen not just to loudness but to punch, width and clarity at equal level.
 
 ## What professional mastering gives you
-Mastering isn’t “making it louder”. It’s tonal balance, dynamics control, width, translation across playback systems and the right loudness for your genre. At R Music Records mastering costs **from $25** per track, mixing from $78. I deliver masters with checked LUFS and True Peak. Hear before/after examples on the [mastering page](/mastering.html). The difference between the two stages is explained in [mixing vs mastering](/mixing-vs-mastering.html).
+Mastering isn’t “making it louder”. It’s tonal balance, dynamics control, width, translation across playback systems and the right loudness for your genre. At R Music Records mastering costs **$25** per track, mixing $100. I deliver masters with checked LUFS and True Peak. Hear before/after examples on the [mastering page](/mastering.html). The difference between the two stages is explained in [mixing vs mastering](/mixing-vs-mastering.html).
 
 FAQ:
 ? Do I have to master to −14 LUFS for Spotify?
@@ -207,7 +207,7 @@ Usually no higher than −1 dBTP. Very loud masters benefit from more headroom t
 ? Why is my track quieter than others on YouTube?
 It may have less density or a different frequency balance. YouTube turns loud tracks down but usually doesn’t turn quiet ones up, so a very quiet master can lose out.
 ? How much does mastering at R Music Records cost?
-From $25 per track; mixing from $78.
+$25 per track; mixing $100.
 '''
 L['de']='''
 TITLE: Lautheit und LUFS beim Streaming: Wie laut sollte ein Track sein?
@@ -265,7 +265,7 @@ Bei der Konvertierung in Streamingformate (AAC, Ogg, Opus) können die Spitzen s
 4. Achte nicht nur auf Lautheit, sondern auf Punch, Breite und Klarheit bei gleichem Pegel.
 
 ## Was professionelles Mastering bringt
-Mastering heißt nicht „lauter machen“. Es geht um tonale Balance, Dynamikkontrolle, Breite, Übertragbarkeit auf verschiedene Systeme und die richtige Lautheit für dein Genre. Bei R Music Records kostet Mastering **ab 25 $** pro Track, Mixing ab 78 $. Ich liefere Master mit geprüften LUFS- und True-Peak-Werten. Vorher/Nachher-Beispiele findest du auf der [Mastering-Seite](/de/mastering.html). Den Unterschied der beiden Schritte erklärt [Mixing vs. Mastering](/de/mixing-vs-mastering.html).
+Mastering heißt nicht „lauter machen“. Es geht um tonale Balance, Dynamikkontrolle, Breite, Übertragbarkeit auf verschiedene Systeme und die richtige Lautheit für dein Genre. Bei R Music Records kostet Mastering **25 $** pro Track, Mixing 100 $. Ich liefere Master mit geprüften LUFS- und True-Peak-Werten. Vorher/Nachher-Beispiele findest du auf der [Mastering-Seite](/de/mastering.html). Den Unterschied der beiden Schritte erklärt [Mixing vs. Mastering](/de/mixing-vs-mastering.html).
 
 FAQ:
 ? Muss ich für Spotify auf −14 LUFS mastern?
@@ -277,7 +277,7 @@ Meist höchstens −1 dBTP. Sehr laute Master profitieren von mehr Reserve, um V
 ? Warum ist mein Track auf YouTube leiser als andere?
 Vielleicht hat er weniger Dichte oder eine andere Frequenzbalance. YouTube senkt laute Tracks ab, hebt leise aber meist nicht an – ein sehr leiser Master kann also verlieren.
 ? Was kostet Mastering bei R Music Records?
-Ab 25 $ pro Track; Mixing ab 78 $.
+Ab 25 $ pro Track; Mixing 100 $.
 '''
 L['fr']='''
 TITLE: Niveau sonore et LUFS en streaming : quelle cible choisir ?
@@ -335,7 +335,7 @@ Lors de la conversion vers les formats de streaming (AAC, Ogg, Opus), les crête
 4. Écoutez non seulement le volume, mais aussi l’impact, la largeur et la clarté à niveau égal.
 
 ## Ce qu’apporte un mastering professionnel
-Le mastering, ce n’est pas « monter le son ». C’est l’équilibre tonal, le contrôle de la dynamique, la largeur, la compatibilité avec différents systèmes d’écoute et le bon volume pour votre genre. Chez R Music Records, le mastering coûte **à partir de 25 $** par titre, mixage à partir de 78 $. Je livre des masters aux niveaux LUFS et True Peak vérifiés. Écoutez des exemples avant/après sur la [page mastering](/fr/mastering.html). La différence entre les deux étapes : [mixage ou mastering](/fr/mixing-vs-mastering.html).
+Le mastering, ce n’est pas « monter le son ». C’est l’équilibre tonal, le contrôle de la dynamique, la largeur, la compatibilité avec différents systèmes d’écoute et le bon volume pour votre genre. Chez R Music Records, le mastering coûte **25 $** par titre, mixage 100 $. Je livre des masters aux niveaux LUFS et True Peak vérifiés. Écoutez des exemples avant/après sur la [page mastering](/fr/mastering.html). La différence entre les deux étapes : [mixage ou mastering](/fr/mixing-vs-mastering.html).
 
 FAQ:
 ? Faut-il masteriser à −14 LUFS pour Spotify ?
@@ -347,5 +347,5 @@ En général pas plus de −1 dBTP. Les masters très forts gagnent à garder pl
 ? Pourquoi mon titre est-il plus faible que les autres sur YouTube ?
 Il est peut-être moins dense ou a un autre équilibre fréquentiel. YouTube baisse les titres forts mais ne remonte généralement pas les faibles, donc un master très faible peut y perdre.
 ? Combien coûte le mastering chez R Music Records ?
-À partir de 25 $ par titre ; mixage à partir de 78 $.
+À partir de 25 $ par titre ; mixage 100 $.
 '''

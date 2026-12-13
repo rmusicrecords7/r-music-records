@@ -40,7 +40,7 @@ SVC: mixing
 Технічні терміни варто звіряти з оригіналом — автоматичний переклад іноді втрачає нюанси. Зручно перекладати невеликими фрагментами й зберігати англійські назви ключових понять.
 
 ## Як допоможе R Music Records
-Книги дають розуміння, а для конкретного треку потрібна практика. Якщо потрібна допомога з вашим міксом — зведу вокал під мінус за 3 500 ₴ або мультитрек за 4 500 ₴, з поясненням ключових рішень. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Книги дають розуміння, а для конкретного треку потрібна практика. Якщо потрібна допомога з вашим міксом — зведу вокал під мінус або мультитрек за 4 500 ₴ з мастерингом у подарунок, з поясненням ключових рішень. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Яку книгу читати першою?
@@ -93,7 +93,7 @@ SVC: mixing
 Технические термины стоит сверять с оригиналом — автоматический перевод иногда теряет нюансы. Удобно переводить небольшими фрагментами и сохранять английские названия ключевых понятий.
 
 ## Как поможет R Music Records
-Книги дают понимание, а для конкретного трека нужна практика. Если нужна помощь с вашим миксом — сведу вокал под минус за $78 или мультитрек за $100, с объяснением ключевых решений. Подробнее — на странице [сведение](/ru/mixing.html).
+Книги дают понимание, а для конкретного трека нужна практика. Если нужна помощь с вашим миксом — сведу вокал под минус или мультитрек за $100 с мастерингом в подарок, с объяснением ключевых решений. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Какую книгу читать первой?
@@ -146,7 +146,7 @@ All three are dense, practical books — don’t try to absorb them in one go. R
 If English isn’t your first language, AI translation of short passages helps; just check technical terms against the original, since automatic translation sometimes loses nuance.
 
 ## How R Music Records can help
-Books give you understanding; a specific track needs practice. If you’d like help with your mix, I’ll mix a vocal over a beat for $78 or a multitrack for $100 and explain the key decisions. More on the [mixing](/mixing.html) page.
+Books give you understanding; a specific track needs practice. If you’d like help with your mix, I’ll mix a vocal over a beat or a multitrack for $100 with free mastering and explain the key decisions. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? Which book should I read first?
@@ -199,7 +199,7 @@ Die Bücher sind auf Englisch, aber das muss nicht abschrecken. Ich habe sie mit
 Fachbegriffe solltest du mit dem Original abgleichen – automatische Übersetzung verliert manchmal Nuancen. Am besten in kleinen Abschnitten übersetzen und die englischen Begriffe für Schlüsselkonzepte beibehalten.
 
 ## Wie R Music Records hilft
-Bücher geben Verständnis, ein konkreter Track braucht Praxis. Wenn du Hilfe bei deinem Mix willst, mische ich Gesang auf Beat für $78 oder einen Multitrack für $100 und erkläre die wichtigsten Entscheidungen. Mehr auf der Seite [Mixing](/de/mixing.html).
+Bücher geben Verständnis, ein konkreter Track braucht Praxis. Wenn du Hilfe bei deinem Mix willst, mische ich Gesang auf Beat oder einen Multitrack für $100 inkl. Mastering und erkläre die wichtigsten Entscheidungen. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Welches Buch zuerst?
@@ -252,7 +252,7 @@ Ces livres sont en anglais, mais cela ne doit pas arrêter. Je les ai lus en m�
 Vérifiez les termes techniques dans l’original — la traduction automatique perd parfois des nuances. Mieux vaut traduire par petits fragments et garder les termes anglais des notions clés.
 
 ## Comment R Music Records peut aider
-Les livres donnent la compréhension ; un morceau concret demande de la pratique. Si vous voulez de l’aide sur votre mix, je mixe une voix sur instrumental pour 78 $ ou un multipiste pour 100 $, en expliquant les choix principaux. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Les livres donnent la compréhension ; un morceau concret demande de la pratique. Si vous voulez de l’aide sur votre mix, je mixe une voix sur instrumental ou un multipiste pour 100 $ avec mastering offert, en expliquant les choix principaux. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Quel livre lire en premier ?

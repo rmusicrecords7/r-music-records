@@ -111,7 +111,7 @@ SVC: suno
 6. Честно указывайте использование AI, если этого требует дистрибьютор.
 
 ## Чем поможет R Music Records
-Я работаю с треками, которые вы вправе использовать, и превращаю генерацию в профессиональный релиз: пересобираю аранжировку, записываю живые партии, помогаю с вокалом, свожу и мастерю. Права на композицию и запись остаются за вами. Доработка — от 100 $, полная пересборка — от 180 $. Пример — на странице [доработки Suno](/ru/suno-production.html).
+Я работаю с треками, которые вы вправе использовать, и превращаю генерацию в профессиональный релиз: пересобираю аранжировку, записываю живые партии, помогаю с вокалом, свожу и мастерю. Права на композицию и запись остаются за вами. Доработка — 100 $, полная пересборка — от 180 $. Пример — на странице [доработки Suno](/ru/suno-production.html).
 
 FAQ:
 ? Могу ли я выпустить трек из Suno на Spotify?
@@ -174,7 +174,7 @@ Even if Suno allows commercial use, a distributor may have its own AI-content ru
 6. Disclose AI use honestly if your distributor requires it.
 
 ## How R Music Records helps
-I work with tracks you have the right to use and turn a generation into a professional release: rebuilding the arrangement, recording live parts, helping with vocals, mixing and mastering. The rights to the composition and recording stay with you. Editing from $100, a full rebuild from $180. An example is on the [Suno production page](/suno-production.html).
+I work with tracks you have the right to use and turn a generation into a professional release: rebuilding the arrangement, recording live parts, helping with vocals, mixing and mastering. The rights to the composition and recording stay with you. Editing $100, a full rebuild from $180. An example is on the [Suno production page](/suno-production.html).
 
 FAQ:
 ? Can I release a Suno track on Spotify?
@@ -237,7 +237,7 @@ Auch wenn Suno kommerzielle Nutzung erlaubt, kann ein Vertrieb eigene Regeln fü
 6. Gib die KI-Nutzung ehrlich an, wenn dein Vertrieb es verlangt.
 
 ## Wie R Music Records hilft
-Ich arbeite mit Tracks, die du nutzen darfst, und mache aus einer Generierung ein professionelles Release: Arrangement neu aufbauen, Live-Parts aufnehmen, beim Gesang helfen, mischen und mastern. Die Rechte an Komposition und Aufnahme bleiben bei dir. Bearbeitung ab 100 $, kompletter Neuaufbau ab 180 $. Ein Beispiel findest du auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich arbeite mit Tracks, die du nutzen darfst, und mache aus einer Generierung ein professionelles Release: Arrangement neu aufbauen, Live-Parts aufnehmen, beim Gesang helfen, mischen und mastern. Die Rechte an Komposition und Aufnahme bleiben bei dir. Bearbeitung 100 $, kompletter Neuaufbau ab 180 $. Ein Beispiel findest du auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Darf ich einen Suno-Track auf Spotify veröffentlichen?
@@ -300,7 +300,7 @@ Même si Suno autorise l’usage commercial, un distributeur peut avoir ses prop
 6. Signalez honnêtement l’usage de l’IA si votre distributeur l’exige.
 
 ## Comment R Music Records vous aide
-Je travaille sur des titres que vous avez le droit d’utiliser et je transforme une génération en sortie professionnelle : nouvel arrangement, parties jouées, aide pour la voix, mixage et mastering. Les droits sur la composition et l’enregistrement restent les vôtres. Modification à partir de 100 $, reconstruction complète à partir de 180 $. Un exemple sur la page [production Suno](/fr/suno-production.html).
+Je travaille sur des titres que vous avez le droit d’utiliser et je transforme une génération en sortie professionnelle : nouvel arrangement, parties jouées, aide pour la voix, mixage et mastering. Les droits sur la composition et l’enregistrement restent les vôtres. Modification 100 $, reconstruction complète à partir de 180 $. Un exemple sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Puis-je sortir un titre Suno sur Spotify ?

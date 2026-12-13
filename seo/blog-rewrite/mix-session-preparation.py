@@ -55,7 +55,7 @@ SVC: mixing
 Темп, тональність, WAV однакової частоти, усі доріжки з одного старту, зрозумілі назви. Усе це — у статті [підготовка доріжок до онлайн-зведення](/prepare-stems-for-online-mixing-ua.html).
 
 ## Скільки це економить
-Підготовлена сесія — це менше кіл правок, коротші терміни й результат, ближчий до вашого задуму з першої версії. У R Music Records зведення вокалу під біт — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴. Якщо не впевнені, чи сесія готова, надішліть чорновий мікс — я підкажу, що доробити.
+Підготовлена сесія — це менше кіл правок, коротші терміни й результат, ближчий до вашого задуму з першої версії. У R Music Records будь-яке зведення — 4 500 ₴ з мастерингом у подарунок (вокал під біт або мультитрек до 40 доріжок), окремо мастеринг — 1 000 ₴. Якщо не впевнені, чи сесія готова, надішліть чорновий мікс — я підкажу, що доробити.
 
 FAQ:
 ? Чи можна віддати на зведення, якщо аранжування ще не завершене?
@@ -125,7 +125,7 @@ SVC: mixing
 Темп, тональность, WAV одной частоты, все дорожки с одного старта, понятные названия. Всё это — в статье [подготовка дорожек к онлайн-сведению](/ru/prepare-stems-for-online-mixing.html).
 
 ## Сколько это экономит
-Подготовленная сессия — это меньше кругов правок, короче сроки и результат, ближе к вашей задумке с первой версии. В R Music Records сведение вокала под бит — от 78 $, мультитрек — 100 $, мастеринг — 25 $. Если не уверены, готова ли сессия, пришлите черновой микс — я подскажу, что доделать.
+Подготовленная сессия — это меньше кругов правок, короче сроки и результат, ближе к вашей задумке с первой версии. В R Music Records любое сведение — 100 $ с мастерингом в подарок (вокал под бит или мультитрек до 40 дорожек), отдельно мастеринг — 25 $. Если не уверены, готова ли сессия, пришлите черновой микс — я подскажу, что доделать.
 
 FAQ:
 ? Можно ли отдать на сведение, если аранжировка ещё не закончена?
@@ -195,7 +195,7 @@ Think ahead: main version, instrumental, no-backing-vocals version, clean versio
 Tempo, key, WAV at one sample rate, all tracks from the same start, clear names. All of this is in [preparing stems for online mixing](/prepare-stems-for-online-mixing.html).
 
 ## What it saves you
-A prepared session means fewer revision rounds, shorter timelines and a first version closer to your idea. At R Music Records, vocals over a beat cost from $78, a multitrack mix $100, mastering $25. If you’re not sure your session is ready, send a rough mix and I’ll tell you what to finish.
+A prepared session means fewer revision rounds, shorter timelines and a first version closer to your idea. At R Music Records, any mix costs $100 with free mastering, mastering alone $25. If you’re not sure your session is ready, send a rough mix and I’ll tell you what to finish.
 
 FAQ:
 ? Can I send a song for mixing if the arrangement isn’t finished?
@@ -265,7 +265,7 @@ Denk voraus: Hauptversion, Instrumental, Version ohne Backings, Clean-Version oh
 Tempo, Tonart, WAV mit einer Samplerate, alle Spuren mit demselben Start, klare Namen. Alles dazu in [Spuren für Online-Mixing vorbereiten](/de/prepare-stems-for-online-mixing.html).
 
 ## Was das spart
-Eine vorbereitete Session bedeutet weniger Korrekturrunden, kürzere Zeiten und eine erste Version, die näher an deiner Idee ist. Bei R Music Records kosten Vocals auf einen Beat ab 78 $, ein Multitrack-Mix 100 $, Mastering 25 $. Unsicher, ob die Session bereit ist? Schick einen Rohmix, und ich sage dir, was noch fehlt.
+Eine vorbereitete Session bedeutet weniger Korrekturrunden, kürzere Zeiten und eine erste Version, die näher an deiner Idee ist. Bei R Music Records kostet jeder Mix 100 $ inkl. Mastering (Vocals auf Beat oder Multitrack bis 40 Spuren), Mastering einzeln 25 $. Unsicher, ob die Session bereit ist? Schick einen Rohmix, und ich sage dir, was noch fehlt.
 
 FAQ:
 ? Kann ich einen Song zum Mixing schicken, wenn das Arrangement nicht fertig ist?
@@ -335,7 +335,7 @@ Anticipez : version principale, instrumentale, version sans chœurs, version « 
 Tempo, tonalité, WAV à une seule fréquence, toutes les pistes calées au même départ, des noms clairs. Tout est dans [préparer ses pistes pour un mixage en ligne](/fr/prepare-stems-for-online-mixing.html).
 
 ## Ce que vous y gagnez
-Une session préparée, c’est moins de séries de retouches, des délais plus courts et une première version plus proche de votre idée. Chez R Music Records, la voix sur instru coûte à partir de 78 $, le mixage multipiste 100 $, le mastering 25 $. Pas sûr que la session soit prête ? Envoyez un pré-mix, je vous dirai quoi finir.
+Une session préparée, c’est moins de séries de retouches, des délais plus courts et une première version plus proche de votre idée. Chez R Music Records, tout mixage coûte 100 $ avec mastering offert, le mastering seul 25 $. Pas sûr que la session soit prête ? Envoyez un pré-mix, je vous dirai quoi finir.
 
 FAQ:
 ? Peut-on envoyer un titre au mixage si l’arrangement n’est pas fini ?

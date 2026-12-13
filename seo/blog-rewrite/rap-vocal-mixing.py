@@ -49,7 +49,7 @@ SVC: mixing
 У репі основний вокал зазвичай досить сухий — це дає близькість і напір. Простір додається короткими ревербами й дилеями на кінцях рядків, а сильніші ефекти — на ад-ліби, переходи й окремі слова для акцентів. Про роботу з тюнінгом у мелодійному репі — у статті [автотюн і корекція вокалу](/autotune-vocal-correction-ua.html).
 
 ## Скільки коштує зведення репу
-У R Music Records зведення вокалу під біт — **3 500 ₴**, зведення з мультитреку (окремі доріжки біту) — 4 500 ₴, мастеринг — 1 000 ₴. Перед початком я слухаю файли й кажу, чи все гаразд із записом. Приклад зведення хіп-хоп-треку «до/після» — на сторінці [зведення](/mixing-ua.html).
+У R Music Records будь-яке зведення — вокал під біт або мультитрек з окремими доріжками біту — коштує **4 500 ₴** з мастерингом у подарунок; окремо мастеринг — 1 000 ₴. Перед початком я слухаю файли й кажу, чи все гаразд із записом. Приклад зведення хіп-хоп-треку «до/після» — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Чому моя читка тоне в біті?
@@ -59,7 +59,7 @@ FAQ:
 ? Чи можна звести реп, записаний на телефон?
 Можна покращити, але якість буде обмежена. Для релізу краще записатися хоча б на простий конденсаторний чи динамічний мікрофон у тихій кімнаті.
 ? Скільки коштує зведення реп-треку?
-3 500 ₴ за вокал під біт, 4 500 ₴ за мультитрек, мастеринг 1 000 ₴.
+4 500 ₴ за вокал під біт або мультитрек з мастерингом у подарунок; окремо мастеринг 1 000 ₴.
 ? Скільки правок входить?
 Правки за вашими коментарями входять у вартість у розумних межах; як їх сформулювати — у статті про правки до зведення.
 '''
@@ -113,7 +113,7 @@ SVC: mixing
 В рэпе основной вокал обычно довольно сухой — это даёт близость и напор. Пространство добавляется короткими ревербами и дилеями на концах строк, а более сильные эффекты — на ад-либы, переходы и отдельные слова для акцентов. О тюнинге в мелодичном рэпе — в статье [автотюн и коррекция вокала](/ru/autotune-vocal-correction.html).
 
 ## Сколько стоит сведение рэпа
-В R Music Records сведение вокала под бит — **от 78 $**, сведение мультитрека (отдельные дорожки бита) — 100 $, мастеринг — 25 $. Перед началом я слушаю файлы и говорю, всё ли в порядке с записью. Пример сведения хип-хоп-трека «до/после» — на странице [сведения](/ru/mixing.html).
+В R Music Records любое сведение — вокал под бит или мультитрек с отдельными дорожками бита — стоит **100 $** с мастерингом в подарок; отдельно мастеринг — 25 $. Перед началом я слушаю файлы и говорю, всё ли в порядке с записью. Пример сведения хип-хоп-трека «до/после» — на странице [сведения](/ru/mixing.html).
 
 FAQ:
 ? Почему моя читка тонет в бите?
@@ -123,7 +123,7 @@ FAQ:
 ? Можно ли свести рэп, записанный на телефон?
 Можно улучшить, но качество будет ограничено. Для релиза лучше записаться хотя бы на простой конденсаторный или динамический микрофон в тихой комнате.
 ? Сколько стоит сведение рэп-трека?
-От 78 $ за вокал под бит, 100 $ за мультитрек, мастеринг 25 $.
+100 $ за вокал под бит или мультитрек с мастерингом в подарок; отдельно мастеринг 25 $.
 ? Сколько правок входит?
 Правки по вашим комментариям входят в стоимость в разумных пределах; как их сформулировать — в статье о правках к сведению.
 '''
@@ -177,7 +177,7 @@ In modern hip hop the 808 takes up a huge part of the mix. The vocal shouldn’t
 In rap the lead vocal is usually fairly dry — that gives closeness and punch. Space comes from short reverbs and delays at line ends, while bigger effects go on ad-libs, transitions and single words for emphasis. On tuning in melodic rap, see [autotune and vocal correction](/autotune-vocal-correction.html).
 
 ## What rap mixing costs
-At R Music Records, mixing vocals over a beat costs **from $78**, a multitrack mix (separate beat stems) $100, mastering $25. Before starting I listen to the files and tell you whether the recording is OK. Hear a hip hop before/after example on the [mixing page](/mixing.html).
+At R Music Records, any mix — vocals over a beat or a multitrack with separate beat stems — costs **$100** with free mastering; mastering alone $25. Before starting I listen to the files and tell you whether the recording is OK. Hear a hip hop before/after example on the [mixing page](/mixing.html).
 
 FAQ:
 ? Why does my rap vocal get buried in the beat?
@@ -187,7 +187,7 @@ Usually the lead plus 1–2 doubles on key spots (line endings, the hook). Doubl
 ? Can you mix rap recorded on a phone?
 It can be improved, but quality will be limited. For a release, record at least on a basic condenser or dynamic mic in a quiet room.
 ? How much does mixing a rap track cost?
-From $78 for vocals over a beat, $100 for a multitrack, mastering $25.
+$100 for vocals over a beat or a multitrack, mastering included free; mastering alone $25.
 ? How many revisions are included?
 Revisions based on your notes are included within reasonable limits; how to write them is covered in the article on mix revisions.
 '''
@@ -241,7 +241,7 @@ Im modernen Hip-Hop nimmt die 808 einen großen Teil des Mixes ein. Die Stimme s
 Im Rap ist der Lead meist recht trocken – das bringt Nähe und Druck. Raum entsteht durch kurze Hallräume und Delays an Zeilenenden, stärkere Effekte kommen auf Ad-libs, Übergänge und einzelne Wörter. Zu Tuning im melodischen Rap: [Autotune und Vocal-Korrektur](/de/autotune-vocal-correction.html).
 
 ## Was Rap-Mixing kostet
-Bei R Music Records kostet das Mischen von Vocals auf einen Beat **ab 78 $**, ein Multitrack-Mix (einzelne Beat-Spuren) 100 $, Mastering 25 $. Vorher höre ich die Dateien an und sage dir, ob die Aufnahme passt. Ein Hip-Hop-Vorher/Nachher-Beispiel findest du auf der [Mixing-Seite](/de/mixing.html).
+Bei R Music Records kostet jeder Mix – Vocals auf einen Beat oder Multitrack mit einzelnen Beat-Spuren – **100 $** inkl. Mastering; Mastering einzeln 25 $. Vorher höre ich die Dateien an und sage dir, ob die Aufnahme passt. Ein Hip-Hop-Vorher/Nachher-Beispiel findest du auf der [Mixing-Seite](/de/mixing.html).
 
 FAQ:
 ? Warum geht mein Rap im Beat unter?
@@ -251,7 +251,7 @@ Meist Lead plus 1–2 Doubles an wichtigen Stellen (Zeilenenden, Hook). Den ganz
 ? Kann man Rap mischen, der mit dem Handy aufgenommen wurde?
 Er lässt sich verbessern, die Qualität bleibt aber begrenzt. Für ein Release besser mindestens mit einem einfachen Kondensator- oder dynamischen Mikro in einem ruhigen Raum aufnehmen.
 ? Was kostet das Mischen eines Rap-Tracks?
-Ab 78 $ für Vocals auf einen Beat, 100 $ für einen Multitrack, Mastering 25 $.
+100 $ für Vocals auf Beat oder Multitrack inkl. Mastering; Mastering einzeln 25 $.
 ? Wie viele Korrekturen sind enthalten?
 Korrekturen nach deinen Notizen sind in vernünftigem Rahmen enthalten; wie man sie formuliert, steht im Artikel über Mix-Korrekturen.
 '''
@@ -305,7 +305,7 @@ Dans le hip-hop actuel, la 808 occupe une grande partie du mix. La voix ne doit 
 Dans le rap, le lead est souvent assez sec — cela donne proximité et punch. L’espace vient de réverbs et delays courts en fin de ligne, les effets plus marqués vont sur les ad-libs, les transitions et certains mots. Pour le tuning dans le rap mélodique : [autotune et correction vocale](/fr/autotune-vocal-correction.html).
 
 ## Combien coûte un mixage rap
-Chez R Music Records, mixer une voix sur une instru coûte **à partir de 78 $**, un mixage multipiste (stems de l’instru) 100 $, le mastering 25 $. Avant de commencer, j’écoute les fichiers et je vous dis si l’enregistrement convient. Écoutez un exemple hip-hop avant/après sur la [page mixage](/fr/mixing.html).
+Chez R Music Records, tout mixage — voix sur instru ou multipiste avec les stems de l’instru — coûte **100 $** avec mastering offert ; le mastering seul 25 $. Avant de commencer, j’écoute les fichiers et je vous dis si l’enregistrement convient. Écoutez un exemple hip-hop avant/après sur la [page mixage](/fr/mixing.html).
 
 FAQ:
 ? Pourquoi ma voix rap se noie dans l’instru ?
@@ -315,7 +315,7 @@ En général le lead plus 1 ou 2 doublages aux endroits clés (fins de lignes, r
 ? Peut-on mixer un rap enregistré au téléphone ?
 On peut l’améliorer, mais la qualité restera limitée. Pour une sortie, enregistrez au moins avec un micro statique ou dynamique simple dans une pièce calme.
 ? Combien coûte le mixage d’un morceau rap ?
-À partir de 78 $ pour une voix sur instru, 100 $ en multipiste, mastering 25 $.
+100 $ pour une voix sur instru ou un multipiste, mastering offert ; mastering seul 25 $.
 ? Combien de retouches sont incluses ?
 Les retouches selon vos remarques sont incluses dans une limite raisonnable ; comment les formuler est expliqué dans l’article sur les retouches de mix.
 '''

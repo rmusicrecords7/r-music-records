@@ -72,7 +72,7 @@ LEAD: Короткий ответ: пересборка аранжировки �
 KW: цена пересборки suno, сколько стоит аранжировка suno, переиграть трек suno, аранжировка с нуля цена, доработка suno цена, suno аранжировка стоимость
 SVC: suno
 ## Три варианта работы с треком Suno
-1. **Доработка отдельных партий** — заменяются 2–3 самых слабых элемента (барабаны, бас, синт или гитара), остальное остаётся из генерации. В R Music Records — **от 100 $**.
+1. **Доработка отдельных партий** — заменяются 2–3 самых слабых элемента (барабаны, бас, синт или гитара), остальное остаётся из генерации. В R Music Records — **100 $**.
 2. **Полная пересборка аранжировки** — генерация становится референсом, все партии делаются заново, вокал перезаписывается или тщательно чистится. — **от 180 $**.
 3. **Аранжировка с нуля** — без генерации: от вашего демо, голосовой записи или идеи. — **от 180 $**.
 
@@ -101,7 +101,7 @@ SVC: suno
 - **сроки** — срочная работа дороже.
 
 ## Когда выгоднее только доработать
-Если генерация в целом нравится, а «режет ухо» только что-то одно — плоский бас, пластиковые барабаны, металлический синт, — нет смысла перебирать всё. Замена нескольких партий от 100 $ часто даёт 70–80% ощутимого результата. Как оценить свой трек — в статье [как улучшить трек из Suno](/ru/suno-ai-song-improvement.html).
+Если генерация в целом нравится, а «режет ухо» только что-то одно — плоский бас, пластиковые барабаны, металлический синт, — нет смысла перебирать всё. Замена нескольких партий 100 $ часто даёт 70–80% ощутимого результата. Как оценить свой трек — в статье [как улучшить трек из Suno](/ru/suno-ai-song-improvement.html).
 
 ## Когда стоит перебирать полностью
 - трек идёт на релиз на стримингах или под лейбл;
@@ -119,7 +119,7 @@ SVC: suno
 
 FAQ:
 ? Сколько стоит пересборка аранжировки Suno?
-В R Music Records — от 180 $. Замена отдельных партий — от 100 $.
+В R Music Records — от 180 $. Замена отдельных партий — 100 $.
 ? Почему пересборка стоит столько же, сколько аранжировка с нуля?
 Потому что все партии всё равно записываются и программируются заново. Suno экономит время на идею и количество правок, а не работу над звуком.
 ? Можно ли заплатить меньше?
@@ -137,7 +137,7 @@ LEAD: The short answer: rebuilding an arrangement from a Suno track usually cost
 KW: suno rebuild price, suno arrangement cost, re-record suno track, arrangement from scratch price, suno production cost, how much to fix a suno song
 SVC: suno
 ## Three ways to work with a Suno track
-1. **Editing individual parts** — the 2–3 weakest elements (drums, bass, a synth or guitar) are replaced; the rest stays from the generation. At R Music Records — **from $100**.
+1. **Editing individual parts** — the 2–3 weakest elements (drums, bass, a synth or guitar) are replaced; the rest stays from the generation. At R Music Records — **$100**.
 2. **A full arrangement rebuild** — the generation becomes a reference, every part is made again, and the vocal is re-recorded or carefully cleaned. — **from $180**.
 3. **An arrangement from scratch** — no generation: from your demo, voice memo or idea. — **from $180**.
 
@@ -166,7 +166,7 @@ What’s wrong with the sound of generations: [AI artifacts in audio](/ai-audio-
 - **deadlines** — rush jobs cost more.
 
 ## When editing is better value
-If you like the generation overall and only one thing grates — a flat bass, plastic drums, a metallic synth — there’s no point rebuilding everything. Replacing a few parts from $100 often delivers 70–80% of the noticeable result. How to assess your track: [how to improve a Suno AI song](/suno-ai-song-improvement.html).
+If you like the generation overall and only one thing grates — a flat bass, plastic drums, a metallic synth — there’s no point rebuilding everything. Replacing a few parts $100 often delivers 70–80% of the noticeable result. How to assess your track: [how to improve a Suno AI song](/suno-ai-song-improvement.html).
 
 ## When a full rebuild is worth it
 - the track is going to a streaming release or to a label;
@@ -184,7 +184,7 @@ Send a link to the generation or the file and briefly say what the track is for 
 
 FAQ:
 ? How much does a Suno arrangement rebuild cost?
-At R Music Records, from $180. Replacing individual parts from $100.
+At R Music Records, from $180. Replacing individual parts $100.
 ? Why does a rebuild cost the same as an arrangement from scratch?
 Because every part is still recorded and programmed again. Suno saves time on the idea and the number of revisions, not the sound work.
 ? Can I pay less?
@@ -202,7 +202,7 @@ LEAD: Die kurze Antwort: Der Neuaufbau eines Arrangements aus einem Suno-Track k
 KW: Suno Neuaufbau Preis, Suno Arrangement Kosten, Suno Track neu einspielen, Arrangement Preis, Suno Produktion Kosten, Suno Song verbessern Preis
 SVC: suno
 ## Drei Wege, mit einem Suno-Track zu arbeiten
-1. **Einzelne Parts bearbeiten** – die 2–3 schwächsten Elemente (Drums, Bass, ein Synth oder eine Gitarre) werden ersetzt, der Rest bleibt aus der Generierung. Bei R Music Records – **ab 100 $**.
+1. **Einzelne Parts bearbeiten** – die 2–3 schwächsten Elemente (Drums, Bass, ein Synth oder eine Gitarre) werden ersetzt, der Rest bleibt aus der Generierung. Bei R Music Records – **100 $**.
 2. **Kompletter Neuaufbau des Arrangements** – die Generierung wird zur Referenz, alle Parts werden neu erstellt, der Gesang neu aufgenommen oder gründlich gesäubert. – **ab 180 $**.
 3. **Arrangement von Grund auf** – ohne Generierung: von deinem Demo, einer Sprachnotiz oder Idee. – **ab 180 $**.
 
@@ -231,7 +231,7 @@ Was mit dem Klang von Generierungen nicht stimmt: [KI-Artefakte im Audio](/de/ai
 - **Termine** – Eilaufträge kosten mehr.
 
 ## Wann Bearbeiten günstiger ist
-Gefällt dir die Generierung insgesamt und stört nur eine Sache – ein flacher Bass, Plastik-Drums, ein metallischer Synth –, muss nicht alles neu gebaut werden. Ein paar Parts ab 100 $ zu ersetzen bringt oft 70–80 % des hörbaren Ergebnisses. Wie du deinen Track einschätzt: [Einen Suno-AI-Song verbessern](/de/suno-ai-song-improvement.html).
+Gefällt dir die Generierung insgesamt und stört nur eine Sache – ein flacher Bass, Plastik-Drums, ein metallischer Synth –, muss nicht alles neu gebaut werden. Ein paar Parts 100 $ zu ersetzen bringt oft 70–80 % des hörbaren Ergebnisses. Wie du deinen Track einschätzt: [Einen Suno-AI-Song verbessern](/de/suno-ai-song-improvement.html).
 
 ## Wann sich ein kompletter Neuaufbau lohnt
 - der Track geht als Streaming-Release raus oder zu einem Label;
@@ -249,7 +249,7 @@ Schick einen Link zur Generierung oder die Datei und schreib kurz, wofür der Tr
 
 FAQ:
 ? Was kostet der Neuaufbau eines Suno-Arrangements?
-Bei R Music Records ab 180 $. Einzelne Parts ersetzen ab 100 $.
+Bei R Music Records ab 180 $. Einzelne Parts ersetzen 100 $.
 ? Warum kostet ein Neuaufbau so viel wie ein Arrangement von Grund auf?
 Weil alle Parts trotzdem neu eingespielt und programmiert werden. Suno spart Zeit bei der Idee und bei Korrekturen, nicht die Klangarbeit.
 ? Kann ich weniger zahlen?
@@ -267,7 +267,7 @@ LEAD: Réponse courte : reconstruire l’arrangement d’un titre Suno coûte g�
 KW: prix reconstruction suno, coût arrangement suno, rejouer un titre suno, prix arrangement à partir de zéro, coût production suno, améliorer un titre suno prix
 SVC: suno
 ## Trois façons de travailler un titre Suno
-1. **Modifier certaines parties** — on remplace les 2 ou 3 éléments les plus faibles (batterie, basse, un synthé ou une guitare), le reste vient de la génération. Chez R Music Records — **à partir de 100 $**.
+1. **Modifier certaines parties** — on remplace les 2 ou 3 éléments les plus faibles (batterie, basse, un synthé ou une guitare), le reste vient de la génération. Chez R Music Records — **100 $**.
 2. **Reconstruire tout l’arrangement** — la génération devient une référence, chaque partie est refaite, la voix est réenregistrée ou soigneusement nettoyée. — **à partir de 180 $**.
 3. **Un arrangement à partir de zéro** — sans génération : à partir de votre démo, d’un mémo vocal ou d’une idée. — **à partir de 180 $**.
 
@@ -296,7 +296,7 @@ Ce qui cloche dans le son des générations : [artefacts IA dans l’audio](/fr/
 - **les délais** — l’urgence coûte plus cher.
 
 ## Quand il vaut mieux simplement modifier
-Si la génération vous plaît dans l’ensemble et qu’un seul élément gêne — une basse plate, une batterie en plastique, un synthé métallique —, inutile de tout refaire. Remplacer quelques parties à partir de 100 $ apporte souvent 70 à 80 % du résultat perceptible. Comment évaluer votre titre : [améliorer un morceau Suno AI](/fr/suno-ai-song-improvement.html).
+Si la génération vous plaît dans l’ensemble et qu’un seul élément gêne — une basse plate, une batterie en plastique, un synthé métallique —, inutile de tout refaire. Remplacer quelques parties 100 $ apporte souvent 70 à 80 % du résultat perceptible. Comment évaluer votre titre : [améliorer un morceau Suno AI](/fr/suno-ai-song-improvement.html).
 
 ## Quand une reconstruction complète vaut le coup
 - le titre va sortir sur les plateformes ou chez un label ;
@@ -314,7 +314,7 @@ Envoyez un lien vers la génération ou le fichier et dites en quelques mots à 
 
 FAQ:
 ? Combien coûte la reconstruction d’un arrangement Suno ?
-Chez R Music Records, à partir de 180 $. Remplacer certaines parties à partir de 100 $.
+Chez R Music Records, à partir de 180 $. Remplacer certaines parties 100 $.
 ? Pourquoi une reconstruction coûte-t-elle autant qu’un arrangement à partir de zéro ?
 Parce que chaque partie est de toute façon réenregistrée et reprogrammée. Suno fait gagner du temps sur l’idée et les retouches, pas sur le travail du son.
 ? Peut-on payer moins ?

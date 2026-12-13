@@ -44,7 +44,7 @@ AI-трек — це чудове демо. З нього варто збере�
 - залишати AI-бек-вокал під живим лідом: тембри не зшиваються.
 
 ## Як допоможе R Music Records
-Я допомагаю замінити AI-вокал живим: готую мінус або перезбираю аранжування, підказую з тональністю, тюню й зводжу голос із музикою. Зведення вокалу під мінус — 3 500 ₴, доопрацювання треку із Suno — 4 000 ₴, повна перезбірка — від 8 000 ₴. Детальніше — на сторінці [запис вокалу](/vocal-recording-ua.html).
+Я допомагаю замінити AI-вокал живим: готую мінус або перезбираю аранжування, підказую з тональністю, тюню й зводжу голос із музикою. Зведення вокалу під мінус з мастерингом у подарунок — 4 500 ₴, доопрацювання треку із Suno — 4 000 ₴, повна перезбірка — від 8 000 ₴. Детальніше — на сторінці [запис вокалу](/vocal-recording-ua.html).
 
 FAQ:
 ? Чи можна залишити AI-мелодію, але заспівати самому?
@@ -56,7 +56,7 @@ FAQ:
 ? Скільки дублів потрібно?
 Зазвичай 3–5 повних дублів основної партії плюс окремі дублі складних місць і бек-вокалу.
 ? Скільки коштує заміна AI-вокалу живим?
-Зведення вокалу під мінус — 3 500 ₴; якщо потрібна підготовка мінусу або перезбірка, ціну погоджуємо після прослуховування.
+Зведення вокалу під мінус — 4 500 ₴ з мастерингом у подарунок; якщо потрібна підготовка мінусу або перезбірка, ціну погоджуємо після прослуховування.
 '''
 L['ru']='''
 TITLE: Живой вокал вместо AI-вокала: зачем и как перезаписать голос в треке
@@ -103,7 +103,7 @@ AI-трек — отличное демо. Из него стоит сохран
 - оставлять AI-бэк-вокал под живым лидом: тембры не сшиваются.
 
 ## Как поможет R Music Records
-Я помогаю заменить AI-вокал живым: готовлю минус или пересобираю аранжировку, подсказываю с тональностью, тюню и свожу голос с музыкой. Сведение вокала под минус — $78, доработка трека из Suno — от $100, полная пересборка — от $180. Подробнее — на странице [запись вокала](/ru/vocal-recording.html).
+Я помогаю заменить AI-вокал живым: готовлю минус или пересобираю аранжировку, подсказываю с тональностью, тюню и свожу голос с музыкой. Сведение вокала под минус с мастерингом в подарок — $100, доработка трека из Suno — $100, полная пересборка — от $180. Подробнее — на странице [запись вокала](/ru/vocal-recording.html).
 
 FAQ:
 ? Можно ли оставить AI-мелодию, но спеть самому?
@@ -115,7 +115,7 @@ FAQ:
 ? Сколько дублей нужно?
 Обычно 3–5 полных дублей основной партии плюс отдельные дубли сложных мест и бэк-вокала.
 ? Сколько стоит замена AI-вокала живым?
-Сведение вокала под минус — $78; если нужна подготовка минуса или пересборка, цену согласуем после прослушивания.
+Сведение вокала под минус — $100 с мастерингом в подарок; если нужна подготовка минуса или пересборка, цену согласуем после прослушивания.
 '''
 L['en']='''
 TITLE: Real Vocals Instead of AI Vocals: Why and How to Re-record the Voice
@@ -162,7 +162,7 @@ For what happens to the voice next, see [vocal tuning and correction](/autotune-
 - leaving AI backing vocals under a real lead: the timbres don’t blend.
 
 ## How R Music Records can help
-I help replace AI vocals with real ones: I prepare the instrumental or rebuild the arrangement, advise on key, then tune and mix the voice with the music. Vocal mix over a beat — $78, Suno track edit — from $100, full rebuild — from $180. More on the [vocal recording](/vocal-recording.html) page.
+I help replace AI vocals with real ones: I prepare the instrumental or rebuild the arrangement, advise on key, then tune and mix the voice with the music. Vocal mix over a beat with free mastering — $100, Suno track edit — $100, full rebuild — from $180. More on the [vocal recording](/vocal-recording.html) page.
 
 FAQ:
 ? Can I keep the AI melody but sing it myself?
@@ -174,7 +174,7 @@ Yes, if the room is quiet and the mic is placed correctly. Send dry takes withou
 ? How many takes do I need?
 Usually 3–5 full takes of the lead plus separate takes of difficult sections and backing vocals.
 ? How much does replacing an AI vocal cost?
-A vocal mix over a beat is $78; if the instrumental needs preparing or rebuilding, we agree on the price after I listen.
+A vocal mix over a beat is $100 with free mastering; if the instrumental needs preparing or rebuilding, we agree on the price after I listen.
 '''
 L['de']='''
 TITLE: Echter Gesang statt KI-Vocals: warum und wie du die Stimme neu aufnimmst
@@ -221,7 +221,7 @@ Wie es mit der Stimme weitergeht, liest du in [Vocal-Tuning und Korrektur](/de/a
 - KI-Backings unter einer echten Leadstimme lassen: die Klangfarben passen nicht zusammen.
 
 ## Wie R Music Records hilft
-Ich ersetze KI-Vocals durch echte: Ich bereite das Instrumental vor oder baue das Arrangement neu, berate zur Tonart, tune und mische die Stimme mit der Musik. Vocal-Mix auf Beat – $78, Suno-Bearbeitung – ab $100, kompletter Neuaufbau – ab $180. Mehr auf der Seite [Gesangsaufnahme](/de/vocal-recording.html).
+Ich ersetze KI-Vocals durch echte: Ich bereite das Instrumental vor oder baue das Arrangement neu, berate zur Tonart, tune und mische die Stimme mit der Musik. Vocal-Mix auf Beat inkl. Mastering – $100, Suno-Bearbeitung – $100, kompletter Neuaufbau – ab $180. Mehr auf der Seite [Gesangsaufnahme](/de/vocal-recording.html).
 
 FAQ:
 ? Kann ich die KI-Melodie behalten und selbst singen?
@@ -233,7 +233,7 @@ Ja, wenn der Raum ruhig und das Mikrofon richtig platziert ist. Schick trockene 
 ? Wie viele Takes brauche ich?
 Meist 3–5 komplette Takes der Leadstimme plus einzelne Takes schwieriger Stellen und der Backings.
 ? Was kostet der Ersatz einer KI-Stimme?
-Ein Vocal-Mix auf Beat kostet $78; muss das Playback vorbereitet oder neu aufgebaut werden, klären wir den Preis nach dem Anhören.
+Ein Vocal-Mix auf Beat kostet $100 inkl. Mastering; muss das Playback vorbereitet oder neu aufgebaut werden, klären wir den Preis nach dem Anhören.
 '''
 L['fr']='''
 TITLE: Une vraie voix à la place de la voix IA : pourquoi et comment réenregistrer
@@ -280,7 +280,7 @@ Pour la suite du traitement, lisez [tuning et correction vocale](/fr/autotune-vo
 - garder des chœurs IA sous une vraie voix lead : les timbres ne se marient pas.
 
 ## Comment R Music Records peut aider
-Je remplace les voix IA par de vraies voix : je prépare l’instrumental ou reconstruis l’arrangement, je conseille sur la tonalité, puis je tune et mixe la voix avec la musique. Mix voix sur instrumental — 78 $, retouche d’un morceau Suno — à partir de 100 $, reconstruction complète — à partir de 180 $. Plus d’infos sur la page [enregistrement vocal](/fr/vocal-recording.html).
+Je remplace les voix IA par de vraies voix : je prépare l’instrumental ou reconstruis l’arrangement, je conseille sur la tonalité, puis je tune et mixe la voix avec la musique. Mix voix sur instrumental avec mastering offert — 100 $, retouche d’un morceau Suno — 100 $, reconstruction complète — à partir de 180 $. Plus d’infos sur la page [enregistrement vocal](/fr/vocal-recording.html).
 
 FAQ:
 ? Puis-je garder la mélodie IA et la chanter moi-même ?
@@ -292,5 +292,5 @@ Oui, si la pièce est calme et le micro bien placé. Envoyez des prises sèches 
 ? Combien de prises faut-il ?
 En général 3 à 5 prises complètes de la voix lead, plus des prises séparées des passages difficiles et des chœurs.
 ? Combien coûte le remplacement d’une voix IA ?
-Un mix voix sur instrumental coûte 78 $ ; si l’instrumental doit être préparé ou reconstruit, on fixe le prix après écoute.
+Un mix voix sur instrumental coûte 100 $ avec mastering offert ; si l’instrumental doit être préparé ou reconstruit, on fixe le prix après écoute.
 '''

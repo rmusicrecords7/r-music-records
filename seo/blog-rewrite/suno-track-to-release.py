@@ -94,7 +94,7 @@ SVC: suno
 
 ## Шаг 4: выберите уровень доработки
 - **Сведение и мастеринг генерации** — если трек нужен для соцсетей или демо.
-- **Замена отдельных партий** — если раздражают 2–3 элемента (барабаны, бас, синт). В R Music Records — от 100 $.
+- **Замена отдельных партий** — если раздражают 2–3 элемента (барабаны, бас, синт). В R Music Records — 100 $.
 - **Полная пересборка аранжировки** — для релиза, лейбла, синхронизации. От 180 $.
 
 Почему пересборка стоит как аранжировка с нуля и когда хватит доработки — в статье [дешевле ли переиграть аранжировку Suno](/ru/suno-rearrangement-cost.html).
@@ -135,7 +135,7 @@ FAQ:
 ? Нужно ли перезаписывать вокал?
 Для релиза — желательно. Живой вокал звучит естественнее и снимает часть вопросов об AI-голосе.
 ? Сколько стоит довести трек из Suno до релиза?
-Замена отдельных партий — от 100 $, полная пересборка — от 180 $. Точную цену называю после прослушивания.
+Замена отдельных партий — 100 $, полная пересборка — от 180 $. Точную цену называю после прослушивания.
 ? Сколько времени занимает весь процесс?
 Доработка — от нескольких дней, пересборка — до двух недель; плюс 2–4 недели до релиза на дистрибуцию.
 '''
@@ -164,7 +164,7 @@ Download WAV, not MP3. If your plan allows, download the stems (separate tracks)
 
 ## Step 4: choose the level of work
 - **Mixing and mastering the generation** — if the track is for social media or a demo.
-- **Replacing individual parts** — if 2–3 elements bother you (drums, bass, synth). At R Music Records from $100.
+- **Replacing individual parts** — if 2–3 elements bother you (drums, bass, synth). At R Music Records $100.
 - **A full arrangement rebuild** — for a release, a label or sync. From $180.
 
 Why a rebuild costs as much as an arrangement from scratch, and when editing is enough: [is re-playing a Suno arrangement cheaper](/suno-rearrangement-cost.html).
@@ -205,7 +205,7 @@ If the distributor or platform requires it, yes. Honest labeling protects you fr
 ? Do I need to re-record the vocal?
 For a release, ideally yes. A live vocal sounds more natural and removes some questions about AI voices.
 ? How much does it cost to take a Suno track to release?
-Replacing individual parts from $100, a full rebuild from $180. I give an exact price after listening.
+Replacing individual parts $100, a full rebuild from $180. I give an exact price after listening.
 ? How long does the whole process take?
 Editing from a few days, a rebuild up to two weeks; plus 2–4 weeks before release for distribution.
 '''
@@ -234,7 +234,7 @@ Lade WAV herunter, nicht MP3. Wenn dein Tarif es erlaubt, lade die Stems (einzel
 
 ## Schritt 4: den Umfang wählen
 - **Mixing und Mastering der Generierung** – wenn der Track für Social Media oder als Demo gedacht ist.
-- **Einzelne Parts ersetzen** – wenn 2–3 Elemente stören (Drums, Bass, Synth). Bei R Music Records ab 100 $.
+- **Einzelne Parts ersetzen** – wenn 2–3 Elemente stören (Drums, Bass, Synth). Bei R Music Records 100 $.
 - **Kompletter Neuaufbau des Arrangements** – für Release, Label oder Sync. Ab 180 $.
 
 Warum ein Neuaufbau so viel kostet wie ein Arrangement von Grund auf und wann Bearbeitung reicht: [Ist ein neu eingespieltes Suno-Arrangement günstiger](/de/suno-rearrangement-cost.html).
@@ -275,7 +275,7 @@ Wenn Vertrieb oder Plattform es verlangen, ja. Ehrliche Kennzeichnung schützt v
 ? Muss ich den Gesang neu aufnehmen?
 Für ein Release idealerweise ja. Echter Gesang klingt natürlicher und klärt einen Teil der Fragen zu KI-Stimmen.
 ? Was kostet es, einen Suno-Track release-fertig zu machen?
-Einzelne Parts ersetzen ab 100 $, kompletter Neuaufbau ab 180 $. Den genauen Preis nenne ich nach dem Anhören.
+Einzelne Parts ersetzen 100 $, kompletter Neuaufbau ab 180 $. Den genauen Preis nenne ich nach dem Anhören.
 ? Wie lange dauert der ganze Prozess?
 Bearbeitung ab einigen Tagen, Neuaufbau bis zu zwei Wochen; dazu 2–4 Wochen Vorlauf für den Vertrieb.
 '''
@@ -304,7 +304,7 @@ Téléchargez du WAV, pas du MP3. Si votre offre le permet, téléchargez les st
 
 ## Étape 4 : choisir le niveau de travail
 - **Mixage et mastering de la génération** — pour les réseaux sociaux ou une démo.
-- **Remplacer certaines parties** — si 2 ou 3 éléments gênent (batterie, basse, synthé). Chez R Music Records à partir de 100 $.
+- **Remplacer certaines parties** — si 2 ou 3 éléments gênent (batterie, basse, synthé). Chez R Music Records 100 $.
 - **Reconstruire tout l’arrangement** — pour une sortie, un label ou une synchro. À partir de 180 $.
 
 Pourquoi une reconstruction coûte autant qu’un arrangement à partir de zéro, et quand une modification suffit : [rejouer un arrangement Suno coûte-t-il moins cher](/fr/suno-rearrangement-cost.html).
@@ -345,7 +345,7 @@ Si le distributeur ou la plateforme l’exige, oui. Une mention honnête évite 
 ? Faut-il réenregistrer la voix ?
 Pour une sortie, idéalement oui. Une vraie voix sonne plus naturelle et lève une partie des questions sur les voix IA.
 ? Combien coûte la préparation d’un titre Suno pour la sortie ?
-Remplacer certaines parties à partir de 100 $, reconstruction complète à partir de 180 $. Je donne le prix exact après écoute.
+Remplacer certaines parties 100 $, reconstruction complète à partir de 180 $. Je donne le prix exact après écoute.
 ? Combien de temps prend tout le processus ?
 Une modification à partir de quelques jours, une reconstruction jusqu’à deux semaines ; plus 2 à 4 semaines avant la sortie pour la distribution.
 '''

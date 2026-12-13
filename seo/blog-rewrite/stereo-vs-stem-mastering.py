@@ -58,7 +58,7 @@ SVC: mastering
 Просте правило: якщо вам подобається, як звучить мікс, і хочеться лише «довести до релізу» — мастеринг стереофайлу. Якщо в міксі є конкретні проблеми балансу, які ви чуєте, але не можете виправити, — стем-мастеринг. Якщо проблем багато — зведення. Не впевнені? Надішліть мікс — я послухаю й порадю, що краще.
 
 ## Мастеринг у R Music Records
-Мастеринг стереофайлу — **1 000 ₴** за трек. Якщо потрібен мастеринг по стемах — напишіть, обговоримо формат і вартість після прослуховування. Зведення вокалу під біт — 3 500 ₴, мультитрек — 4 500 ₴. Приклади «до/після» — на сторінці [мастеринг](/mastering-ua.html).
+Мастеринг стереофайлу — **1 000 ₴** за трек. Стем-мастеринг (до 10 стемів) — **2 500 ₴**. Будь-яке зведення — 4 500 ₴ з мастерингом у подарунок (вокал під біт або мультитрек до 40 доріжок). Приклади «до/після» — на сторінці [мастеринг](/mastering-ua.html).
 
 FAQ:
 ? Що краще — мастеринг стерео чи стем-мастеринг?
@@ -70,7 +70,7 @@ FAQ:
 ? Чи замінює стем-мастеринг зведення?
 Ні. Це проміжний варіант для міксів із невеликими проблемами балансу. Сирим записам потрібне повноцінне зведення.
 ? Скільки коштує мастеринг у R Music Records?
-Мастеринг стереофайлу — 1 000 ₴; вартість стем-мастерингу погоджуємо після прослуховування.
+Мастеринг стереофайлу — 1 000 ₴; стем-мастеринг (до 10 стемів) — 2 500 ₴.
 '''
 L['ru']='''
 TITLE: Мастеринг стереофайла или стем-мастеринг: что выбрать
@@ -131,7 +131,7 @@ SVC: mastering
 Простое правило: если вам нравится, как звучит микс, и хочется лишь «довести до релиза» — мастеринг стереофайла. Если в миксе есть конкретные проблемы баланса, которые вы слышите, но не можете исправить, — стем-мастеринг. Если проблем много — сведение. Не уверены? Пришлите микс — я послушаю и подскажу, что лучше.
 
 ## Мастеринг в R Music Records
-Мастеринг стереофайла — **от 25 $** за трек. Если нужен мастеринг по стемам — напишите, обсудим формат и стоимость после прослушивания. Сведение вокала под бит — от 78 $, мультитрек — 100 $. Примеры «до/после» — на странице [мастеринга](/ru/mastering.html).
+Мастеринг стереофайла — **25 $** за трек. Стем-мастеринг (до 10 стемов) — **60 $**. Любое сведение — 100 $ с мастерингом в подарок (вокал под бит или мультитрек до 40 дорожек). Примеры «до/после» — на странице [мастеринга](/ru/mastering.html).
 
 FAQ:
 ? Что лучше — мастеринг стерео или стем-мастеринг?
@@ -143,7 +143,7 @@ FAQ:
 ? Заменяет ли стем-мастеринг сведение?
 Нет. Это промежуточный вариант для миксов с небольшими проблемами баланса. Сырым записям нужно полноценное сведение.
 ? Сколько стоит мастеринг в R Music Records?
-Мастеринг стереофайла — от 25 $; стоимость стем-мастеринга согласуем после прослушивания.
+Мастеринг стереофайла — 25 $; стем-мастеринг (до 10 стемов) — 60 $.
 '''
 L['en']='''
 TITLE: Stereo Mastering vs Stem Mastering: Which Should You Choose?
@@ -204,7 +204,7 @@ More on exporting: [preparing stems for online mixing](/prepare-stems-for-online
 A simple rule: if you like how the mix sounds and just want it release-ready — stereo mastering. If there are specific balance problems you can hear but can’t fix — stem mastering. If there are lots of problems — mixing. Not sure? Send me the mix and I’ll suggest what’s best.
 
 ## Mastering at R Music Records
-Stereo mastering **from $25** per track. If you need stem mastering, get in touch and we’ll agree on the format and price after I listen. Vocals over a beat from $78, a multitrack mix $100. Before/after examples are on the [mastering page](/mastering.html).
+Stereo mastering **$25** per track. Stem mastering (up to 10 stems) — **$60**. Any mix $100 with free mastering (vocals over a beat or a multitrack up to 40 tracks). Before/after examples are on the [mastering page](/mastering.html).
 
 FAQ:
 ? Which is better, stereo or stem mastering?
@@ -216,7 +216,7 @@ Yes, if stems are available. But stem mastering won’t remove generation artifa
 ? Does stem mastering replace mixing?
 No. It’s a middle option for mixes with small balance issues. Raw recordings need a proper mix.
 ? How much does mastering at R Music Records cost?
-Stereo mastering from $25; stem mastering is priced after I listen.
+Stereo mastering $25; stem mastering (up to 10 stems) $60.
 '''
 L['de']='''
 TITLE: Stereo-Mastering oder Stem-Mastering: Was ist die richtige Wahl?
@@ -277,7 +277,7 @@ Mehr zum Export: [Spuren für Online-Mixing vorbereiten](/de/prepare-stems-for-o
 Eine einfache Regel: Gefällt dir der Mix und soll er nur release-fertig werden – Stereo-Mastering. Gibt es konkrete Balance-Probleme, die du hörst, aber nicht lösen kannst – Stem-Mastering. Gibt es viele Probleme – Mixing. Unsicher? Schick mir den Mix, und ich sage dir, was am besten passt.
 
 ## Mastering bei R Music Records
-Stereo-Mastering **ab 25 $** pro Track. Brauchst du Stem-Mastering, schreib mir – Format und Preis besprechen wir nach dem Anhören. Vocals auf einen Beat ab 78 $, Multitrack-Mix 100 $. Vorher/Nachher-Beispiele auf der [Mastering-Seite](/de/mastering.html).
+Stereo-Mastering **25 $** pro Track. Stem-Mastering (bis 10 Stems) – **60 $**. Jeder Mix 100 $ inkl. Mastering (Vocals auf Beat oder Multitrack bis 40 Spuren). Vorher/Nachher-Beispiele auf der [Mastering-Seite](/de/mastering.html).
 
 FAQ:
 ? Was ist besser, Stereo- oder Stem-Mastering?
@@ -289,7 +289,7 @@ Ja, wenn Stems vorhanden sind. Generierungsartefakte entfernt Stem-Mastering abe
 ? Ersetzt Stem-Mastering das Mixing?
 Nein. Es ist eine Zwischenlösung für Mixe mit kleinen Balance-Problemen. Rohe Aufnahmen brauchen einen richtigen Mix.
 ? Was kostet Mastering bei R Music Records?
-Stereo-Mastering ab 25 $; den Preis für Stem-Mastering vereinbaren wir nach dem Anhören.
+Stereo-Mastering 25 $; Stem-Mastering (bis 10 Stems) 60 $.
 '''
 L['fr']='''
 TITLE: Mastering stéréo ou mastering par stems : que choisir ?
@@ -350,7 +350,7 @@ Plus sur l’export : [préparer ses pistes pour un mixage en ligne](/fr/prepare
 Règle simple : si le mix vous plaît et qu’il faut juste le rendre prêt pour la sortie — mastering stéréo. S’il y a des problèmes d’équilibre précis que vous entendez sans pouvoir les corriger — mastering par stems. S’il y a beaucoup de problèmes — mixage. Pas sûr ? Envoyez-moi le mix, je vous conseillerai.
 
 ## Le mastering chez R Music Records
-Mastering stéréo **à partir de 25 $** par titre. Pour un mastering par stems, écrivez-moi : nous fixerons le format et le prix après écoute. Voix sur instru à partir de 78 $, mixage multipiste 100 $. Exemples avant/après sur la [page mastering](/fr/mastering.html).
+Mastering stéréo **25 $** par titre. Mastering par stems (jusqu’à 10 stems) — **60 $**. Tout mixage 100 $ avec mastering offert (voix sur instru ou multipiste jusqu’à 40 pistes). Exemples avant/après sur la [page mastering](/fr/mastering.html).
 
 FAQ:
 ? Qu’est-ce qui est mieux, le mastering stéréo ou par stems ?
@@ -362,5 +362,5 @@ Oui, si les stems sont disponibles. Mais le mastering par stems n’enlève pas 
 ? Le mastering par stems remplace-t-il le mixage ?
 Non. C’est une option intermédiaire pour des mix aux petits défauts d’équilibre. Les enregistrements bruts ont besoin d’un vrai mixage.
 ? Combien coûte le mastering chez R Music Records ?
-Mastering stéréo à partir de 25 $ ; le prix du mastering par stems est fixé après écoute.
+Mastering stéréo 25 $ ; mastering par stems (jusqu’à 10 stems) 60 $.
 '''

@@ -63,7 +63,7 @@ SVC: mixing
 Як підготуватися — у статтях [підготовка доріжок](/prepare-stems-for-online-mixing-ua.html) та [дистанційна робота зі звукорежисером](/remote-audio-engineer-ua.html).
 
 ## Чому обирають R Music Records
-Я спершу слухаю матеріал і чесно кажу, що можна покращити, а що краще перезаписати. Ціни фіксовані й відомі заздалегідь: зведення вокалу під біт — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴. Правки за вашими коментарями входять у вартість. Напишіть у Telegram — отримаєте відповідь і оцінку вашого треку.
+Я спершу слухаю матеріал і чесно кажу, що можна покращити, а що краще перезаписати. Ціни фіксовані й відомі заздалегідь: будь-яке зведення — 4 500 ₴ з мастерингом у подарунок (вокал під біт або мультитрек до 40 доріжок), окремо мастеринг — 1 000 ₴. Правки за вашими коментарями входять у вартість. Напишіть у Telegram — отримаєте відповідь і оцінку вашого треку.
 
 FAQ:
 ? Як зрозуміти, що звукорежисер хороший, якщо я не розбираюся в звуці?
@@ -75,7 +75,7 @@ FAQ:
 ? Що робити, якщо результат не подобається?
 Дати конкретні коментарі з таймкодами й референсом. Хороший звукорежисер внесе правки; умови варто обговорити до початку роботи.
 ? Скільки коштує зведення в R Music Records?
-Зведення вокалу під біт — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴.
+Будь-яке зведення — 4 500 ₴ з мастерингом у подарунок (вокал під біт або мультитрек до 40 доріжок), окремо мастеринг — 1 000 ₴.
 '''
 L['ru']='''
 TITLE: Как выбрать звукорежиссёра: критерии и красные флаги
@@ -141,7 +141,7 @@ SVC: mixing
 Как подготовиться — в статьях [подготовка дорожек](/ru/prepare-stems-for-online-mixing.html) и [дистанционная работа со звукорежиссёром](/ru/remote-audio-engineer.html).
 
 ## Почему выбирают R Music Records
-Я сначала слушаю материал и честно говорю, что можно улучшить, а что лучше перезаписать. Цены фиксированные и известны заранее: сведение вокала под бит — от 78 $, мультитрек — 100 $, мастеринг — 25 $. Правки по вашим комментариям входят в стоимость. Напишите в Telegram — получите ответ и оценку вашего трека.
+Я сначала слушаю материал и честно говорю, что можно улучшить, а что лучше перезаписать. Цены фиксированные и известны заранее: любое сведение — 100 $ с мастерингом в подарок (вокал под бит или мультитрек до 40 дорожек), отдельно мастеринг — 25 $. Правки по вашим комментариям входят в стоимость. Напишите в Telegram — получите ответ и оценку вашего трека.
 
 FAQ:
 ? Как понять, что звукорежиссёр хороший, если я не разбираюсь в звуке?
@@ -153,7 +153,7 @@ FAQ:
 ? Что делать, если результат не нравится?
 Дать конкретные комментарии с таймкодами и референсом. Хороший звукорежиссёр внесёт правки; условия стоит обсудить до начала работы.
 ? Сколько стоит сведение в R Music Records?
-Сведение вокала под бит — от 78 $, мультитрек — 100 $, мастеринг — 25 $.
+Любое сведение — 100 $ с мастерингом в подарок (вокал под бит или мультитрек до 40 дорожек), отдельно мастеринг — 25 $.
 '''
 L['en']='''
 TITLE: How to Choose a Mixing Engineer: Criteria and Red Flags
@@ -219,7 +219,7 @@ Automated mastering services are cheap and fast, but they don’t listen like a 
 How to prepare: [preparing stems](/prepare-stems-for-online-mixing.html) and [working remotely with a mixing engineer](/remote-audio-engineer.html).
 
 ## Why artists choose R Music Records
-I listen to the material first and tell you honestly what can be improved and what’s better re-recorded. Prices are fixed and known up front: vocals over a beat from $78, a multitrack mix $100, mastering $25. Revisions based on your notes are included. Message me on Telegram for a reply and an assessment of your track.
+I listen to the material first and tell you honestly what can be improved and what’s better re-recorded. Prices are fixed and known up front: any mix $100 with free mastering (vocals over a beat or a multitrack up to 40 tracks), mastering alone $25. Revisions based on your notes are included. Message me on Telegram for a reply and an assessment of your track.
 
 FAQ:
 ? How can I tell a good engineer if I don’t know much about sound?
@@ -231,7 +231,7 @@ No, most mixing is done online. Genre experience and communication matter more t
 ? What if I don’t like the result?
 Give specific notes with timestamps and a reference. A good engineer will revise; agree on the terms before starting.
 ? How much does mixing at R Music Records cost?
-Vocals over a beat from $78, a multitrack mix $100, mastering $25.
+Any mix $100 with free mastering (vocals over a beat or a multitrack up to 40 tracks), mastering alone $25.
 '''
 L['de']='''
 TITLE: Mixing Engineer auswählen: Kriterien und Warnsignale
@@ -297,7 +297,7 @@ Automatische Mastering-Dienste sind billig und schnell, hören aber nicht wie ei
 Zur Vorbereitung: [Spuren vorbereiten](/de/prepare-stems-for-online-mixing.html) und [Remote mit einem Mixing Engineer arbeiten](/de/remote-audio-engineer.html).
 
 ## Warum Artists R Music Records wählen
-Ich höre mir das Material zuerst an und sage ehrlich, was sich verbessern lässt und was man besser neu aufnimmt. Die Preise sind fest und vorab bekannt: Vocals auf einen Beat ab 78 $, Multitrack-Mix 100 $, Mastering 25 $. Korrekturen nach deinen Notizen sind enthalten. Schreib mir auf Telegram für eine Antwort und eine Einschätzung deines Tracks.
+Ich höre mir das Material zuerst an und sage ehrlich, was sich verbessern lässt und was man besser neu aufnimmt. Die Preise sind fest und vorab bekannt: jeder Mix 100 $ inkl. Mastering (Vocals auf Beat oder Multitrack bis 40 Spuren), Mastering einzeln 25 $. Korrekturen nach deinen Notizen sind enthalten. Schreib mir auf Telegram für eine Antwort und eine Einschätzung deines Tracks.
 
 FAQ:
 ? Woran erkenne ich einen guten Engineer, wenn ich mich mit Sound nicht auskenne?
@@ -309,7 +309,7 @@ Nein, die meisten Mixe entstehen online. Genre-Erfahrung und Kommunikation sind 
 ? Was, wenn mir das Ergebnis nicht gefällt?
 Gib konkrete Notizen mit Zeitangaben und einer Referenz. Ein guter Engineer korrigiert; die Bedingungen klärt man vor Beginn.
 ? Was kostet Mixing bei R Music Records?
-Vocals auf einen Beat ab 78 $, Multitrack-Mix 100 $, Mastering 25 $.
+jeder Mix 100 $ inkl. Mastering (Vocals auf Beat oder Multitrack bis 40 Spuren), Mastering einzeln 25 $.
 '''
 L['fr']='''
 TITLE: Choisir un ingénieur du son : critères et signaux d’alerte
@@ -375,7 +375,7 @@ Les services de mastering automatique sont bon marché et rapides, mais n’éco
 Pour se préparer : [préparer ses pistes](/fr/prepare-stems-for-online-mixing.html) et [travailler à distance avec un ingénieur du son](/fr/remote-audio-engineer.html).
 
 ## Pourquoi choisir R Music Records
-J’écoute d’abord le matériel et je vous dis honnêtement ce qui peut être amélioré et ce qu’il vaut mieux réenregistrer. Les prix sont fixes et connus d’avance : voix sur instru à partir de 78 $, mixage multipiste 100 $, mastering 25 $. Les retouches selon vos remarques sont incluses. Écrivez-moi sur Telegram pour une réponse et une évaluation de votre titre.
+J’écoute d’abord le matériel et je vous dis honnêtement ce qui peut être amélioré et ce qu’il vaut mieux réenregistrer. Les prix sont fixes et connus d’avance : tout mixage 100 $ avec mastering offert (voix sur instru ou multipiste jusqu’à 40 pistes), mastering seul 25 $. Les retouches selon vos remarques sont incluses. Écrivez-moi sur Telegram pour une réponse et une évaluation de votre titre.
 
 FAQ:
 ? Comment reconnaître un bon ingénieur si je ne m’y connais pas en son ?
@@ -387,5 +387,5 @@ Non, la plupart des mixages se font en ligne. L’expérience du genre et la com
 ? Et si le résultat ne me plaît pas ?
 Donnez des remarques précises avec repères temporels et une référence. Un bon ingénieur fera les retouches ; mieux vaut fixer les conditions avant.
 ? Combien coûte un mixage chez R Music Records ?
-Voix sur instru à partir de 78 $, mixage multipiste 100 $, mastering 25 $.
+Tout mixage 100 $ avec mastering offert (voix sur instru ou multipiste jusqu’à 40 pistes), mastering seul 25 $.
 '''

@@ -37,7 +37,7 @@ Atmos має сенс, якщо:
 4. Плануйте Atmos як окрему версію з окремим бюджетом і термінами.
 
 ## Як допоможе R Music Records
-Я зводжу й мастерю стерео-версію, яка є основою будь-якого релізу, і готую стеми так, щоб із них можна було зробити просторовий мікс. Якщо вам потрібна Atmos-версія — напишіть, обговоримо задачу й формат окремо. Зведення мультитреку — 4 500 ₴, мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Я зводжу й мастерю стерео-версію, яка є основою будь-якого релізу, і готую стеми так, щоб із них можна було зробити просторовий мікс. Atmos-зведення я не роблю: моя спеціалізація — сильний стерео-мікс і мастеринг, з якими реліз звучить переконливо на будь-якій платформі. Якщо Atmos знадобиться пізніше, ви отримаєте від мене підготовлені стеми. Зведення мультитреку з мастерингом у подарунок — 4 500 ₴, окремо мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Чи можна перетворити стерео-трек на Atmos?
@@ -87,7 +87,7 @@ Atmos имеет смысл, если:
 4. Планируйте Atmos как отдельную версию с отдельным бюджетом и сроками.
 
 ## Как поможет R Music Records
-Я свожу и мастерю стерео-версию, которая является основой любого релиза, и готовлю стемы так, чтобы из них можно было сделать пространственный микс. Если вам нужна Atmos-версия — напишите, обсудим задачу и формат отдельно. Сведение мультитрека — $100, мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
+Я свожу и мастерю стерео-версию, которая является основой любого релиза, и готовлю стемы так, чтобы из них можно было сделать пространственный микс. Atmos-сведение я не делаю: моя специализация — сильный стерео-микс и мастеринг, с которыми релиз убедительно звучит на любой платформе. Если Atmos понадобится позже, вы получите от меня подготовленные стемы. Сведение мультитрека с мастерингом в подарок — $100, отдельно мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Можно ли превратить стерео-трек в Atmos?
@@ -137,7 +137,7 @@ For most singles by independent artists, invest first in a strong stereo mix and
 4. Plan Atmos as a separate version with its own budget and timeline.
 
 ## How R Music Records can help
-I mix and master the stereo version that every release is built on, and prepare stems so a spatial mix can be made from them. If you need an Atmos version, get in touch and we’ll discuss the task and format separately. Multitrack mix — $100, mastering — $25. More on the [mixing](/mixing.html) page.
+I mix and master the stereo version that every release is built on, and prepare stems so a spatial mix can be made from them. I don’t do Atmos mixes myself: my focus is a strong stereo mix and master that makes a release sound convincing on every platform. If you need Atmos later, I’ll hand you properly prepared stems. Multitrack mix with free mastering — $100, mastering alone — $25. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? Can a stereo track be turned into Atmos?
@@ -187,7 +187,7 @@ Bei den meisten Singles von Independent-Artists lohnt sich zuerst ein starker St
 4. Atmos als eigene Version mit eigenem Budget und Zeitplan planen.
 
 ## Wie R Music Records hilft
-Ich mische und mastere die Stereoversion, auf der jeder Release aufbaut, und bereite Stems so vor, dass daraus ein räumlicher Mix entstehen kann. Brauchst du eine Atmos-Version, schreib mir – Aufgabe und Format besprechen wir gesondert. Multitrack-Mix – $100, Mastering – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
+Ich mische und mastere die Stereoversion, auf der jeder Release aufbaut, und bereite Stems so vor, dass daraus ein räumlicher Mix entstehen kann. Atmos-Mixe mache ich selbst nicht: Mein Schwerpunkt ist ein starker Stereomix und ein Master, mit denen ein Release auf jeder Plattform überzeugt. Brauchst du später Atmos, bekommst du von mir sauber vorbereitete Stems. Multitrack-Mix inkl. Mastering – $100, Mastering einzeln – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Lässt sich ein Stereotrack in Atmos umwandeln?
@@ -237,7 +237,7 @@ Pour la plupart des singles d’artistes indépendants, mieux vaut d’abord inv
 4. Prévoyez l’Atmos comme une version séparée, avec son propre budget et son propre délai.
 
 ## Comment R Music Records peut aider
-Je mixe et masterise la version stéréo, base de toute sortie, et prépare les stems pour qu’un mix spatial puisse en être tiré. Si vous avez besoin d’une version Atmos, écrivez-moi : on discutera de la demande et du format à part. Mix multipiste — 100 $, mastering — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Je mixe et masterise la version stéréo, base de toute sortie, et prépare les stems pour qu’un mix spatial puisse en être tiré. Je ne réalise pas de mix Atmos moi-même : ma spécialité, c’est un mix stéréo et un master solides, qui font sonner une sortie sur toutes les plateformes. Si vous avez besoin d’Atmos plus tard, je vous fournis des stems bien préparés. Mix multipiste avec mastering offert — 100 $, mastering seul — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Peut-on transformer un morceau stéréo en Atmos ?

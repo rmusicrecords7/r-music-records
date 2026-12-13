@@ -113,7 +113,7 @@ SVC: suno
 Ни один сервис или продюсер не может гарантировать, что трек попадёт в рекомендации или никогда не будет отфильтрован: алгоритмы платформ закрыты и меняются. Но качественный трек с честными метаданными, человеческой работой и реальной реакцией слушателей имеет значительно лучшие шансы.
 
 ## Чем поможет R Music Records
-Я довожу AI-треки до уровня, на котором они звучат как профессиональные релизы: доработка отдельных партий — от 100 $, полная пересборка аранжировки с живым вокалом — от 180 $, сведение и мастеринг. Послушайте пример на странице [доработки Suno](/ru/suno-production.html).
+Я довожу AI-треки до уровня, на котором они звучат как профессиональные релизы: доработка отдельных партий — 100 $, полная пересборка аранжировки с живым вокалом — от 180 $, сведение и мастеринг. Послушайте пример на странице [доработки Suno](/ru/suno-production.html).
 
 FAQ:
 ? Удаляет ли Spotify все треки, созданные AI?
@@ -125,7 +125,7 @@ FAQ:
 ? Гарантирует ли доработка, что трек не отфильтруют?
 Гарантий нет, но качественный трек с человеческой работой и честными метаданными имеет значительно лучшие шансы.
 ? Сколько стоит доработка AI-трека?
-Доработка отдельных партий — от 100 $, полная пересборка — от 180 $.
+Доработка отдельных партий — 100 $, полная пересборка — от 180 $.
 '''
 L['en']='''
 TITLE: Spotify Filters 50 Million AI Spam Tracks: What It Means for Artists
@@ -177,7 +177,7 @@ More in [how to improve a Suno AI song](/suno-ai-song-improvement.html) and [fro
 No service or producer can guarantee that a track will be recommended or never filtered: platform algorithms are closed and change. But a quality track with honest metadata, human work and genuine listener response has far better chances.
 
 ## How R Music Records helps
-I bring AI tracks to the level of professional releases: editing individual parts from $100, a full arrangement rebuild with live vocals from $180, plus mixing and mastering. Hear an example on the [Suno production page](/suno-production.html).
+I bring AI tracks to the level of professional releases: editing individual parts $100, a full arrangement rebuild with live vocals from $180, plus mixing and mastering. Hear an example on the [Suno production page](/suno-production.html).
 
 FAQ:
 ? Does Spotify remove all AI-made tracks?
@@ -189,7 +189,7 @@ With a combination of signals: listener behaviour, upload patterns, metadata and
 ? Does production guarantee my track won’t be filtered?
 There are no guarantees, but a quality track with human work and honest metadata has far better chances.
 ? How much does developing an AI track cost?
-Editing individual parts from $100, a full rebuild from $180.
+Editing individual parts $100, a full rebuild from $180.
 '''
 L['de']='''
 TITLE: Spotify, KI-Musik und Spam: Was Künstler wissen sollten
@@ -241,7 +241,7 @@ Mehr in [Einen Suno-AI-Song verbessern](/de/suno-ai-song-improvement.html) und [
 Kein Dienst und kein Produzent kann garantieren, dass ein Track empfohlen oder nie gefiltert wird: Die Algorithmen der Plattformen sind geschlossen und ändern sich. Ein hochwertiger Track mit ehrlichen Metadaten, menschlicher Arbeit und echter Hörerreaktion hat aber deutlich bessere Chancen.
 
 ## Wie R Music Records hilft
-Ich bringe KI-Tracks auf das Niveau professioneller Releases: einzelne Parts bearbeiten ab 100 $, kompletter Neuaufbau mit echtem Gesang ab 180 $, dazu Mixing und Mastering. Ein Beispiel findest du auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich bringe KI-Tracks auf das Niveau professioneller Releases: einzelne Parts bearbeiten 100 $, kompletter Neuaufbau mit echtem Gesang ab 180 $, dazu Mixing und Mastering. Ein Beispiel findest du auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Entfernt Spotify alle mit KI erstellten Tracks?
@@ -253,7 +253,7 @@ Durch eine Kombination von Signalen: Hörerverhalten, Upload-Muster, Metadaten u
 ? Garantiert eine Produktion, dass mein Track nicht gefiltert wird?
 Garantien gibt es nicht, aber ein hochwertiger Track mit menschlicher Arbeit und ehrlichen Metadaten hat deutlich bessere Chancen.
 ? Was kostet die Weiterentwicklung eines KI-Tracks?
-Einzelne Parts bearbeiten ab 100 $, kompletter Neuaufbau ab 180 $.
+Einzelne Parts bearbeiten 100 $, kompletter Neuaufbau ab 180 $.
 '''
 L['fr']='''
 TITLE: Spotify, musique IA et spam : ce que les artistes doivent savoir
@@ -305,7 +305,7 @@ Plus de détails : [améliorer un morceau Suno AI](/fr/suno-ai-song-improvement.
 Aucun service ni producteur ne peut garantir qu’un titre sera recommandé ou jamais filtré : les algorithmes des plateformes sont fermés et évoluent. Mais un titre soigné, aux métadonnées honnêtes, avec un travail humain et une vraie réaction du public, a bien plus de chances.
 
 ## Comment R Music Records vous aide
-J’amène les titres IA au niveau de sorties professionnelles : modification de certaines parties à partir de 100 $, reconstruction complète avec vraie voix à partir de 180 $, mixage et mastering inclus. Écoutez un exemple sur la page [production Suno](/fr/suno-production.html).
+J’amène les titres IA au niveau de sorties professionnelles : modification de certaines parties 100 $, reconstruction complète avec vraie voix à partir de 180 $, mixage et mastering inclus. Écoutez un exemple sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Spotify supprime-t-il tous les titres créés avec l’IA ?
@@ -317,5 +317,5 @@ Par une combinaison de signaux : comportement des auditeurs, schémas de mise en
 ? Une production garantit-elle que mon titre ne sera pas filtré ?
 Il n’y a pas de garantie, mais un titre soigné, avec un travail humain et des métadonnées honnêtes, a bien plus de chances.
 ? Combien coûte le travail sur un titre IA ?
-Modification de certaines parties à partir de 100 $, reconstruction complète à partir de 180 $.
+Modification de certaines parties 100 $, reconstruction complète à partir de 180 $.
 '''

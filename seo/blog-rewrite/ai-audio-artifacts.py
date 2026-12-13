@@ -131,7 +131,7 @@ AI-генераторы создают звук не из отдельных и�
 Мастеринг артефакты не убирает — он может их даже подчеркнуть. Почему — в статье [AI-мастеринг или инженер](/ru/ai-mastering-vs-engineer.html). Пошаговый план доработки — [как улучшить трек из Suno](/ru/suno-ai-song-improvement.html).
 
 ## Чем поможет R Music Records
-Я чищу и дорабатываю AI-треки: от замены отдельных партий (от 100 $) до полной пересборки аранжировки с живым вокалом (от 180 $). Перед работой честно скажу, какие артефакты можно убрать обработкой, а что нужно перезаписать. Пример «до/после» — на странице [доработки Suno](/ru/suno-production.html).
+Я чищу и дорабатываю AI-треки: от замены отдельных партий (100 $) до полной пересборки аранжировки с живым вокалом (от 180 $). Перед работой честно скажу, какие артефакты можно убрать обработкой, а что нужно перезаписать. Пример «до/после» — на странице [доработки Suno](/ru/suno-production.html).
 
 FAQ:
 ? Почему трек из Suno звучит «пластиково»?
@@ -143,7 +143,7 @@ FAQ:
 ? Какие артефакты сложнее всего исправить?
 Роботизированный вокал, «пластиковые» инструменты и смазанный ритм — их лучше перезаписать.
 ? Сколько стоит чистка и доработка AI-трека?
-Замена отдельных партий — от 100 $, полная пересборка — от 180 $.
+Замена отдельных партий — 100 $, полная пересборка — от 180 $.
 '''
 L['en']='''
 TITLE: AI Audio Artifacts: How to Spot and Fix Common Problems
@@ -204,7 +204,7 @@ AI generators don’t build sound from separate instruments; they produce one st
 Mastering doesn’t remove artifacts — it can even emphasize them. Why: [AI mastering vs an engineer](/ai-mastering-vs-engineer.html). Step-by-step improvement plan: [how to improve a Suno AI song](/suno-ai-song-improvement.html).
 
 ## How R Music Records helps
-I clean up and develop AI tracks: from replacing individual parts (from $100) to a full arrangement rebuild with live vocals (from $180). Before starting, I’ll tell you honestly which artifacts processing can remove and what needs re-recording. A before/after example is on the [Suno production page](/suno-production.html).
+I clean up and develop AI tracks: from replacing individual parts ($100) to a full arrangement rebuild with live vocals (from $180). Before starting, I’ll tell you honestly which artifacts processing can remove and what needs re-recording. A before/after example is on the [Suno production page](/suno-production.html).
 
 FAQ:
 ? Why does my Suno track sound plastic?
@@ -216,7 +216,7 @@ Yes, with stems each group can be processed separately. But stem quality equals 
 ? Which artifacts are hardest to fix?
 A robotic vocal, plastic-sounding instruments and a smeared groove — these are best re-recorded.
 ? How much does cleaning up and developing an AI track cost?
-Replacing individual parts from $100, a full rebuild from $180.
+Replacing individual parts $100, a full rebuild from $180.
 '''
 L['de']='''
 TITLE: KI-Artefakte im Audio: erkennen und beheben
@@ -277,7 +277,7 @@ KI-Generatoren bauen den Klang nicht aus einzelnen Instrumenten, sondern erzeuge
 Mastering entfernt keine Artefakte – es kann sie sogar betonen. Warum: [KI-Mastering oder Engineer](/de/ai-mastering-vs-engineer.html). Ein Schritt-für-Schritt-Plan: [Einen Suno-AI-Song verbessern](/de/suno-ai-song-improvement.html).
 
 ## Wie R Music Records hilft
-Ich bereinige und entwickle KI-Tracks weiter: vom Ersetzen einzelner Parts (ab 100 $) bis zum kompletten Neuaufbau mit echtem Gesang (ab 180 $). Vorher sage ich ehrlich, welche Artefakte sich per Bearbeitung entfernen lassen und was neu aufgenommen werden muss. Ein Vorher/Nachher-Beispiel auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich bereinige und entwickle KI-Tracks weiter: vom Ersetzen einzelner Parts (100 $) bis zum kompletten Neuaufbau mit echtem Gesang (ab 180 $). Vorher sage ich ehrlich, welche Artefakte sich per Bearbeitung entfernen lassen und was neu aufgenommen werden muss. Ein Vorher/Nachher-Beispiel auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Warum klingt mein Suno-Track nach Plastik?
@@ -289,7 +289,7 @@ Ja, mit Stems lässt sich jede Gruppe einzeln bearbeiten. Ihre Qualität entspri
 ? Welche Artefakte sind am schwersten zu beheben?
 Roboterhafter Gesang, Plastik-Instrumente und ein verwaschener Groove – die nimmt man am besten neu auf.
 ? Was kostet die Bereinigung und Weiterentwicklung eines KI-Tracks?
-Einzelne Parts ersetzen ab 100 $, kompletter Neuaufbau ab 180 $.
+Einzelne Parts ersetzen 100 $, kompletter Neuaufbau ab 180 $.
 '''
 L['fr']='''
 TITLE: Artefacts audio typiques de l’IA : comment les repérer et les corriger
@@ -350,7 +350,7 @@ Les générateurs IA ne construisent pas le son à partir d’instruments sépar
 Le mastering ne supprime pas les artefacts — il peut même les accentuer. Pourquoi : [mastering par IA ou ingénieur](/fr/ai-mastering-vs-engineer.html). Le plan étape par étape : [améliorer un morceau Suno AI](/fr/suno-ai-song-improvement.html).
 
 ## Comment R Music Records vous aide
-Je nettoie et retravaille les titres IA : du remplacement de certaines parties (à partir de 100 $) à la reconstruction complète avec vraie voix (à partir de 180 $). Avant de commencer, je vous dis honnêtement quels artefacts le traitement peut supprimer et ce qu’il faut réenregistrer. Un exemple avant/après sur la page [production Suno](/fr/suno-production.html).
+Je nettoie et retravaille les titres IA : du remplacement de certaines parties (100 $) à la reconstruction complète avec vraie voix (à partir de 180 $). Avant de commencer, je vous dis honnêtement quels artefacts le traitement peut supprimer et ce qu’il faut réenregistrer. Un exemple avant/après sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Pourquoi mon titre Suno sonne-t-il « plastique » ?
@@ -362,5 +362,5 @@ Oui, on peut traiter chaque groupe séparément. Mais leur qualité est celle de
 ? Quels artefacts sont les plus difficiles à corriger ?
 Une voix robotique, des instruments « plastiques » et un groove flou — mieux vaut les réenregistrer.
 ? Combien coûte le nettoyage d’un titre IA ?
-Remplacer certaines parties à partir de 100 $, reconstruction complète à partir de 180 $.
+Remplacer certaines parties 100 $, reconstruction complète à partir de 180 $.
 '''

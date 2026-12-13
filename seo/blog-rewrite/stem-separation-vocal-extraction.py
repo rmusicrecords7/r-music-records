@@ -101,7 +101,7 @@ SVC: suno
 Разделение чужого трека не даёт права на его использование. Извлечь вокал из песни известного артиста и выпустить ремикс без разрешения — нарушение прав. Для своих треков и треков, созданных в сервисах генерации, проверяйте условия подписки, см. [права на треки из Suno](/ru/suno-track-rights.html).
 
 ## Как поможет R Music Records
-Я работаю со стемами после разделения: чищу артефакты, перезаписываю проблемные партии, свожу и мастерю. Для треков из Suno — доработка от $100, полная пересборка — от $180. Подробнее — на странице [доработка Suno](/ru/suno-production.html).
+Я работаю со стемами после разделения: чищу артефакты, перезаписываю проблемные партии, свожу и мастерю. Для треков из Suno — доработка $100, полная пересборка — от $180. Подробнее — на странице [доработка Suno](/ru/suno-production.html).
 
 FAQ:
 ? Можно ли получить идеально чистый вокал из готовой песни?
@@ -158,7 +158,7 @@ In those cases separation becomes a guide, and key parts are better re-recorded 
 Separating someone else’s track doesn’t give you the right to use it. Extracting a famous artist’s vocal and releasing a remix without permission is an infringement. For your own tracks and those made with generation services, check your subscription terms, see [Suno track rights](/suno-track-rights.html).
 
 ## How R Music Records can help
-I work with separated stems: cleaning artifacts, re-recording problem parts, mixing and mastering. For Suno tracks — edit from $100, full rebuild from $180. More on the [Suno production](/suno-production.html) page.
+I work with separated stems: cleaning artifacts, re-recording problem parts, mixing and mastering. For Suno tracks — edit $100, full rebuild from $180. More on the [Suno production](/suno-production.html) page.
 
 FAQ:
 ? Can I get a perfectly clean vocal from a finished song?
@@ -215,7 +215,7 @@ Dann ist die Trennung eine Vorlage, und wichtige Spuren werden besser mit echten
 Einen fremden Track zu trennen, gibt dir kein Recht, ihn zu nutzen. Den Gesang eines bekannten Artists zu extrahieren und ohne Erlaubnis einen Remix zu veröffentlichen, ist eine Rechtsverletzung. Prüfe bei eigenen Tracks und Generator-Tracks die Abo-Bedingungen, siehe [Rechte an Suno-Tracks](/de/suno-track-rights.html).
 
 ## Wie R Music Records hilft
-Ich arbeite mit getrennten Stems: Artefakte bereinigen, Problemspuren neu aufnehmen, mischen und mastern. Für Suno-Tracks – Bearbeitung ab $100, kompletter Neuaufbau ab $180. Mehr auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich arbeite mit getrennten Stems: Artefakte bereinigen, Problemspuren neu aufnehmen, mischen und mastern. Für Suno-Tracks – Bearbeitung $100, kompletter Neuaufbau ab $180. Mehr auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Bekomme ich aus einem fertigen Song einen perfekt sauberen Gesang?
@@ -272,7 +272,7 @@ Dans ces cas, la séparation sert de guide et les parties clés gagnent à être
 Séparer le morceau de quelqu’un d’autre ne donne aucun droit de l’utiliser. Extraire la voix d’un artiste connu et sortir un remix sans autorisation est une violation des droits. Pour vos propres morceaux et ceux créés avec des générateurs, vérifiez les conditions de votre abonnement, voir [droits sur les morceaux Suno](/fr/suno-track-rights.html).
 
 ## Comment R Music Records peut aider
-Je travaille avec des stems séparés : nettoyage des artefacts, réenregistrement des parties problématiques, mixage et mastering. Pour les titres Suno — retouche à partir de 100 $, reconstruction complète à partir de 180 $. Plus d’infos sur la page [production Suno](/fr/suno-production.html).
+Je travaille avec des stems séparés : nettoyage des artefacts, réenregistrement des parties problématiques, mixage et mastering. Pour les titres Suno — retouche 100 $, reconstruction complète à partir de 180 $. Plus d’infos sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Peut-on obtenir une voix parfaitement propre à partir d’une chanson finie ?

@@ -31,7 +31,7 @@ SVC: mixing
 Один повний список краще за десять повідомлень протягом дня.
 
 ## Скільки кіл правок нормально
-Зазвичай одного-двох кіл достатньо, якщо матеріал підготовлено, а референси узгоджено заздалегідь. Кількість правок домовляємося до старту, щоб не було сюрпризів ні щодо часу, ні щодо ціни. Детальніше — у статті [скільки коштує зведення й мастеринг](/mixing-mastering-cost-ua.html).
+Зазвичай одного-двох кіл достатньо, якщо матеріал підготовлено, а референси узгоджено заздалегідь. У R Music Records у вартість зведення й мастерингу входять 3 кола правок, а перша версія готова за 2–4 дні. Детальніше — у статті [скільки коштує зведення й мастеринг](/mixing-mastering-cost-ua.html).
 
 ## Правка чи нова робота
 Правка — це зміна балансу, обробки чи ефектів у межах погодженого матеріалу. Нова робота — це:
@@ -49,11 +49,11 @@ SVC: mixing
 - змінювати думку щодо вже затверджених рішень.
 
 ## Як допоможе R Music Records
-Кількість кіл правок і терміни погоджуємо до старту. Я пояснюю, що змінив після кожного кола, а якщо правка може нашкодити треку — чесно про це кажу. Зведення вокалу під мінус — 3 500 ₴, мультитрек — 4 500 ₴, мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+3 кола правок входять у вартість, перша версія — за 2–4 дні. Я пояснюю, що змінив після кожного кола, а якщо правка може нашкодити треку — чесно про це кажу. Зведення (вокал під мінус або мультитрек до 40 доріжок) з мастерингом у подарунок — 4 500 ₴, окремо мастеринг — 1 000 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Скільки правок входить у вартість?
-Кількість погоджуємо до початку роботи. Зазвичай одного-двох кіл достатньо.
+3 кола правок. Зазвичай одного-двох кіл достатньо.
 ? Як передати правки, якщо я не знаю термінів?
 Опишіть відчуття, додайте таймкод і, якщо можливо, приклад із референсу.
 ? Чи можна змінити вокал після зведення?
@@ -93,7 +93,7 @@ SVC: mixing
 Один полный список лучше десяти сообщений в течение дня.
 
 ## Сколько кругов правок нормально
-Обычно одного-двух кругов достаточно, если материал подготовлен, а референсы согласованы заранее. Количество правок договариваемся до старта, чтобы не было сюрпризов ни по времени, ни по цене. Подробнее — в статье [сколько стоит сведение и мастеринг](/ru/mixing-mastering-cost.html).
+Обычно одного-двух кругов достаточно, если материал подготовлен, а референсы согласованы заранее. В R Music Records в стоимость сведения и мастеринга входят 3 круга правок, а первая версия готова за 2–4 дня. Подробнее — в статье [сколько стоит сведение и мастеринг](/ru/mixing-mastering-cost.html).
 
 ## Правка или новая работа
 Правка — это изменение баланса, обработки или эффектов в рамках согласованного материала. Новая работа — это:
@@ -111,11 +111,11 @@ SVC: mixing
 - менять мнение по уже утверждённым решениям.
 
 ## Как поможет R Music Records
-Количество кругов правок и сроки согласуем до старта. Я объясняю, что изменил после каждого круга, а если правка может навредить треку — честно об этом говорю. Сведение вокала под минус — $78, мультитрек — $100, мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
+3 круга правок входят в стоимость, первая версия — за 2–4 дня. Я объясняю, что изменил после каждого круга, а если правка может навредить треку — честно об этом говорю. Сведение (вокал под минус или мультитрек до 40 дорожек) с мастерингом в подарок — $100, отдельно мастеринг — $25. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Сколько правок входит в стоимость?
-Количество согласуем до начала работы. Обычно одного-двух кругов достаточно.
+3 круга правок. Обычно одного-двух кругов достаточно.
 ? Как передать правки, если я не знаю терминов?
 Опишите ощущение, добавьте таймкод и, если возможно, пример из референса.
 ? Можно ли поменять вокал после сведения?
@@ -155,7 +155,7 @@ Send revisions as one list, most important first:
 One complete list beats ten messages over the day.
 
 ## How many rounds are normal
-One or two rounds are usually enough when the material is prepared and the references are agreed in advance. We agree on the number of revisions before starting, so there are no surprises on time or price. More in [how much mixing and mastering cost](/mixing-mastering-cost.html).
+One or two rounds are usually enough when the material is prepared and the references are agreed in advance. At R Music Records, 3 revision rounds are included in the mixing and mastering price, and the first version is ready in 2–4 days. More in [how much mixing and mastering cost](/mixing-mastering-cost.html).
 
 ## Revision or new work
 A revision changes balance, processing or effects within the agreed material. New work means:
@@ -173,11 +173,11 @@ Those changes are best agreed separately.
 - changing your mind on decisions already approved.
 
 ## How R Music Records can help
-We agree on revision rounds and deadlines before starting. After every round I explain what I changed, and if a requested change could hurt the track, I say so honestly. Vocal mix over a beat — $78, multitrack mix — $100, mastering — $25. More on the [mixing](/mixing.html) page.
+3 revision rounds are included, and the first version arrives in 2–4 days. After every round I explain what I changed, and if a requested change could hurt the track, I say so honestly. Mixing (vocals over a beat or a multitrack up to 40 tracks) with free mastering — $100, mastering alone — $25. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? How many revisions are included?
-We agree on that before starting. One or two rounds are usually enough.
+3 revision rounds. One or two are usually enough.
 ? How do I give notes if I don’t know the terms?
 Describe the feeling, add a timestamp and, if possible, an example from a reference.
 ? Can the vocal be changed after mixing?
@@ -217,7 +217,7 @@ Schick die Korrekturen als eine Liste, das Wichtigste zuerst:
 Eine vollständige Liste ist besser als zehn Nachrichten über den Tag verteilt.
 
 ## Wie viele Runden normal sind
-Meist reichen ein, zwei Runden, wenn das Material vorbereitet und die Referenzen vorab abgestimmt sind. Die Anzahl legen wir vor dem Start fest – ohne Überraschungen bei Zeit und Preis. Mehr dazu in [was Mixing und Mastering kosten](/de/mixing-mastering-cost.html).
+Meist reichen ein, zwei Runden, wenn das Material vorbereitet und die Referenzen vorab abgestimmt sind. Bei R Music Records sind 3 Korrekturrunden im Preis für Mixing und Mastering enthalten, die erste Version ist in 2–4 Tagen fertig. Mehr dazu in [was Mixing und Mastering kosten](/de/mixing-mastering-cost.html).
 
 ## Korrektur oder neue Arbeit
 Eine Korrektur ändert Balance, Bearbeitung oder Effekte im vereinbarten Material. Neue Arbeit sind:
@@ -235,11 +235,11 @@ Solche Änderungen besprechen wir gesondert.
 - bereits freigegebene Entscheidungen wieder umwerfen.
 
 ## Wie R Music Records hilft
-Korrekturrunden und Termine legen wir vorab fest. Nach jeder Runde erkläre ich, was ich geändert habe, und sage ehrlich, wenn ein Wunsch dem Track schaden könnte. Vocal-Mix auf Beat – $78, Multitrack-Mix – $100, Mastering – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
+3 Korrekturrunden sind inklusive, die erste Version kommt in 2–4 Tagen. Nach jeder Runde erkläre ich, was ich geändert habe, und sage ehrlich, wenn ein Wunsch dem Track schaden könnte. Mixing (Vocals auf Beat oder Multitrack bis 40 Spuren) inkl. Mastering – $100, Mastering einzeln – $25. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Wie viele Korrekturen sind im Preis enthalten?
-Das legen wir vor Arbeitsbeginn fest. Meist reichen ein, zwei Runden.
+3 Korrekturrunden. Meist reichen ein, zwei.
 ? Wie gebe ich Feedback ohne Fachbegriffe?
 Beschreibe das Gefühl, gib eine Zeitangabe und, wenn möglich, ein Referenzbeispiel.
 ? Kann der Gesang nach dem Mix noch geändert werden?
@@ -279,7 +279,7 @@ Envoyez une seule liste, du plus important au moins important :
 Une liste complète vaut mieux que dix messages dans la journée.
 
 ## Combien de tours, c’est normal
-Un ou deux tours suffisent généralement si le matériel est prêt et les références validées à l’avance. On fixe le nombre de retouches avant de commencer, sans surprise sur le délai ni le prix. Plus de détails dans [combien coûtent mixage et mastering](/fr/mixing-mastering-cost.html).
+Un ou deux tours suffisent généralement si le matériel est prêt et les références validées à l’avance. Chez R Music Records, 3 tours de retouches sont inclus dans le prix du mixage et du mastering, et la première version est prête en 2 à 4 jours. Plus de détails dans [combien coûtent mixage et mastering](/fr/mixing-mastering-cost.html).
 
 ## Retouche ou nouveau travail
 Une retouche modifie l’équilibre, le traitement ou les effets dans le cadre du matériel convenu. Un nouveau travail, c’est :
@@ -297,11 +297,11 @@ Ces changements se discutent à part.
 - revenir sur des décisions déjà validées.
 
 ## Comment R Music Records peut aider
-On fixe le nombre de tours et les délais avant de commencer. Après chaque tour, j’explique ce que j’ai changé, et si une demande risque d’abîmer le morceau, je le dis franchement. Mix voix sur instrumental — 78 $, mix multipiste — 100 $, mastering — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+3 tours de retouches sont inclus, et la première version arrive en 2 à 4 jours. Après chaque tour, j’explique ce que j’ai changé, et si une demande risque d’abîmer le morceau, je le dis franchement. Mixage (voix sur instrumental ou multipiste jusqu’à 40 pistes) avec mastering offert — 100 $, mastering seul — 25 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Combien de retouches sont incluses ?
-On le fixe avant de commencer. Un ou deux tours suffisent généralement.
+3 tours de retouches. Un ou deux suffisent généralement.
 ? Comment donner un retour sans connaître les termes ?
 Décrivez la sensation, ajoutez un repère temporel et, si possible, un exemple de référence.
 ? Peut-on changer la voix après le mixage ?

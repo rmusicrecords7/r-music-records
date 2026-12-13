@@ -47,7 +47,7 @@ SVC: mixing
 Якщо мінус уже гучний, класичний мастеринг «зверху» мало що дає — частіше достатньо обережної фінальної обробки, щоб трек звучав конкурентно на стрімінгах. Якщо ж мінус тихий або без мастерингу — робимо повноцінний мастеринг. Про цільову гучність — у статті [гучність для стрімінгів (LUFS)](/streaming-loudness-lufs-ua.html).
 
 ## Як я працюю і скільки це коштує
-Зведення вокалу під мінус у R Music Records — **3 500 ₴**, мастеринг — 1 000 ₴. Процес:
+Зведення вокалу під мінус у R Music Records — **4 500 ₴**, мастеринг — 1 000 ₴. Процес:
 
 1. Ви надсилаєте файли й референс.
 2. Я слухаю матеріал і чесно кажу, якщо є проблеми запису, які варто виправити до зведення.
@@ -63,7 +63,7 @@ FAQ:
 ? Потрібні стеми біту чи вистачить одного файлу?
 Одного файлу вистачить, але стеми дають більше контролю: можна прибрати конкретний інструмент, що заважає голосу.
 ? Скільки коштує зведення вокалу під мінус?
-3 500 ₴ за трек, мастеринг — 1 000 ₴. Точну вартість підтверджую після прослуховування файлів.
+4 500 ₴ за трек, мастеринг — 1 000 ₴. Точну вартість підтверджую після прослуховування файлів.
 ? Чи виправите ви погано записаний вокал?
 Частково: шум, кімнату й нерівність можна зменшити. Але якщо запис сильно перегружений або дуже шумний, краще перезаписати — я скажу про це чесно ще до роботи.
 ? Скільки часу займає зведення?
@@ -117,7 +117,7 @@ SVC: mixing
 Если минус уже громкий, классический мастеринг «сверху» мало что даёт — чаще достаточно аккуратной финальной обработки, чтобы трек звучал конкурентно на стримингах. Если минус тихий или без мастеринга — делаем полноценный мастеринг. О целевой громкости — в статье [громкость для стримингов (LUFS)](/ru/streaming-loudness-lufs.html).
 
 ## Как я работаю и сколько это стоит
-Сведение вокала под минус в R Music Records — **от 78 $**, мастеринг — 25 $. Процесс:
+Сведение вокала под минус в R Music Records — **100 $**, мастеринг — 25 $. Процесс:
 
 1. Вы присылаете файлы и референс.
 2. Я слушаю материал и честно говорю, если есть проблемы записи, которые стоит исправить до сведения.
@@ -133,7 +133,7 @@ FAQ:
 ? Нужны стемы бита или хватит одного файла?
 Одного файла хватит, но стемы дают больше контроля: можно убрать конкретный инструмент, который мешает голосу.
 ? Сколько стоит сведение вокала под минус?
-От 78 $ за трек, мастеринг — 25 $. Точную стоимость подтверждаю после прослушивания файлов.
+100 $ за трек, мастеринг — 25 $. Точную стоимость подтверждаю после прослушивания файлов.
 ? Исправите ли вы плохо записанный вокал?
 Частично: шум, комнату и неровность можно уменьшить. Но если запись сильно перегружена или очень шумная, лучше перезаписать — я честно скажу об этом ещё до работы.
 ? Сколько времени занимает сведение?
@@ -187,7 +187,7 @@ To put the voice in the same space as the music, I listen to the space already i
 If the beat is already loud, classic mastering on top adds little — careful final processing is often enough to sound competitive on streaming. If the beat is quiet or unmastered, we do full mastering. Target loudness is covered in [streaming loudness (LUFS)](/streaming-loudness-lufs.html).
 
 ## How I work and what it costs
-Mixing vocals over a beat at R Music Records costs **from $78**, mastering $25. The process:
+Mixing vocals over a beat at R Music Records costs **$100**, mastering $25. The process:
 
 1. You send the files and a reference.
 2. I listen and tell you honestly if there are recording problems worth fixing before the mix.
@@ -203,7 +203,7 @@ Yes, but WAV gives a better result. MP3 loses high-frequency detail, and process
 ? Do I need the beat’s stems, or is one file enough?
 One file is enough, but stems give more control: the specific instrument clashing with the voice can be adjusted.
 ? How much does mixing vocals over a beat cost?
-From $78 per track, mastering $25. I confirm the exact price after listening to the files.
+$100 per track, mastering $25. I confirm the exact price after listening to the files.
 ? Can you fix a badly recorded vocal?
 Partly: noise, room sound and unevenness can be reduced. But if the recording is heavily clipped or very noisy, re-recording is better — I’ll tell you honestly before starting.
 ? How long does mixing take?
@@ -257,7 +257,7 @@ Damit die Stimme im selben Raum wie die Musik klingt, höre ich mir den Raum im 
 Ist der Beat schon laut, bringt klassisches Mastering obendrauf wenig – oft reicht eine vorsichtige finale Bearbeitung, um auf Streamingdiensten konkurrenzfähig zu klingen. Ist der Beat leise oder ungemastert, machen wir ein vollständiges Mastering. Zur Ziellautheit: [Lautheit für Streaming (LUFS)](/de/streaming-loudness-lufs.html).
 
 ## So arbeite ich und was es kostet
-Vocals auf einen Beat mischen kostet bei R Music Records **ab 78 $**, Mastering 25 $. Ablauf:
+Vocals auf einen Beat mischen kostet bei R Music Records **100 $**, Mastering 25 $. Ablauf:
 
 1. Du schickst die Dateien und eine Referenz.
 2. Ich höre rein und sage ehrlich, ob es Aufnahmeprobleme gibt, die man vor dem Mix beheben sollte.
@@ -273,7 +273,7 @@ Ja, aber WAV liefert ein besseres Ergebnis. MP3 verliert Details in den Höhen, 
 ? Brauche ich die Stems des Beats oder reicht eine Datei?
 Eine Datei reicht, aber Stems geben mehr Kontrolle: Das Instrument, das mit der Stimme kollidiert, lässt sich gezielt anpassen.
 ? Was kostet das Mischen von Vocals auf einen Beat?
-Ab 78 $ pro Track, Mastering 25 $. Den genauen Preis bestätige ich nach dem Anhören der Dateien.
+100 $ pro Track, Mastering 25 $. Den genauen Preis bestätige ich nach dem Anhören der Dateien.
 ? Kannst du schlecht aufgenommenen Gesang retten?
 Teilweise: Rauschen, Raumklang und Unregelmäßigkeiten lassen sich reduzieren. Ist die Aufnahme stark übersteuert oder sehr verrauscht, ist eine neue Aufnahme besser – das sage ich ehrlich vor Beginn.
 ? Wie lange dauert das Mischen?
@@ -327,7 +327,7 @@ Pour mettre la voix dans le même espace que la musique, j’écoute l’espace 
 Si l’instru est déjà forte, un mastering classique par-dessus apporte peu — un traitement final prudent suffit souvent pour sonner au niveau des plateformes. Si elle est faible ou non masterisée, on fait un vrai mastering. Le volume cible : [volume pour le streaming (LUFS)](/fr/streaming-loudness-lufs.html).
 
 ## Ma méthode et mes tarifs
-Mixer une voix sur une instru chez R Music Records coûte **à partir de 78 $**, mastering 25 $. Le déroulé :
+Mixer une voix sur une instru chez R Music Records coûte **100 $**, mastering 25 $. Le déroulé :
 
 1. Vous envoyez les fichiers et une référence.
 2. J’écoute et je vous dis honnêtement s’il y a des problèmes d’enregistrement à corriger avant le mix.
@@ -343,7 +343,7 @@ Oui, mais le WAV donne un meilleur résultat. Le MP3 perd du détail dans les ai
 ? Faut-il les stems de la prod ou un seul fichier suffit-il ?
 Un fichier suffit, mais les stems donnent plus de contrôle : on peut ajuster l’instrument qui gêne la voix.
 ? Combien coûte le mixage d’une voix sur une instru ?
-À partir de 78 $ par titre, mastering 25 $. Je confirme le prix exact après écoute des fichiers.
+100 $ par titre, mastering 25 $. Je confirme le prix exact après écoute des fichiers.
 ? Pouvez-vous rattraper une voix mal enregistrée ?
 En partie : bruit, son de pièce et irrégularités peuvent être réduits. Mais si l’enregistrement est très saturé ou bruité, mieux vaut réenregistrer — je vous le dis honnêtement avant de commencer.
 ? Combien de temps prend le mixage ?

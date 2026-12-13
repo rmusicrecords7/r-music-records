@@ -107,7 +107,7 @@ SVC: suno
 3. Честно оцените качество трека: возможно, его стоит доработать и перевыпустить как новую версию в соответствии с правилами дистрибьютора.
 
 ## Чем поможет R Music Records
-Я помогаю сделать из генерации трек, который звучит как профессиональный релиз: доработка отдельных партий — от 100 $, полная пересборка аранжировки с живым вокалом — от 180 $, сведение и мастеринг. Пошаговый план — в статье [как довести трек из Suno до релиза](/ru/suno-track-to-release.html). Пример «до/после» — на странице [доработки Suno](/ru/suno-production.html).
+Я помогаю сделать из генерации трек, который звучит как профессиональный релиз: доработка отдельных партий — 100 $, полная пересборка аранжировки с живым вокалом — от 180 $, сведение и мастеринг. Пошаговый план — в статье [как довести трек из Suno до релиза](/ru/suno-track-to-release.html). Пример «до/после» — на странице [доработки Suno](/ru/suno-production.html).
 
 FAQ:
 ? Можно ли выпустить трек из Suno на Spotify?
@@ -119,7 +119,7 @@ FAQ:
 ? Что делать, если трек убрали?
 Обратиться к дистрибьютору, проверить метаданные и дубликаты, при необходимости доработать трек.
 ? Сколько стоит доработка трека для релиза?
-Доработка отдельных партий — от 100 $, полная пересборка — от 180 $.
+Доработка отдельных партий — 100 $, полная пересборка — от 180 $.
 '''
 L['en']='''
 TITLE: Can You Release Suno Tracks on Streaming Platforms Without Getting Filtered?
@@ -168,7 +168,7 @@ Consistency is good, but dozens of releases a month from one artist look like a 
 3. Assess the track’s quality honestly: it may be worth improving and re-releasing as a new version in line with your distributor’s rules.
 
 ## How R Music Records helps
-I help turn a generation into a track that sounds like a professional release: editing individual parts from $100, a full arrangement rebuild with live vocals from $180, plus mixing and mastering. Step-by-step plan: [from Suno generation to release](/suno-track-to-release.html). A before/after example is on the [Suno production page](/suno-production.html).
+I help turn a generation into a track that sounds like a professional release: editing individual parts $100, a full arrangement rebuild with live vocals from $180, plus mixing and mastering. Step-by-step plan: [from Suno generation to release](/suno-track-to-release.html). A before/after example is on the [Suno production page](/suno-production.html).
 
 FAQ:
 ? Can I release a Suno track on Spotify?
@@ -180,7 +180,7 @@ Release less but better; improve the sound; use accurate metadata; disclose AI u
 ? What if my track is removed?
 Contact your distributor, check the metadata and duplicates, and improve the track if needed.
 ? How much does preparing a track for release cost?
-Editing individual parts from $100, a full rebuild from $180.
+Editing individual parts $100, a full rebuild from $180.
 '''
 L['de']='''
 TITLE: Kann man Suno-Tracks veröffentlichen, ohne von Streaming-Filtern erfasst zu werden?
@@ -229,7 +229,7 @@ Regelmäßigkeit ist gut, aber Dutzende Releases pro Monat von einem Artist wirk
 3. Bewerte die Qualität ehrlich: Vielleicht lohnt es sich, den Track zu verbessern und gemäß den Vertriebsregeln als neue Version zu veröffentlichen.
 
 ## Wie R Music Records hilft
-Ich helfe, aus einer Generierung einen Track zu machen, der wie ein professionelles Release klingt: einzelne Parts bearbeiten ab 100 $, kompletter Neuaufbau mit echtem Gesang ab 180 $, dazu Mixing und Mastering. Schritt-für-Schritt-Plan: [Vom Suno-Track zum Release](/de/suno-track-to-release.html). Ein Vorher/Nachher-Beispiel auf der Seite [Suno-Produktion](/de/suno-production.html).
+Ich helfe, aus einer Generierung einen Track zu machen, der wie ein professionelles Release klingt: einzelne Parts bearbeiten 100 $, kompletter Neuaufbau mit echtem Gesang ab 180 $, dazu Mixing und Mastering. Schritt-für-Schritt-Plan: [Vom Suno-Track zum Release](/de/suno-track-to-release.html). Ein Vorher/Nachher-Beispiel auf der Seite [Suno-Produktion](/de/suno-production.html).
 
 FAQ:
 ? Kann ich einen Suno-Track auf Spotify veröffentlichen?
@@ -241,7 +241,7 @@ Seltener, aber besser veröffentlichen; den Klang verbessern; korrekte Metadaten
 ? Was tun, wenn mein Track entfernt wurde?
 An den Vertrieb wenden, Metadaten und Duplikate prüfen und den Track bei Bedarf verbessern.
 ? Was kostet die Vorbereitung eines Tracks fürs Release?
-Einzelne Parts bearbeiten ab 100 $, kompletter Neuaufbau ab 180 $.
+Einzelne Parts bearbeiten 100 $, kompletter Neuaufbau ab 180 $.
 '''
 L['fr']='''
 TITLE: Peut-on publier des morceaux Suno sur les plateformes de streaming sans être filtré ?
@@ -290,7 +290,7 @@ La régularité est une bonne chose, mais des dizaines de sorties par mois pour 
 3. Évaluez honnêtement la qualité du titre : il vaut peut-être la peine de l’améliorer et de le ressortir comme nouvelle version selon les règles du distributeur.
 
 ## Comment R Music Records vous aide
-Je vous aide à transformer une génération en titre qui sonne comme une sortie professionnelle : modification de certaines parties à partir de 100 $, reconstruction complète avec vraie voix à partir de 180 $, mixage et mastering inclus. Le plan étape par étape : [d’un morceau Suno à la sortie](/fr/suno-track-to-release.html). Un exemple avant/après sur la page [production Suno](/fr/suno-production.html).
+Je vous aide à transformer une génération en titre qui sonne comme une sortie professionnelle : modification de certaines parties 100 $, reconstruction complète avec vraie voix à partir de 180 $, mixage et mastering inclus. Le plan étape par étape : [d’un morceau Suno à la sortie](/fr/suno-track-to-release.html). Un exemple avant/après sur la page [production Suno](/fr/suno-production.html).
 
 FAQ:
 ? Peut-on sortir un titre Suno sur Spotify ?
@@ -302,5 +302,5 @@ Sortir moins mais mieux ; améliorer le son ; renseigner des métadonnées exact
 ? Que faire si mon titre est supprimé ?
 Contacter le distributeur, vérifier métadonnées et doublons, et améliorer le titre si nécessaire.
 ? Combien coûte la préparation d’un titre pour la sortie ?
-Modification de certaines parties à partir de 100 $, reconstruction complète à partir de 180 $.
+Modification de certaines parties 100 $, reconstruction complète à partir de 180 $.
 '''

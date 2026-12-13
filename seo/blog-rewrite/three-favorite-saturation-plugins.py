@@ -39,7 +39,7 @@ P42 Climax — мій улюблений сатуратор для вокалу.
 Мій підхід простий: обирати сатуратор не за популярністю, а за тим, що потрібно конкретному звуку в міксі.
 
 ## Як допоможе R Music Records
-Якщо хочете, щоб вокал та інструменти звучали виразно й органічно, напишіть мені — обговоримо ваш матеріал і бажаний результат. Зведення вокалу під мінус — 3 500 ₴, мультитрек — 4 500 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Якщо хочете, щоб вокал та інструменти звучали виразно й органічно, напишіть мені — обговоримо ваш матеріал і бажаний результат. Зведення (вокал під мінус або мультитрек до 40 доріжок) з мастерингом у подарунок — 4 500 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Чи потрібна сатурація на кожній доріжці?
@@ -91,7 +91,7 @@ P42 Climax — мой любимый сатуратор для вокала. О�
 Мой подход прост: выбирать сатуратор не по популярности, а по тому, что нужно конкретному звуку в миксе.
 
 ## Как поможет R Music Records
-Если хотите, чтобы вокал и инструменты звучали выразительно и органично, напишите мне — обсудим ваш материал и желаемый результат. Сведение вокала под минус — $78, мультитрек — $100. Подробнее — на странице [сведение](/ru/mixing.html).
+Если хотите, чтобы вокал и инструменты звучали выразительно и органично, напишите мне — обсудим ваш материал и желаемый результат. Сведение (вокал под минус или мультитрек до 40 дорожек) с мастерингом в подарок — $100. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Нужна ли сатурация на каждой дорожке?
@@ -143,7 +143,7 @@ It’s a convenient choice when I want to find the character of a sound quickly,
 My approach is simple: choose a saturator not by popularity, but by what a particular sound needs in the mix.
 
 ## How R Music Records can help
-If you want your vocals and instruments to sound expressive and natural in the mix, get in touch — we’ll discuss your material and the result you’re after. Vocal mix over a beat — $78, multitrack mix — $100. More on the [mixing](/mixing.html) page.
+If you want your vocals and instruments to sound expressive and natural in the mix, get in touch — we’ll discuss your material and the result you’re after. Mixing (vocals over a beat or a multitrack up to 40 tracks) with free mastering — $100. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? Do I need saturation on every track?
@@ -195,7 +195,7 @@ Praktisch, wenn ich schnell den Charakter eines Sounds finden und ihn dann genau
 Mein Ansatz ist einfach: den Saturator nicht nach Beliebtheit wählen, sondern danach, was ein Sound im Mix braucht.
 
 ## Wie R Music Records hilft
-Wenn Gesang und Instrumente im Mix ausdrucksstark und organisch klingen sollen, schreib mir – wir besprechen dein Material und das gewünschte Ergebnis. Vocal-Mix auf Beat – $78, Multitrack-Mix – $100. Mehr auf der Seite [Mixing](/de/mixing.html).
+Wenn Gesang und Instrumente im Mix ausdrucksstark und organisch klingen sollen, schreib mir – wir besprechen dein Material und das gewünschte Ergebnis. Mixing (Vocals auf Beat oder Multitrack bis 40 Spuren) inkl. Mastering – $100. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Brauche ich Sättigung auf jeder Spur?
@@ -247,7 +247,7 @@ C’est pratique quand je veux trouver rapidement le caractère d’un son, puis
 Mon approche est simple : choisir un saturateur non pas pour sa popularité, mais pour ce dont un son a besoin dans le mix.
 
 ## Comment R Music Records peut aider
-Si vous voulez que voix et instruments sonnent expressifs et naturels dans le mix, écrivez-moi — on parlera de votre matériel et du résultat recherché. Mix voix sur instrumental — 78 $, mix multipiste — 100 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Si vous voulez que voix et instruments sonnent expressifs et naturels dans le mix, écrivez-moi — on parlera de votre matériel et du résultat recherché. Mixage (voix sur instrumental ou multipiste jusqu’à 40 pistes) avec mastering offert — 100 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Faut-il de la saturation sur chaque piste ?

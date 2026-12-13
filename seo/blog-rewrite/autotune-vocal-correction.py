@@ -42,7 +42,7 @@ SVC: vocal
 Якщо голос нестабільний на всьому треку, ритм «пливе», а дикція нечітка — тюнінг зробить лише гірше. Краще перезаписати складні місця. Порада: записуйте в тональності, зручній для співака, і з запасом дублів — див. [живий вокал замість AI](/live-vocal-instead-of-ai-ua.html).
 
 ## Як допоможе R Music Records
-Я тюню вокал вручну там, де це потрібно, і налаштовую автоматичну корекцію під жанр — від непомітної до виразного ефекту. Тюнінг входить у зведення вокалу під мінус — 3 500 ₴. Детальніше — на сторінці [запис вокалу](/vocal-recording-ua.html).
+Я тюню вокал вручну там, де це потрібно, і налаштовую автоматичну корекцію під жанр — від непомітної до виразного ефекту. Тюнінг входить у зведення вокалу під мінус — 4 500 ₴ з мастерингом у подарунок. Детальніше — на сторінці [запис вокалу](/vocal-recording-ua.html).
 
 FAQ:
 ? Чи можна автотюном виправити будь-який вокал?
@@ -97,7 +97,7 @@ SVC: vocal
 Если голос нестабилен на всём треке, ритм «плывёт», а дикция нечёткая — тюнинг сделает только хуже. Лучше перезаписать сложные места. Совет: записывайте в тональности, удобной для певца, и с запасом дублей — см. [живой вокал вместо AI](/ru/live-vocal-instead-of-ai.html).
 
 ## Как поможет R Music Records
-Я тюню вокал вручную там, где это нужно, и настраиваю автоматическую коррекцию под жанр — от незаметной до выразительного эффекта. Тюнинг входит в сведение вокала под минус — $78. Подробнее — на странице [запись вокала](/ru/vocal-recording.html).
+Я тюню вокал вручную там, где это нужно, и настраиваю автоматическую коррекцию под жанр — от незаметной до выразительного эффекта. Тюнинг входит в сведение вокала под минус — $100 с мастерингом в подарок. Подробнее — на странице [запись вокала](/ru/vocal-recording.html).
 
 FAQ:
 ? Можно ли автотюном исправить любой вокал?
@@ -152,7 +152,7 @@ These are two different jobs.
 If the voice is unstable throughout, the timing drifts and the diction is unclear, tuning only makes things worse. Re-record the hard parts. Tip: record in a key that suits the singer and capture spare takes — see [real vocals instead of AI](/live-vocal-instead-of-ai.html).
 
 ## How R Music Records can help
-I tune vocals manually where needed and set automatic correction for the genre — from invisible to a bold effect. Tuning is included in a vocal mix over a beat — $78. More on the [vocal recording](/vocal-recording.html) page.
+I tune vocals manually where needed and set automatic correction for the genre — from invisible to a bold effect. Tuning is included in a vocal mix over a beat — $100 with free mastering. More on the [vocal recording](/vocal-recording.html) page.
 
 FAQ:
 ? Can Auto-Tune fix any vocal?
@@ -207,7 +207,7 @@ Das sind zwei verschiedene Aufgaben.
 Ist die Stimme durchgehend instabil, das Timing schwammig und die Aussprache unklar, macht Tuning es nur schlimmer. Nimm schwierige Stellen neu auf. Tipp: in einer bequemen Tonart und mit Reserve-Takes aufnehmen – siehe [echter Gesang statt KI-Vocals](/de/live-vocal-instead-of-ai.html).
 
 ## Wie R Music Records hilft
-Ich tune Vocals manuell, wo es nötig ist, und stelle die automatische Korrektur passend zum Genre ein – von unhörbar bis zum deutlichen Effekt. Tuning ist im Vocal-Mix auf Beat enthalten – $78. Mehr auf der Seite [Gesangsaufnahme](/de/vocal-recording.html).
+Ich tune Vocals manuell, wo es nötig ist, und stelle die automatische Korrektur passend zum Genre ein – von unhörbar bis zum deutlichen Effekt. Tuning ist im Vocal-Mix auf Beat enthalten – $100 inkl. Mastering. Mehr auf der Seite [Gesangsaufnahme](/de/vocal-recording.html).
 
 FAQ:
 ? Kann Auto-Tune jeden Gesang retten?
@@ -262,7 +262,7 @@ Ce sont deux tâches différentes.
 Si la voix est instable sur tout le morceau, que le rythme flotte et que la diction est floue, le tuning ne fera qu’empirer les choses. Réenregistrez les passages difficiles. Conseil : enregistrez dans une tonalité confortable et avec des prises de réserve — voir [une vraie voix à la place de la voix IA](/fr/live-vocal-instead-of-ai.html).
 
 ## Comment R Music Records peut aider
-Je corrige les voix à la main là où c’est nécessaire et règle la correction automatique selon le style — de l’invisible à l’effet assumé. Le tuning est inclus dans le mix voix sur instrumental — 78 $. Plus d’infos sur la page [enregistrement vocal](/fr/vocal-recording.html).
+Je corrige les voix à la main là où c’est nécessaire et règle la correction automatique selon le style — de l’invisible à l’effet assumé. Le tuning est inclus dans le mix voix sur instrumental — 100 $ avec mastering offert. Plus d’infos sur la page [enregistrement vocal](/fr/vocal-recording.html).
 
 FAQ:
 ? L’Auto-Tune peut-il corriger n’importe quelle voix ?

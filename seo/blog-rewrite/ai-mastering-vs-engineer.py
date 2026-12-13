@@ -48,7 +48,7 @@ SVC: mastering
 Як обрати спеціаліста — у статті [як обрати звукорежисера](/choose-audio-engineer-ua.html). Про людину в усьому процесі — [людське зведення, мастеринг і аранжування](/human-mixing-mastering-arrangement-ua.html).
 
 ## Мастеринг у R Music Records
-Я слухаю кожен трек повністю, порівнюю з референсами у вашому жанрі, перевіряю гучність LUFS і True Peak і роблю правки за вашими коментарями. Мастеринг — **1 000 ₴** за трек, зведення вокалу під біт — 3 500 ₴. Якщо після AI-мастерингу трек звучить «не так» — надішліть оригінальний мікс, я порівняю й поясню різницю. Приклади — на сторінці [мастеринг](/mastering-ua.html).
+Я слухаю кожен трек повністю, порівнюю з референсами у вашому жанрі, перевіряю гучність LUFS і True Peak і роблю правки за вашими коментарями. Мастеринг — **1 000 ₴** за трек, зведення вокалу під біт — 4 500 ₴. Якщо після AI-мастерингу трек звучить «не так» — надішліть оригінальний мікс, я порівняю й поясню різницю. Приклади — на сторінці [мастеринг](/mastering-ua.html).
 
 FAQ:
 ? Чи можна випустити трек з AI-мастерингом?
@@ -111,7 +111,7 @@ SVC: mastering
 Как выбрать специалиста — в статье [как выбрать звукорежиссёра](/ru/choose-audio-engineer.html). О человеке во всём процессе — [живое сведение, мастеринг и аранжировка](/ru/human-mixing-mastering-arrangement.html).
 
 ## Мастеринг в R Music Records
-Я слушаю каждый трек полностью, сравниваю с референсами в вашем жанре, проверяю громкость LUFS и True Peak и делаю правки по вашим комментариям. Мастеринг — **от 25 $** за трек, сведение вокала под бит — от 78 $. Если после AI-мастеринга трек звучит «не так» — пришлите оригинальный микс, я сравню и объясню разницу. Примеры — на странице [мастеринга](/ru/mastering.html).
+Я слушаю каждый трек полностью, сравниваю с референсами в вашем жанре, проверяю громкость LUFS и True Peak и делаю правки по вашим комментариям. Мастеринг — **25 $** за трек, сведение вокала под бит — 100 $. Если после AI-мастеринга трек звучит «не так» — пришлите оригинальный микс, я сравню и объясню разницу. Примеры — на странице [мастеринга](/ru/mastering.html).
 
 FAQ:
 ? Можно ли выпустить трек с AI-мастерингом?
@@ -121,7 +121,7 @@ FAQ:
 ? Стоит ли делать AI-мастеринг трека из Suno?
 Обычно нет: генерация уже громкая и имеет артефакты. Лучше чистка стемов или пересборка аранжировки.
 ? Сколько стоит мастеринг от инженера?
-В R Music Records — от 25 $ за трек.
+В R Music Records — 25 $ за трек.
 ? Можно ли сначала сделать AI-мастеринг, а потом обратиться к инженеру?
 Да, но присылайте инженеру оригинальный микс без AI-обработки, а не результат автоматического мастеринга.
 '''
@@ -174,7 +174,7 @@ Ask yourself three questions:
 How to choose a specialist: [how to choose a mixing engineer](/choose-audio-engineer.html). On the human role across the process: [human mixing, mastering and arrangement](/human-mixing-mastering-arrangement.html).
 
 ## Mastering at R Music Records
-I listen to every track in full, compare it with references in your genre, check LUFS and True Peak and revise based on your notes. Mastering **from $25** per track, vocals over a beat from $78. If a track sounds “off” after AI mastering, send me the original mix and I’ll compare and explain the difference. Examples on the [mastering page](/mastering.html).
+I listen to every track in full, compare it with references in your genre, check LUFS and True Peak and revise based on your notes. Mastering **$25** per track, vocals over a beat $100. If a track sounds “off” after AI mastering, send me the original mix and I’ll compare and explain the difference. Examples on the [mastering page](/mastering.html).
 
 FAQ:
 ? Can I release a track with AI mastering?
@@ -184,7 +184,7 @@ An engineer hears the intent and the mix problems, makes genre decisions, checks
 ? Should I AI-master a Suno track?
 Usually not: the generation is already loud and has artifacts. Stem cleanup or an arrangement rebuild works better.
 ? How much does mastering by an engineer cost?
-At R Music Records, from $25 per track.
+At R Music Records, $25 per track.
 ? Can I do AI mastering first and then go to an engineer?
 Yes, but send the engineer the original mix without AI processing, not the automated master.
 '''
@@ -237,7 +237,7 @@ Stell dir drei Fragen:
 Wie man einen Spezialisten wählt: [Mixing Engineer auswählen](/de/choose-audio-engineer.html). Zur Rolle des Menschen im ganzen Prozess: [menschliches Mixing, Mastering und Arrangement](/de/human-mixing-mastering-arrangement.html).
 
 ## Mastering bei R Music Records
-Ich höre jeden Track vollständig, vergleiche ihn mit Referenzen deines Genres, prüfe LUFS und True Peak und korrigiere nach deinen Notizen. Mastering **ab 25 $** pro Track, Vocals auf einen Beat ab 78 $. Klingt ein Track nach KI-Mastering „komisch“? Schick mir den Originalmix, und ich vergleiche und erkläre den Unterschied. Beispiele auf der [Mastering-Seite](/de/mastering.html).
+Ich höre jeden Track vollständig, vergleiche ihn mit Referenzen deines Genres, prüfe LUFS und True Peak und korrigiere nach deinen Notizen. Mastering **25 $** pro Track, Vocals auf einen Beat 100 $. Klingt ein Track nach KI-Mastering „komisch“? Schick mir den Originalmix, und ich vergleiche und erkläre den Unterschied. Beispiele auf der [Mastering-Seite](/de/mastering.html).
 
 FAQ:
 ? Kann ich einen Track mit KI-Mastering veröffentlichen?
@@ -247,7 +247,7 @@ Ein Engineer hört Absicht und Mix-Probleme, entscheidet nach Genre, prüft den 
 ? Sollte ich einen Suno-Track per KI mastern?
 Meist nicht: Die Generierung ist schon laut und hat Artefakte. Stem-Bereinigung oder ein neues Arrangement funktioniert besser.
 ? Was kostet Mastering durch einen Engineer?
-Bei R Music Records ab 25 $ pro Track.
+Bei R Music Records 25 $ pro Track.
 ? Kann ich erst KI-Mastering machen und dann zu einem Engineer gehen?
 Ja, aber schick dem Engineer den Originalmix ohne KI-Bearbeitung, nicht das automatische Master.
 '''
@@ -300,7 +300,7 @@ Posez-vous trois questions :
 Comment choisir un spécialiste : [choisir un ingénieur du son](/fr/choose-audio-engineer.html). Sur le rôle humain dans tout le processus : [mixage, mastering et arrangement humains](/fr/human-mixing-mastering-arrangement.html).
 
 ## Le mastering chez R Music Records
-J’écoute chaque titre en entier, je le compare à des références de votre genre, je vérifie le LUFS et le True Peak et je fais les retouches selon vos remarques. Mastering **à partir de 25 $** par titre, voix sur instru à partir de 78 $. Un titre sonne « bizarre » après un mastering IA ? Envoyez-moi le mix original, je comparerai et vous expliquerai la différence. Exemples sur la [page mastering](/fr/mastering.html).
+J’écoute chaque titre en entier, je le compare à des références de votre genre, je vérifie le LUFS et le True Peak et je fais les retouches selon vos remarques. Mastering **25 $** par titre, voix sur instru 100 $. Un titre sonne « bizarre » après un mastering IA ? Envoyez-moi le mix original, je comparerai et vous expliquerai la différence. Exemples sur la [page mastering](/fr/mastering.html).
 
 FAQ:
 ? Peut-on sortir un titre avec un mastering IA ?
@@ -310,7 +310,7 @@ L’ingénieur entend l’intention et les défauts du mix, décide selon le gen
 ? Faut-il masteriser par IA un titre Suno ?
 En général non : la génération est déjà forte et contient des artefacts. Un nettoyage des stems ou un nouvel arrangement fonctionne mieux.
 ? Combien coûte un mastering par un ingénieur ?
-Chez R Music Records, à partir de 25 $ par titre.
+Chez R Music Records, 25 $ par titre.
 ? Peut-on faire un mastering IA puis passer par un ingénieur ?
 Oui, mais envoyez à l’ingénieur le mix original sans traitement IA, pas le master automatique.
 '''

@@ -43,7 +43,7 @@ Spotify у своїх рекомендаціях радить тримати Tru
 Інколи мастер неможливо зробити конкурентним, бо проблема глибше: вокал тоне, бочка конфліктує з басом, середина перевантажена. У такому разі краще перезвести трек. Як зрозуміти, що саме потрібно, — у статті [зведення чи мастеринг](/mixing-vs-mastering-ua.html).
 
 ## Мастеринг для стримінгів у R Music Records
-Я роблю мастер із перевіреною гучністю LUFS, запасом True Peak і порівнянням із референсами у вашому жанрі. Мастеринг — **1 000 ₴**, зведення вокалу під біт — 3 500 ₴. Послухайте приклади «до/після» на сторінці [мастеринг](/mastering-ua.html).
+Я роблю мастер із перевіреною гучністю LUFS, запасом True Peak і порівнянням із референсами у вашому жанрі. Мастеринг — **1 000 ₴**, зведення вокалу під біт — 4 500 ₴. Послухайте приклади «до/після» на сторінці [мастеринг](/mastering-ua.html).
 
 FAQ:
 ? Чому мій трек у Spotify тихіший, ніж на комп’ютері?
@@ -101,7 +101,7 @@ Spotify в своих рекомендациях советует держать
 Иногда мастер невозможно сделать конкурентным, потому что проблема глубже: вокал тонет, бочка конфликтует с басом, середина перегружена. В таком случае лучше пересвести трек. Как понять, что именно нужно, — в статье [сведение или мастеринг](/ru/mixing-vs-mastering.html).
 
 ## Мастеринг для стримингов в R Music Records
-Я делаю мастер с проверенной громкостью LUFS, запасом True Peak и сравнением с референсами в вашем жанре. Мастеринг — **от 25 $**, сведение вокала под бит — от 78 $. Послушайте примеры «до/после» на странице [мастеринга](/ru/mastering.html).
+Я делаю мастер с проверенной громкостью LUFS, запасом True Peak и сравнением с референсами в вашем жанре. Мастеринг — **25 $**, сведение вокала под бит — 100 $. Послушайте примеры «до/после» на странице [мастеринга](/ru/mastering.html).
 
 FAQ:
 ? Почему мой трек на Spotify тише, чем на компьютере?
@@ -113,7 +113,7 @@ Spotify выравнивает громкость всех треков. Есл�
 ? Поможет ли более тихий мастер звучать громче?
 Не обязательно более тихий, но менее пережатый — да. Трек с живыми транзиентами после нормализации часто кажется громче.
 ? Сколько стоит мастеринг для Spotify?
-В R Music Records — от 25 $ за трек, с проверкой LUFS и True Peak.
+В R Music Records — 25 $ за трек, с проверкой LUFS и True Peak.
 '''
 L['en']='''
 TITLE: Why a Loud Master Can Sound Quieter on Spotify: LUFS and True Peak
@@ -159,7 +159,7 @@ In Spotify’s settings a listener can choose the “Loud” level (around −11
 Sometimes a master can’t be made competitive because the problem runs deeper: the vocal is buried, the kick fights the bass, the mids are overloaded. Then it’s better to remix. How to tell what you need: [mixing vs mastering](/mixing-vs-mastering.html).
 
 ## Streaming mastering at R Music Records
-I deliver masters with checked LUFS, True Peak headroom and comparison against references in your genre. Mastering **from $25**, vocals over a beat from $78. Hear before/after examples on the [mastering page](/mastering.html).
+I deliver masters with checked LUFS, True Peak headroom and comparison against references in your genre. Mastering **$25**, vocals over a beat $100. Hear before/after examples on the [mastering page](/mastering.html).
 
 FAQ:
 ? Why is my track quieter on Spotify than on my computer?
@@ -171,7 +171,7 @@ At or below −1 dBTP, and at or below −2 dBTP for masters louder than −14 L
 ? Will a quieter master sound louder?
 Not necessarily quieter, but less squashed — yes. A track with lively transients often feels louder after normalization.
 ? How much does mastering for Spotify cost?
-At R Music Records, from $25 per track, with LUFS and True Peak checks.
+At R Music Records, $25 per track, with LUFS and True Peak checks.
 '''
 L['de']='''
 TITLE: Warum ein lauter Master auf Spotify leiser wirken kann: LUFS und True Peak
@@ -217,7 +217,7 @@ In den Spotify-Einstellungen kann man die Stufe „Laut“ wählen (etwa −11 L
 Manchmal lässt sich ein Master nicht konkurrenzfähig machen, weil das Problem tiefer liegt: Der Gesang geht unter, Kick und Bass kollidieren, die Mitten sind überladen. Dann ist ein neuer Mix besser. Wie du erkennst, was nötig ist: [Mixing vs. Mastering](/de/mixing-vs-mastering.html).
 
 ## Streaming-Mastering bei R Music Records
-Ich liefere Master mit geprüften LUFS-Werten, True-Peak-Reserve und Vergleich mit Referenzen deines Genres. Mastering **ab 25 $**, Vocals auf einen Beat ab 78 $. Vorher/Nachher-Beispiele findest du auf der [Mastering-Seite](/de/mastering.html).
+Ich liefere Master mit geprüften LUFS-Werten, True-Peak-Reserve und Vergleich mit Referenzen deines Genres. Mastering **25 $**, Vocals auf einen Beat 100 $. Vorher/Nachher-Beispiele findest du auf der [Mastering-Seite](/de/mastering.html).
 
 FAQ:
 ? Warum ist mein Track auf Spotify leiser als am Computer?
@@ -229,7 +229,7 @@ Höchstens −1 dBTP, bei Mastern lauter als −14 LUFS höchstens −2 dBTP.
 ? Klingt ein leiserer Master lauter?
 Nicht unbedingt leiser, aber weniger gequetscht – ja. Ein Track mit lebendigen Transienten wirkt nach der Normalisierung oft lauter.
 ? Was kostet Mastering für Spotify?
-Bei R Music Records ab 25 $ pro Track, inklusive Prüfung von LUFS und True Peak.
+Bei R Music Records 25 $ pro Track, inklusive Prüfung von LUFS und True Peak.
 '''
 L['fr']='''
 TITLE: Pourquoi un master très fort peut sembler plus faible sur Spotify : LUFS et True Peak
@@ -275,7 +275,7 @@ Dans les paramètres de Spotify, l’auditeur peut choisir le niveau « Fort » 
 Parfois, aucun master ne rend le titre compétitif car le problème est plus profond : voix noyée, grosse caisse qui se bat avec la basse, médiums surchargés. Mieux vaut alors remixer. Comment savoir de quoi vous avez besoin : [mixage ou mastering](/fr/mixing-vs-mastering.html).
 
 ## Mastering pour le streaming chez R Music Records
-Je livre des masters au LUFS vérifié, avec une marge de True Peak et une comparaison avec des références de votre genre. Mastering **à partir de 25 $**, voix sur instru à partir de 78 $. Écoutez des exemples avant/après sur la [page mastering](/fr/mastering.html).
+Je livre des masters au LUFS vérifié, avec une marge de True Peak et une comparaison avec des références de votre genre. Mastering **25 $**, voix sur instru 100 $. Écoutez des exemples avant/après sur la [page mastering](/fr/mastering.html).
 
 FAQ:
 ? Pourquoi mon titre est-il plus faible sur Spotify que sur mon ordinateur ?
@@ -287,5 +287,5 @@ Spotify égalise le volume de tous les titres. Un master très fort et plat sonn
 ? Un master plus faible sonnera-t-il plus fort ?
 Pas forcément plus faible, mais moins écrasé — oui. Un titre aux transitoires vivants paraît souvent plus fort après normalisation.
 ? Combien coûte un mastering pour Spotify ?
-Chez R Music Records, à partir de 25 $ par titre, avec vérification du LUFS et du True Peak.
+Chez R Music Records, 25 $ par titre, avec vérification du LUFS et du True Peak.
 '''

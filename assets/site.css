@@ -895,3 +895,5 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 /* Before/after: drag-to-seek on touch and mouse */
 .ab-bar{touch-action:none;-webkit-user-select:none;user-select:none;cursor:pointer}
 .ab-bar:focus-visible{outline:2px solid #ff8a3d;outline-offset:4px}
+/* Pricing terms */
+.price-terms{padding:22px 0 4px}.price-terms h3{font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}.price-terms ul{margin:0;padding-left:18px}.price-terms li{color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 6px}

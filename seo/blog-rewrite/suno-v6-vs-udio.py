@@ -107,7 +107,7 @@ SVC: suno
 Независимо от сервиса, путь к релизу одинаковый: оценить трек, получить лучшие файлы, заменить или пересобрать слабые партии, решить вопрос вокала, свести и замастерить. Пошаговый план — в статье [как довести трек из Suno до релиза](/ru/suno-track-to-release.html). О стримингах и AI-контенте — [Spotify и AI-спам](/ru/spotify-ai-music-spam.html).
 
 ## Доработка в R Music Records
-Я работаю с генерациями из разных сервисов: доработка отдельных партий — от 100 $, полная пересборка аранжировки — от 180 $. Послушайте пример перебивки аранжировки «до/после» на странице [доработки Suno](/ru/suno-production.html) и пришлите свой трек.
+Я работаю с генерациями из разных сервисов: доработка отдельных партий — 100 $, полная пересборка аранжировки — от 180 $. Послушайте пример перебивки аранжировки «до/после» на странице [доработки Suno](/ru/suno-production.html) и пришлите свой трек.
 
 FAQ:
 ? Что лучше для релиза — Suno или Udio?
@@ -119,7 +119,7 @@ FAQ:
 ? Работаете ли вы с треками из Udio?
 Да, если у вас есть права на трек и доступ к файлам. Процесс тот же, что и для Suno.
 ? Сколько стоит доработка генерации?
-Доработка отдельных партий — от 100 $, полная пересборка — от 180 $.
+Доработка отдельных партий — 100 $, полная пересборка — от 180 $.
 '''
 L['en']='''
 TITLE: Suno v6 vs Udio: Which Tool Should You Choose for a Release?
@@ -168,7 +168,7 @@ Any generation can have metallic ringing on cymbals, bubbling reverb or a smeare
 Whatever the service, the path to release is the same: assess the track, get the best files, replace or rebuild the weak parts, decide on the vocal, then mix and master. Step-by-step plan: [from Suno generation to release](/suno-track-to-release.html). On streaming and AI content: [Spotify and AI music spam](/spotify-ai-music-spam.html).
 
 ## Production at R Music Records
-I work with generations from different services: editing individual parts from $100, a full arrangement rebuild from $180. Hear a before/after rebuild on the [Suno production page](/suno-production.html) and send me your track.
+I work with generations from different services: editing individual parts $100, a full arrangement rebuild from $180. Hear a before/after rebuild on the [Suno production page](/suno-production.html) and send me your track.
 
 FAQ:
 ? Which is better for a release, Suno or Udio?
@@ -180,7 +180,7 @@ That changes with updates. Compare several generations; if the pronunciation is 
 ? Do you work with Udio tracks?
 Yes, if you have the rights to the track and access to the files. The process is the same as for Suno.
 ? How much does production of a generation cost?
-Editing individual parts from $100, a full rebuild from $180.
+Editing individual parts $100, a full rebuild from $180.
 '''
 L['de']='''
 TITLE: Suno v6 oder Udio: Was ist die bessere Wahl für ein Release?
@@ -229,7 +229,7 @@ Jede Generierung kann metallisches Klingeln auf Becken, blubbernden Hall oder ei
 Unabhängig vom Dienst ist der Weg zum Release gleich: Track bewerten, die besten Dateien besorgen, schwache Parts ersetzen oder neu aufbauen, über den Gesang entscheiden, mischen und mastern. Schritt-für-Schritt-Plan: [Vom Suno-Track zum Release](/de/suno-track-to-release.html). Zu Streaming und KI-Inhalten: [Spotify und KI-Spam](/de/spotify-ai-music-spam.html).
 
 ## Produktion bei R Music Records
-Ich arbeite mit Generierungen aus verschiedenen Diensten: einzelne Parts bearbeiten ab 100 $, kompletter Neuaufbau des Arrangements ab 180 $. Hör dir ein Vorher/Nachher-Beispiel auf der Seite [Suno-Produktion](/de/suno-production.html) an und schick mir deinen Track.
+Ich arbeite mit Generierungen aus verschiedenen Diensten: einzelne Parts bearbeiten 100 $, kompletter Neuaufbau des Arrangements ab 180 $. Hör dir ein Vorher/Nachher-Beispiel auf der Seite [Suno-Produktion](/de/suno-production.html) an und schick mir deinen Track.
 
 FAQ:
 ? Was ist besser für ein Release, Suno oder Udio?
@@ -241,7 +241,7 @@ Das ändert sich mit Updates. Vergleiche mehrere Generierungen; klingt die Aussp
 ? Arbeitest du auch mit Udio-Tracks?
 Ja, wenn du die Rechte am Track und Zugriff auf die Dateien hast. Der Ablauf ist derselbe wie bei Suno.
 ? Was kostet die Bearbeitung einer Generierung?
-Einzelne Parts bearbeiten ab 100 $, kompletter Neuaufbau ab 180 $.
+Einzelne Parts bearbeiten 100 $, kompletter Neuaufbau ab 180 $.
 '''
 L['fr']='''
 TITLE: Suno v6 ou Udio : quel outil choisir pour une sortie ?
@@ -290,7 +290,7 @@ Toute génération peut présenter un tintement métallique sur les cymbales, un
 Quel que soit le service, le chemin vers la sortie est le même : évaluer le titre, récupérer les meilleurs fichiers, remplacer ou reconstruire les parties faibles, décider pour la voix, puis mixer et masteriser. Le plan étape par étape : [d’un morceau Suno à la sortie](/fr/suno-track-to-release.html). Sur le streaming et l’IA : [Spotify et le spam musical IA](/fr/spotify-ai-music-spam.html).
 
 ## La production chez R Music Records
-Je travaille sur des générations issues de différents services : modification de certaines parties à partir de 100 $, reconstruction complète de l’arrangement à partir de 180 $. Écoutez un exemple avant/après sur la page [production Suno](/fr/suno-production.html) et envoyez-moi votre titre.
+Je travaille sur des générations issues de différents services : modification de certaines parties 100 $, reconstruction complète de l’arrangement à partir de 180 $. Écoutez un exemple avant/après sur la page [production Suno](/fr/suno-production.html) et envoyez-moi votre titre.
 
 FAQ:
 ? Quel est le meilleur pour une sortie, Suno ou Udio ?
@@ -302,5 +302,5 @@ Cela évolue avec les mises à jour. Comparez plusieurs générations ; si la pr
 ? Travaillez-vous sur des titres Udio ?
 Oui, si vous avez les droits sur le titre et accès aux fichiers. Le processus est le même que pour Suno.
 ? Combien coûte la production d’une génération ?
-Modification de certaines parties à partir de 100 $, reconstruction complète à partir de 180 $.
+Modification de certaines parties 100 $, reconstruction complète à partir de 180 $.
 '''

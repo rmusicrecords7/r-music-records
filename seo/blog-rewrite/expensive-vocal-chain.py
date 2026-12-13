@@ -50,7 +50,7 @@ SVC: mixing
 - немає автоматизації — слова губляться.
 
 ## Як допоможе R Music Records
-Я зводжу вокал із 17-річним досвідом звукорежисури: підготовка дублів, тюнінг, обробка й автоматизація під жанр і референс. Зведення вокалу під мінус — 3 500 ₴, мультитрек — 4 500 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
+Я зводжу вокал із 17-річним досвідом звукорежисури: підготовка дублів, тюнінг, обробка й автоматизація під жанр і референс. Зведення (вокал під мінус або мультитрек до 40 доріжок) з мастерингом у подарунок — 4 500 ₴. Детальніше — на сторінці [зведення](/mixing-ua.html).
 
 FAQ:
 ? Які плагіни потрібні для «дорогого» вокалу?
@@ -113,7 +113,7 @@ SVC: mixing
 - нет автоматизации — слова теряются.
 
 ## Как поможет R Music Records
-Я свожу вокал с 17-летним опытом звукорежиссуры: подготовка дублей, тюнинг, обработка и автоматизация под жанр и референс. Сведение вокала под минус — $78, мультитрек — $100. Подробнее — на странице [сведение](/ru/mixing.html).
+Я свожу вокал с 17-летним опытом звукорежиссуры: подготовка дублей, тюнинг, обработка и автоматизация под жанр и референс. Сведение (вокал под минус или мультитрек до 40 дорожек) с мастерингом в подарок — $100. Подробнее — на странице [сведение](/ru/mixing.html).
 
 FAQ:
 ? Какие плагины нужны для «дорогого» вокала?
@@ -176,7 +176,7 @@ Only process the vocal with the music playing. Soloed, it may sound great and th
 - no automation — words disappear.
 
 ## How R Music Records can help
-I mix vocals with 17 years of engineering experience: take prep, tuning, processing and automation for your genre and reference. Vocal mix over a beat — $78, multitrack mix — $100. More on the [mixing](/mixing.html) page.
+I mix vocals with 17 years of engineering experience: take prep, tuning, processing and automation for your genre and reference. Mixing (vocals over a beat or a multitrack up to 40 tracks) with free mastering — $100. More on the [mixing](/mixing.html) page.
 
 FAQ:
 ? Which plugins do I need for an expensive vocal?
@@ -239,7 +239,7 @@ Bearbeite die Stimme nur mit laufender Musik. Solo klingt sie vielleicht toll �
 - keine Automation – Wörter gehen verloren.
 
 ## Wie R Music Records hilft
-Ich mische Vocals mit 17 Jahren Erfahrung als Tontechniker: Take-Vorbereitung, Tuning, Bearbeitung und Automation passend zu Genre und Referenz. Vocal-Mix auf Beat – $78, Multitrack-Mix – $100. Mehr auf der Seite [Mixing](/de/mixing.html).
+Ich mische Vocals mit 17 Jahren Erfahrung als Tontechniker: Take-Vorbereitung, Tuning, Bearbeitung und Automation passend zu Genre und Referenz. Mixing (Vocals auf Beat oder Multitrack bis 40 Spuren) inkl. Mastering – $100. Mehr auf der Seite [Mixing](/de/mixing.html).
 
 FAQ:
 ? Welche Plugins brauche ich für teure Vocals?
@@ -302,7 +302,7 @@ Traitez la voix uniquement avec la musique. En solo, elle peut sembler parfaite 
 - pas d’automation — des mots disparaissent.
 
 ## Comment R Music Records peut aider
-Je mixe les voix avec 17 ans d’expérience d’ingénieur du son : préparation des prises, tuning, traitement et automation selon le style et la référence. Mix voix sur instrumental — 78 $, mix multipiste — 100 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
+Je mixe les voix avec 17 ans d’expérience d’ingénieur du son : préparation des prises, tuning, traitement et automation selon le style et la référence. Mixage (voix sur instrumental ou multipiste jusqu’à 40 pistes) avec mastering offert — 100 $. Plus d’infos sur la page [mixage](/fr/mixing.html).
 
 FAQ:
 ? Quels plugins faut-il pour une voix haut de gamme ?

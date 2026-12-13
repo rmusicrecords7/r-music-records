@@ -65,7 +65,7 @@ SVC: mixing
 Права на композицію й запис залишаються за вами — звукорежисер виконує послугу. Якщо трек створено за допомогою AI, перевірте окремо [права на трек із Suno](/suno-track-rights-ua.html).
 
 ## Як це працює в R Music Records
-Я працюю дистанційно з артистами з різних країн. Ви надсилаєте файли — я слухаю й підтверджую ціну, зводжу, надсилаю версію, вносимо правки, ви отримуєте фінальні файли. Зведення вокалу під біт — 3 500 ₴, зведення мультитреку — 4 500 ₴, мастеринг — 1 000 ₴. Зв’язатися найпростіше в Telegram.
+Я працюю дистанційно з артистами з різних країн. Ви надсилаєте файли — я слухаю й підтверджую ціну, зводжу, надсилаю версію, вносимо правки, ви отримуєте фінальні файли. Будь-яке зведення — 4 500 ₴ з мастерингом у подарунок (вокал під біт або мультитрек до 40 доріжок), окремо мастеринг — 1 000 ₴. Зв’язатися найпростіше в Telegram.
 
 FAQ:
 ? Чи якісніше зведення в студії поруч, ніж онлайн?
@@ -145,7 +145,7 @@ SVC: mixing
 Права на композицию и запись остаются за вами — звукорежиссёр оказывает услугу. Если трек создан с помощью AI, отдельно проверьте [права на трек из Suno](/ru/suno-track-rights.html).
 
 ## Как это работает в R Music Records
-Я работаю дистанционно с артистами из разных стран. Вы присылаете файлы — я слушаю и подтверждаю цену, свожу, присылаю версию, вносим правки, вы получаете финальные файлы. Сведение вокала под бит — от 78 $, сведение мультитрека — 100 $, мастеринг — 25 $. Связаться проще всего в Telegram.
+Я работаю дистанционно с артистами из разных стран. Вы присылаете файлы — я слушаю и подтверждаю цену, свожу, присылаю версию, вносим правки, вы получаете финальные файлы. Любое сведение — 100 $ с мастерингом в подарок (вокал под бит или мультитрек до 40 дорожек), отдельно мастеринг — 25 $. Связаться проще всего в Telegram.
 
 FAQ:
 ? Качественнее ли сведение в студии рядом, чем онлайн?
@@ -225,7 +225,7 @@ Your track before release is valuable. What to do:
 The rights to the composition and the recording stay with you — the engineer provides a service. If the track was made with AI, check [Suno track rights](/suno-track-rights.html) separately.
 
 ## How it works at R Music Records
-I work remotely with artists from different countries. You send the files, I listen and confirm the price, mix, send a version, we do revisions, and you get the final files. Vocals over a beat from $78, a multitrack mix $100, mastering $25. Telegram is the easiest way to reach me.
+I work remotely with artists from different countries. You send the files, I listen and confirm the price, mix, send a version, we do revisions, and you get the final files. Any mix $100 with free mastering (vocals over a beat or a multitrack up to 40 tracks), mastering alone $25. Telegram is the easiest way to reach me.
 
 FAQ:
 ? Is mixing in a nearby studio better than online?
@@ -305,7 +305,7 @@ Dein Track vor dem Release ist wertvoll. Was du tun solltest:
 Die Rechte an Komposition und Aufnahme bleiben bei dir – der Engineer erbringt eine Dienstleistung. Bei KI-generierten Tracks prüfe zusätzlich die [Rechte an Suno-Tracks](/de/suno-track-rights.html).
 
 ## So läuft es bei R Music Records
-Ich arbeite remote mit Artists aus verschiedenen Ländern. Du schickst die Dateien, ich höre rein und bestätige den Preis, mische, schicke eine Version, wir machen Korrekturen, und du bekommst die finalen Dateien. Vocals auf einen Beat ab 78 $, Multitrack-Mix 100 $, Mastering 25 $. Am einfachsten erreichst du mich über Telegram.
+Ich arbeite remote mit Artists aus verschiedenen Ländern. Du schickst die Dateien, ich höre rein und bestätige den Preis, mische, schicke eine Version, wir machen Korrekturen, und du bekommst die finalen Dateien. Jeder Mix 100 $ inkl. Mastering (Vocals auf Beat oder Multitrack bis 40 Spuren), Mastering einzeln 25 $. Am einfachsten erreichst du mich über Telegram.
 
 FAQ:
 ? Ist Mixing im Studio vor Ort besser als online?
@@ -385,7 +385,7 @@ Votre titre avant sa sortie a de la valeur. À faire :
 Les droits sur la composition et l’enregistrement restent les vôtres — l’ingénieur fournit un service. Si le titre a été créé avec l’IA, vérifiez aussi les [droits sur un morceau Suno](/fr/suno-track-rights.html).
 
 ## Comment ça se passe chez R Music Records
-Je travaille à distance avec des artistes de plusieurs pays. Vous envoyez les fichiers, j’écoute et je confirme le prix, je mixe, j’envoie une version, on fait les retouches, et vous recevez les fichiers finaux. Voix sur instru à partir de 78 $, mixage multipiste 100 $, mastering 25 $. Le plus simple pour me joindre : Telegram.
+Je travaille à distance avec des artistes de plusieurs pays. Vous envoyez les fichiers, j’écoute et je confirme le prix, je mixe, j’envoie une version, on fait les retouches, et vous recevez les fichiers finaux. Tout mixage 100 $ avec mastering offert (voix sur instru ou multipiste jusqu’à 40 pistes), mastering seul 25 $. Le plus simple pour me joindre : Telegram.
 
 FAQ:
 ? Le mixage dans un studio proche est-il meilleur qu’en ligne ?

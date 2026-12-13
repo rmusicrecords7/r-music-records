@@ -40,7 +40,7 @@ SVC: mixing
 - **Мета:** зведення — щоб усе звучало разом і передавало задум; мастеринг — щоб готовий трек звучав однаково добре скрізь.
 - **Що можна змінити:** у зведенні — майже все (гучність вокалу, ефекти, звук бочки); у мастерингу — лише загальний характер треку.
 - **Порядок:** спочатку зведення, потім мастеринг.
-- **Ціна в R Music Records:** зведення — від 3 500 ₴, мастеринг — 1 000 ₴ за трек ([детальніше про ціни](/mixing-mastering-cost-ua.html)).
+- **Ціна в R Music Records:** зведення — 4 500 ₴, мастеринг — 1 000 ₴ за трек ([детальніше про ціни](/mixing-mastering-cost-ua.html)).
 
 ## Чи можна обійтися без зведення або без мастерингу
 **Без зведення — ні**, якщо у вас є окремі доріжки. Навіть найкращий мастеринг не зробить вокал гучнішим відносно біта й не прибере конфлікт баса з бочкою.
@@ -117,7 +117,7 @@ SVC: mixing
 - **Цель:** сведение — чтобы всё звучало вместе и передавало задумку; мастеринг — чтобы готовый трек одинаково хорошо звучал везде.
 - **Что можно изменить:** в сведении — почти всё (громкость вокала, эффекты, звук бочки); в мастеринге — только общий характер трека.
 - **Порядок:** сначала сведение, потом мастеринг.
-- **Цена в R Music Records:** сведение — от 78 $, мастеринг — 25 $ за трек ([подробнее о ценах](/ru/mixing-mastering-cost.html)).
+- **Цена в R Music Records:** сведение — 100 $, мастеринг — 25 $ за трек ([подробнее о ценах](/ru/mixing-mastering-cost.html)).
 
 ## Можно ли обойтись без сведения или без мастеринга
 **Без сведения — нет**, если у вас есть отдельные дорожки. Даже лучший мастеринг не сделает вокал громче относительно бита и не уберёт конфликт баса с бочкой.
@@ -194,7 +194,7 @@ More about loudness in [LUFS and streaming loudness](/streaming-loudness-lufs.ht
 - **Goal:** mixing — everything works together and delivers the idea; mastering — the finished track sounds good everywhere.
 - **What can be changed:** in mixing — almost everything (vocal level, effects, kick sound); in mastering — only the overall character.
 - **Order:** mixing first, mastering second.
-- **Price at R Music Records:** mixing from $78, mastering $25 per track ([more on pricing](/mixing-mastering-cost.html)).
+- **Price at R Music Records:** mixing $100, mastering $25 per track ([more on pricing](/mixing-mastering-cost.html)).
 
 ## Can you skip mixing or mastering?
 **Skipping mixing — no**, if you have separate tracks. Even the best mastering won’t bring the vocal forward against the beat or fix a bass-versus-kick conflict.
@@ -271,7 +271,7 @@ Mehr zur Lautheit im Artikel [LUFS und Lautheit fürs Streaming](/de/streaming-l
 - **Ziel:** Mixing – alles wirkt zusammen und transportiert die Idee; Mastering – der fertige Track klingt überall gut.
 - **Was sich ändern lässt:** im Mixing fast alles (Gesangslautstärke, Effekte, Kick-Sound); im Mastering nur der Gesamtcharakter.
 - **Reihenfolge:** erst Mixing, dann Mastering.
-- **Preis bei R Music Records:** Mixing ab 78 $, Mastering 25 $ pro Track ([mehr zu den Preisen](/de/mixing-mastering-cost.html)).
+- **Preis bei R Music Records:** Mixing 100 $, Mastering 25 $ pro Track ([mehr zu den Preisen](/de/mixing-mastering-cost.html)).
 
 ## Geht es ohne Mixing oder ohne Mastering?
 **Ohne Mixing – nein**, wenn du einzelne Spuren hast. Auch das beste Mastering holt den Gesang nicht nach vorn und löst keinen Konflikt zwischen Bass und Kick.
@@ -348,7 +348,7 @@ Plus d’infos sur le volume : [LUFS et volume pour le streaming](/fr/streaming-
 - **Objectif :** mixage — tout fonctionne ensemble et porte l’intention ; mastering — le morceau fini sonne bien partout.
 - **Ce qu’on peut changer :** au mixage presque tout (niveau de voix, effets, son de grosse caisse) ; au mastering seulement le caractère global.
 - **Ordre :** d’abord le mixage, ensuite le mastering.
-- **Prix chez R Music Records :** mixage à partir de 78 $, mastering 25 $ par titre ([plus d’infos sur les prix](/fr/mixing-mastering-cost.html)).
+- **Prix chez R Music Records :** mixage 100 $, mastering 25 $ par titre ([plus d’infos sur les prix](/fr/mixing-mastering-cost.html)).
 
 ## Peut-on se passer du mixage ou du mastering ?
 **Sans mixage — non**, si vous avez des pistes séparées. Même le meilleur mastering ne fera pas ressortir la voix face à l’instru et ne réglera pas un conflit basse/grosse caisse.

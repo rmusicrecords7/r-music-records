@@ -42,7 +42,7 @@ SVC: mastering
 Зазвичай одного якісного майстра достатньо. Якщо він правильно змастерований за гучністю й True Peak, він звучатиме добре і на стримінгах, і в соцмережах. Деталі — у статтях [гучність для стримінгів і LUFS](/streaming-loudness-lufs-ua.html) та [кліпінг і True Peak](/clipping-true-peak-ua.html).
 
 ## Як допоможе R Music Records
-Я зводжу й мастерю треки з перевіркою на телефоні й у моно, а також готую короткі фрагменти та інструментальні версії для Reels, Shorts і TikTok. Мастеринг — 1 000 ₴, зведення вокалу під мінус — 3 500 ₴. Детальніше — на сторінці [мастеринг](/mastering-ua.html).
+Я зводжу й мастерю треки з перевіркою на телефоні й у моно, а також готую короткі фрагменти та інструментальні версії для Reels, Shorts і TikTok. Мастеринг — 1 000 ₴, зведення вокалу під мінус — 4 500 ₴. Детальніше — на сторінці [мастеринг](/mastering-ua.html).
 
 FAQ:
 ? Чи потрібен окремий мастеринг для TikTok?
@@ -97,7 +97,7 @@ SVC: mastering
 Обычно одного качественного мастера достаточно. Если он правильно отмастерен по громкости и True Peak, он будет звучать хорошо и на стримингах, и в соцсетях. Детали — в статьях [громкость для стримингов и LUFS](/ru/streaming-loudness-lufs.html) и [клиппинг и True Peak](/ru/clipping-true-peak.html).
 
 ## Как поможет R Music Records
-Я свожу и мастерю треки с проверкой на телефоне и в моно, а также готовлю короткие фрагменты и инструментальные версии для Reels, Shorts и TikTok. Мастеринг — $25, сведение вокала под минус — $78. Подробнее — на странице [мастеринг](/ru/mastering.html).
+Я свожу и мастерю треки с проверкой на телефоне и в моно, а также готовлю короткие фрагменты и инструментальные версии для Reels, Shorts и TikTok. Мастеринг — $25, сведение вокала под минус — $100. Подробнее — на странице [мастеринг](/ru/mastering.html).
 
 FAQ:
 ? Нужен ли отдельный мастеринг для TikTok?
@@ -152,7 +152,7 @@ Cut and process the clip separately, with a short fade and no chopped words.
 Usually one good master is enough. If loudness and true peak are handled properly, it will sound good on streaming services and on social media alike. Details in [streaming loudness and LUFS](/streaming-loudness-lufs.html) and [clipping and true peak](/clipping-true-peak.html).
 
 ## How R Music Records can help
-I mix and master tracks with checks on a phone and in mono, and prepare short clips and instrumental versions for Reels, Shorts and TikTok. Mastering — $25, vocal mix over a beat — $78. More on the [mastering](/mastering.html) page.
+I mix and master tracks with checks on a phone and in mono, and prepare short clips and instrumental versions for Reels, Shorts and TikTok. Mastering — $25, vocal mix over a beat — $100. More on the [mastering](/mastering.html) page.
 
 FAQ:
 ? Do I need a separate master for TikTok?
@@ -207,7 +207,7 @@ Den Ausschnitt separat schneiden und bearbeiten – mit kurzem Fade und ohne abg
 Meist reicht ein gutes Master. Sind Lautheit und True Peak sauber, klingt es auf Streamingdiensten wie in sozialen Netzwerken gut. Details in [Streaming-Lautheit und LUFS](/de/streaming-loudness-lufs.html) und [Clipping und True Peak](/de/clipping-true-peak.html).
 
 ## Wie R Music Records hilft
-Ich mische und mastere Tracks mit Kontrolle am Handy und in mono und bereite kurze Ausschnitte und Instrumentalversionen für Reels, Shorts und TikTok vor. Mastering – $25, Vocal-Mix auf Beat – $78. Mehr auf der Seite [Mastering](/de/mastering.html).
+Ich mische und mastere Tracks mit Kontrolle am Handy und in mono und bereite kurze Ausschnitte und Instrumentalversionen für Reels, Shorts und TikTok vor. Mastering – $25, Vocal-Mix auf Beat – $100. Mehr auf der Seite [Mastering](/de/mastering.html).
 
 FAQ:
 ? Brauche ich ein eigenes Master für TikTok?
@@ -262,7 +262,7 @@ Découpez et traitez l’extrait à part, avec un fondu court et sans mots coup�
 En général, un bon master suffit. Si le volume et le true peak sont bien gérés, il sonnera bien sur les plateformes comme sur les réseaux sociaux. Détails dans [volume pour le streaming et LUFS](/fr/streaming-loudness-lufs.html) et [saturation numérique et true peak](/fr/clipping-true-peak.html).
 
 ## Comment R Music Records peut aider
-Je mixe et masterise les morceaux en vérifiant le rendu sur téléphone et en mono, et je prépare des extraits courts et des versions instrumentales pour Reels, Shorts et TikTok. Mastering — 25 $, mix voix sur instrumental — 78 $. Plus d’infos sur la page [mastering](/fr/mastering.html).
+Je mixe et masterise les morceaux en vérifiant le rendu sur téléphone et en mono, et je prépare des extraits courts et des versions instrumentales pour Reels, Shorts et TikTok. Mastering — 25 $, mix voix sur instrumental — 100 $. Plus d’infos sur la page [mastering](/fr/mastering.html).
 
 FAQ:
 ? Faut-il un mastering spécial pour TikTok ?
