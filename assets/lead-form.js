@@ -49,6 +49,8 @@
     qty.max = isHour ? "40" : "20";
     qty.min = isHour ? "2" : "1";
     if (isHour && Number(qty.value) < 2) qty.value = "2";
+    if (selected && update.wasHour && !isHour) qty.value = "1";
+    update.wasHour = !!isHour;
     // Clamp a previous service's quantity when the new service has a lower limit.
     if (selected && Number(qty.value) > Number(qty.max)) qty.value = qty.max;
     if (!selected) { estimate.textContent = "—"; return; }
