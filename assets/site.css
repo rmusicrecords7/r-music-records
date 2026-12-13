@@ -905,5 +905,8 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .header-ig svg{flex:0 0 auto}
 .site-header .header-cta{white-space:nowrap}
 .header-ig{height:44px}
-@media(max-width:1440px){.header-ig span{display:none}.header-ig{width:44px;padding:0;justify-content:center}}
+/* icon-only at every width */
+.header-ig span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.header-ig{width:44px;padding:0;justify-content:center}
+.header-ig svg{width:22px;height:22px}
 @media(max-width:1000px){.header-ig{width:40px;height:40px}}
