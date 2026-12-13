@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /seo/
+Disallow: /assets/page-template.html
+Disallow: /_blog-articles-data.json
+Disallow: /PAGE-DESIGN-STANDARD.md
+Disallow: /README.md
 
 Sitemap: https://rmusicrecords.com/sitemap.xml

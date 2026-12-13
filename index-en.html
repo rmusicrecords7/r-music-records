@@ -219,9 +219,9 @@ function setLanguage(lang){
  document.documentElement.lang=lang==="en"?"en":"uk";
  document.querySelectorAll("[data-ua][data-en]").forEach(el=>{const val=el.dataset[lang==="en"?"en":"ua"];if(val!==undefined)el.innerHTML=val;});
  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
- document.title=lang==="en"?"Online Music Mixing, Mastering & Arrangement | R Music Records":"Зведення музики, мастеринг та аранжування онлайн | R Music Records";
+ document.title=lang==="en"?"Online Music Mixing, Mastering & Arrangement | R Music Records":"Студія звукозапису в Києві — запис, зведення | R Music Records";
  const desc=document.querySelector('meta[name="description"]');
- if(desc) desc.content=lang==="en"?"Online mixing, mastering, arrangement and Suno AI track development by an audio engineer. Send a demo or stems; agree on scope, price and delivery before work starts. Remote collaboration from demo to final release.":"Зведення музики, мастеринг, аранжування та доопрацювання треків Suno AI онлайн. Дистанційна співпраця з артистами.";
+ if(desc) desc.content=lang==="en"?"Online mixing, mastering, arrangement and Suno AI track development by an audio engineer. Send a demo or stems; agree on scope, price and delivery before work starts. Remote collaboration from demo to final release.":"Студія звукозапису R Music Records на Подолі в Києві: запис вокалу, зведення, мастеринг і аранжування. 17 років досвіду. Зведення й мастеринг — також онлайн.";
  // Price list is static HTML per language page.
  try{localStorage.setItem("rmr-lang",lang)}catch(e){}
 }
