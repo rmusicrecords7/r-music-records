@@ -16,7 +16,7 @@
     var method = null;
     if (/^https?:\/\/wa\.me\//i.test(href) || /whatsapp/i.test(href)) method = "whatsapp";
     else if (/t\.me\//i.test(href)) method = "telegram";
-    else if (/instagram\.com\//i.test(href)) method = "instagram";
+    else if (/instagram\.com\/|ig\.me\//i.test(href)) method = "instagram";
     else if (/^mailto:/i.test(href)) method = "email";
     else if (/^tel:/i.test(href)) method = "phone";
 

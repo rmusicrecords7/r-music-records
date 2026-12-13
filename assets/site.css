@@ -897,3 +897,10 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .ab-bar:focus-visible{outline:2px solid #ff8a3d;outline-offset:4px}
 /* Pricing terms */
 .price-terms{padding:22px 0 4px}.price-terms h3{font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}.price-terms ul{margin:0;padding-left:18px}.price-terms li{color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 6px}
+
+/* Header Instagram button (UA/RU) */
+.header-ig{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:2px;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;background:linear-gradient(45deg,#f9a03c 0%,#e1306c 45%,#833ab4 100%);transition:filter .2s,transform .2s}
+.header-ig:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.header-ig:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.header-ig svg{flex:0 0 auto}
+@media(max-width:1000px){.header-ig span{display:none}.header-ig{width:40px;padding:0;justify-content:center}}
