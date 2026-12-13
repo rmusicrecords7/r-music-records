@@ -903,4 +903,7 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .header-ig:hover{filter:brightness(1.1);transform:translateY(-1px)}
 .header-ig:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .header-ig svg{flex:0 0 auto}
-@media(max-width:1000px){.header-ig span{display:none}.header-ig{width:40px;padding:0;justify-content:center}}
+.site-header .header-cta{white-space:nowrap}
+.header-ig{height:44px}
+@media(max-width:1440px){.header-ig span{display:none}.header-ig{width:44px;padding:0;justify-content:center}}
+@media(max-width:1000px){.header-ig{width:40px;height:40px}}
