@@ -99,7 +99,19 @@
       ad_personalization: "denied"
     });
     window.gtag("js", new Date());
-    window.gtag("config", GA_ID, { anonymize_ip: true });
+    // Owner's own visits: open any page once with ?internal=1 to mark this
+    // browser as internal (?internal=0 to undo). GA4's "Internal Traffic"
+    // data filter then excludes these sessions from reports.
+    var internal = false;
+    try {
+      var flag = new URLSearchParams(window.location.search).get("internal");
+      if (flag === "1") localStorage.setItem("rmr_internal", "1");
+      if (flag === "0") localStorage.removeItem("rmr_internal");
+      internal = localStorage.getItem("rmr_internal") === "1";
+    } catch (e) {}
+    var gaConfig = { anonymize_ip: true };
+    if (internal) gaConfig.traffic_type = "internal";
+    window.gtag("config", GA_ID, gaConfig);
 
     var script = document.createElement("script");
     script.async = true;
