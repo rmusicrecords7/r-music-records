@@ -1,6 +1,6 @@
 import re,json,html,sys,os,importlib.util
 import os; R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))+'/'
-DATE='2026-12-12'
+DATE='2026-12-13'
 LANGS=['uk','en','de','fr','ru']
 SPECIAL={('suno-streaming-ai-spam','uk'):'suno-streaming-ai-spam-ua.html'}
 def path(slug,l):
@@ -153,6 +153,6 @@ def apply(slug,l,txt):
     return f,wc
 if __name__=='__main__':
     for slug in sys.argv[1:]:
-        spec=importlib.util.spec_from_file_location('c',f'/tmp/claude-0/s/029683844757/scratchpad/blog/{slug}.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        spec=importlib.util.spec_from_file_location('c',os.path.join(os.path.dirname(os.path.abspath(__file__)),f'{slug}.py'));m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
         for l in LANGS:
             if l in m.L: print(apply(slug,l,m.L[l]))
