@@ -916,3 +916,5 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 /* Mid-width desktops: keep header on one line */
 @media(min-width:1001px) and (max-width:1360px){.site-header nav{gap:12px;font-size:11px}.site-header .header-inner{gap:14px}.site-header .header-cta{padding:10px 12px;font-size:11px}.site-header .lang a{min-width:28px;padding:5px 5px}.site-header .brand small{display:none}}
 @media(min-width:1001px) and (max-width:1120px){.site-header .brand>span:not(.brand-mark){display:none}}
+
+.map-link{color:var(--amber);text-decoration:underline;text-underline-offset:3px}
