@@ -195,7 +195,10 @@ def main():
             errors.append(f"Sitemap page is marked noindex: {page.relative_to(ROOT)}")
 
     # Validate language alternates across all HTML documents.
-    html_files = [\n        page for page in ROOT.rglob("*.html")\n        if not page.read_text(encoding="utf-8", errors="replace").lstrip().startswith("google-site-verification:")\n    ]
+    html_files = [
+        page for page in ROOT.rglob("*.html")
+        if not page.read_text(encoding="utf-8", errors="replace").lstrip().startswith("google-site-verification:")
+    ]
     page_data = {}
     for page in html_files:
         parser = PageParser()
