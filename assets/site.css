@@ -950,3 +950,7 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .studio-map-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .studio-map p{color:var(--muted);font-size:13px;margin:10px 0 0}
 @media(max-width:820px){.studio-location{grid-template-columns:1fr}}
+
+.topic-links{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}.topic-links li{break-inside:avoid;border-bottom:1px solid #2a2a2a}.topic-links a{display:block;padding:13px 0;color:#e6e6e6;line-height:1.4}.topic-links a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.topic-index{margin-top:40px}.topic-index h3{font-size:22px;margin:0 0 12px}.topic-index>p a{color:#fff;text-decoration:underline;text-underline-offset:3px}.topic-index details{border-bottom:1px solid #2a2a2a}.topic-index summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:17px}.topic-index .topic-links{padding:0 0 18px}
+@media(max-width:720px){.topic-links{columns:1}}
