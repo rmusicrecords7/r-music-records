@@ -990,3 +990,20 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .home-redesign footer .footer-columns strong{color:#fff}
 .footer-columns a{padding:5px 0}.footer-columns span{padding:5px 0}
 @media(max-width:820px){.footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}}
+
+/* Homepage: keep the headline compact so the order button is visible without scrolling */
+@media(min-width:721px){.home-redesign .hero h1{font-size:clamp(38px,3.7vw,56px);line-height:1.06;margin:16px 0 18px}
+.home-redesign .hero{padding-top:clamp(40px,4.5vw,64px)}}
+@media(max-width:720px){.home-redesign .hero{padding-top:28px!important}.home-redesign .hero h1{font-size:clamp(30px,8.4vw,46px);margin:14px 0 14px}}
+
+/* Cookie notice: small, never over the order button */
+section.rmr-cookie-banner.rmr-cookie-banner{left:auto;right:20px;bottom:20px;transform:none;width:min(400px,calc(100% - 40px));max-width:400px;margin:0;padding:14px 16px}
+section.rmr-cookie-banner .rmr-cookie-title.rmr-cookie-title{font-size:15px;margin:0 0 4px}
+section.rmr-cookie-banner .rmr-cookie-text.rmr-cookie-text{font-size:13px;line-height:1.4;margin:0 0 4px}
+section.rmr-cookie-banner .rmr-cookie-details.rmr-cookie-details{font-size:12px}
+section.rmr-cookie-banner .rmr-cookie-actions.rmr-cookie-actions{margin-top:8px;gap:8px}
+@media(max-width:720px){section.rmr-cookie-banner.rmr-cookie-banner{left:10px;right:10px;bottom:10px;width:auto;max-width:none;padding:10px 12px}
+section.rmr-cookie-banner .rmr-cookie-title.rmr-cookie-title{display:none}
+section.rmr-cookie-banner .rmr-cookie-text.rmr-cookie-text{font-size:12px}
+section.rmr-cookie-banner .rmr-cookie-button.rmr-cookie-button{min-height:44px;padding:6px 10px;font-size:13px}}
+@media(max-width:720px){html:lang(uk) .home-redesign .hero-services,html:lang(ru) .home-redesign .hero-services{display:none}}
