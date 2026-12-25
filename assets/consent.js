@@ -198,7 +198,8 @@
       return;
     }
 
-    var settingsButton = element("button", "rmr-cookie-settings", strings.settings);
+    var footerSlot = document.querySelector("footer .footer-inner") || document.querySelector("footer .wrap") || document.querySelector("footer");
+    var settingsButton = element("button", footerSlot ? "rmr-cookie-settings-link" : "rmr-cookie-settings", strings.settings);
     settingsButton.id = "rmr-cookie-settings";
     settingsButton.type = "button";
     settingsButton.addEventListener("click", function () {
@@ -207,7 +208,7 @@
       var reject = document.querySelector(".rmr-cookie-reject");
       if (reject) reject.focus();
     });
-    document.body.appendChild(settingsButton);
+    (footerSlot || document.body).appendChild(settingsButton);
   }
 
   function injectStyles() {

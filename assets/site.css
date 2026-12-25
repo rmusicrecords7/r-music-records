@@ -954,3 +954,31 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 .topic-links{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}.topic-links li{break-inside:avoid;border-bottom:1px solid #2a2a2a}.topic-links a{display:block;padding:13px 0;color:#e6e6e6;line-height:1.4}.topic-links a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .topic-index{margin-top:40px}.topic-index h3{font-size:22px;margin:0 0 12px}.topic-index>p a{color:#fff;text-decoration:underline;text-underline-offset:3px}.topic-index details{border-bottom:1px solid #2a2a2a}.topic-index summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:17px}.topic-index .topic-links{padding:0 0 18px}
 @media(max-width:720px){.topic-links{columns:1}}
+
+/* ==== Tablet header: use the menu button before the navigation runs out of room ==== */
+@media(min-width:721px) and (max-width:1140px){
+ .site-header .header-inner{position:relative}
+ .site-header .header-inner:has(.mobile-menu-toggle) .mobile-menu-toggle{display:flex;order:3;margin-left:0}
+ .site-header .header-inner:has(.mobile-menu-toggle) .header-actions{margin-left:auto}
+ .home-redesign .site-header .header-inner:has(.mobile-menu-toggle) nav#primary-nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:8px 18px;flex-direction:column;align-items:stretch;gap:0;background:#0b0b0b;border:1px solid #262626;box-shadow:0 18px 36px #000a}
+ .home-redesign .site-header .header-inner:has(.mobile-menu-toggle) nav#primary-nav.is-open{display:flex}
+ .home-redesign .site-header .header-inner:has(.mobile-menu-toggle) nav#primary-nav a{padding:14px 4px;border-bottom:1px solid #262626;font-size:14px}
+ .home-redesign .site-header .header-inner:has(.mobile-menu-toggle) nav#primary-nav a:last-child{border-bottom:0}
+ .site-header .header-inner:has(.mobile-menu-toggle) .brand>span:not(.brand-mark){display:block}
+}
+/* Desktop: drop the extra button when long labels need the space */
+@media(min-width:1141px) and (max-width:1480px){html:lang(de) .site-header .header-cta,html:lang(fr) .site-header .header-cta{display:none}}
+/* Phone: article pages without a menu button keep their short navigation visible */
+@media(max-width:720px){.home-redesign .site-header .header-inner:not(:has(.mobile-menu-toggle)) nav#primary-nav{display:flex;position:static;order:4;width:100%;flex-direction:row;flex-wrap:wrap;gap:6px 14px;padding:0;margin:0;background:none;border:0;box-shadow:none}
+.home-redesign .site-header .header-inner:not(:has(.mobile-menu-toggle)) nav#primary-nav a{padding:6px 0;border:0;font-size:12px}}
+
+/* Cookie settings live in the footer instead of floating over the page */
+.rmr-cookie-settings-link{background:none;border:0;padding:6px 0;margin:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.rmr-cookie-settings-link:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.social-video-load{margin-top:12px;background:none;border:1px solid #444;color:#fff;padding:10px 14px;font:inherit;font-size:13px;cursor:pointer}
+.social-video-load:hover{border-color:#fff}
+.social-video-privacy{color:#9a9a9a;font-size:12px;margin:8px 0 0}
+/* Phone menu: dark panel to match the light menu text */
+@media(max-width:720px){.home-redesign nav#primary-nav,.home-redesign nav#primary-nav.is-open{background:#0b0b0b;border-color:#262626;box-shadow:0 18px 36px #000a}
+.home-redesign nav#primary-nav.is-open a{color:#e6e6e6}}
+.home-redesign footer .footer-inner{row-gap:12px}
