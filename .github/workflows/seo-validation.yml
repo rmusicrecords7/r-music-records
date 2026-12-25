@@ -21,4 +21,4 @@ jobs:
         with:
           python-version: "3.x"
       - name: Validate sitemap, indexability, metadata and local references
-        run: python seo/validate_site.py
+        run: python .github/scripts/validate_site.py

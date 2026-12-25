@@ -982,3 +982,11 @@ html[lang=ru] .home-redesign .price-row:first-child:before{content:"Чаще в�
 @media(max-width:720px){.home-redesign nav#primary-nav,.home-redesign nav#primary-nav.is-open{background:#0b0b0b;border-color:#262626;box-shadow:0 18px 36px #000a}
 .home-redesign nav#primary-nav.is-open a{color:#e6e6e6}}
 .home-redesign footer .footer-inner{row-gap:12px}
+
+/* Footer: services, useful pages, studio contacts */
+.footer-columns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-bottom:26px}
+.footer-columns>*{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:14px;line-height:1.4}
+.footer-columns strong{font-size:15px;margin-bottom:6px}
+.home-redesign footer .footer-columns strong{color:#fff}
+.footer-columns a{padding:5px 0}.footer-columns span{padding:5px 0}
+@media(max-width:820px){.footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}}

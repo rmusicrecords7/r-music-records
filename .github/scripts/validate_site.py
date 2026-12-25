@@ -9,7 +9,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DOMAIN = "https://rmusicrecords.com"
 GA4_SCRIPT_RE = re.compile(
     r'<script\b[^>]*src=["\']https://www\.googletagmanager\.com/gtag/js\?id=G-BRN5N11G4Y["\'][^>]*>',
